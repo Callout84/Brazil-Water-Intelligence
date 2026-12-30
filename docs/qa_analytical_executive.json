@@ -1,0 +1,613 @@
+{
+  "html_sha256": "c2c5202ad01332e63a0a2035344c85b32edd9a43514c8101dd5a7e0b3e516800",
+  "chromium": "131.0.6778.0",
+  "total": 38,
+  "passed": 38,
+  "fixture_note": "Synthetic edge cases in a temporary browser fixture only; no edits to released HTML or data. WebGL disabled in this focused analytical test; separate full browser QA covers the real 3D scene.",
+  "checks": [
+    {
+      "name": "Valores 7/30/12m Atibainha 7",
+      "pass": true,
+      "detail": {
+        "actual": [
+          3.88,
+          3.74,
+          9.5
+        ],
+        "expected": [
+          3.8800000000000026,
+          3.740000000000002,
+          9.502816556453594
+        ],
+        "old_date": "2026-11-23"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Atibainha 30",
+      "pass": true,
+      "detail": {
+        "actual": [
+          6.12,
+          5.9,
+          15.86
+        ],
+        "expected": [
+          6.119999999999997,
+          5.899999999999999,
+          15.859030837004399
+        ],
+        "old_date": "2026-10-31"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Atibainha 12m",
+      "pass": true,
+      "detail": {
+        "actual": [
+          20.13,
+          19.38,
+          81.9
+        ],
+        "expected": [
+          20.130000000000003,
+          19.38,
+          81.89585028478439
+        ],
+        "old_date": "2025-11-30"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Cachoeira 7",
+      "pass": true,
+      "detail": {
+        "actual": [
+          1.47,
+          1.03,
+          2.04
+        ],
+        "expected": [
+          1.4699999999999989,
+          1.029999999999994,
+          2.042233953876075
+        ],
+        "old_date": "2026-11-23"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Cachoeira 30",
+      "pass": true,
+      "detail": {
+        "actual": [
+          2.38,
+          1.66,
+          3.35
+        ],
+        "expected": [
+          2.3800000000000097,
+          1.6599999999999966,
+          3.348811031377529
+        ],
+        "old_date": "2026-10-31"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Cachoeira 12m",
+      "pass": true,
+      "detail": {
+        "actual": [
+          33.73,
+          23.5,
+          84.92
+        ],
+        "expected": [
+          33.730000000000004,
+          23.499999999999996,
+          84.91943605236658
+        ],
+        "old_date": "2025-11-30"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Jaguari-Jacareí 7",
+      "pass": true,
+      "detail": {
+        "actual": [
+          3.06,
+          24.69,
+          5.2
+        ],
+        "expected": [
+          3.059999999999995,
+          24.689999999999998,
+          5.20054384772263
+        ],
+        "old_date": "2026-11-23"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Jaguari-Jacareí 30",
+      "pass": true,
+      "detail": {
+        "actual": [
+          10.83,
+          87.47,
+          21.21
+        ],
+        "expected": [
+          10.829999999999998,
+          87.46999999999997,
+          21.206187585666726
+        ],
+        "old_date": "2026-10-31"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Jaguari-Jacareí 12m",
+      "pass": true,
+      "detail": {
+        "actual": [
+          42.96,
+          347.12,
+          226.82
+        ],
+        "expected": [
+          42.959999999999994,
+          347.12,
+          226.8215417106652
+        ],
+        "old_date": "2025-11-30"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Paiva Castro 7",
+      "pass": true,
+      "detail": {
+        "actual": [
+          -2.68,
+          -0.2,
+          -8.29
+        ],
+        "expected": [
+          -2.6799999999999997,
+          -0.20000000000000018,
+          -8.289514382926075
+        ],
+        "old_date": "2026-11-23"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Paiva Castro 30",
+      "pass": true,
+      "detail": {
+        "actual": [
+          -13.52,
+          -1.03,
+          -31.32
+        ],
+        "expected": [
+          -13.520000000000003,
+          -1.0300000000000002,
+          -31.318044938614783
+        ],
+        "old_date": "2026-10-31"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Paiva Castro 12m",
+      "pass": true,
+      "detail": {
+        "actual": [
+          7.96,
+          0.61,
+          36.7
+        ],
+        "expected": [
+          7.959999999999997,
+          0.6099999999999999,
+          36.69893960350391
+        ],
+        "old_date": "2025-11-30"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Sistema Cantareira 7",
+      "pass": true,
+      "detail": {
+        "actual": [
+          2.98,
+          29.26,
+          5.16
+        ],
+        "expected": [
+          2.9809690700000004,
+          29.25999999999999,
+          5.157310302925051
+        ],
+        "old_date": "2026-11-23"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Sistema Cantareira 30",
+      "pass": true,
+      "detail": {
+        "actual": [
+          9.58,
+          94.0,
+          18.7
+        ],
+        "expected": [
+          9.57659236,
+          94.0,
+          18.702373602372933
+        ],
+        "old_date": "2026-10-31"
+      }
+    },
+    {
+      "name": "Valores 7/30/12m Sistema Cantareira 12m",
+      "pass": true,
+      "detail": {
+        "actual": [
+          39.79,
+          390.61,
+          189.62
+        ],
+        "expected": [
+          39.794816409999996,
+          390.61,
+          189.61650478921297
+        ],
+        "old_date": "2025-11-30"
+      }
+    },
+    {
+      "name": "Sazonalidade histórica: mês e anos anteriores corretos",
+      "pass": true,
+      "detail": {
+        "expected": "38,57%",
+        "n": 240,
+        "text": "Faixa indicativa normal (≥60%); sem autorização operacional.\nTendência 30 dias: alta de 9,58 p.p.\nSazonalidade · novembro: média diária de anos anteriores 38,57%; dia +22,21 p.p. vs média. (240 registros / 8 anos)."
+      }
+    },
+    {
+      "name": "Ponto de atenção descritivo e data histórica",
+      "pass": true,
+      "detail": "Faixa indicativa normal (≥60%); sem autorização operacional.\nTendência 30 dias: alta de 9,58 p.p.\nSazonalidade · novembro: média diária de anos anteriores 38,57%; dia +22,21 p.p. vs média. (240 registros / 8 anos)."
+    },
+    {
+      "name": "Média móvel 30 observações consecutivas",
+      "pass": true,
+      "detail": {
+        "expected": 55.75057391566666,
+        "last": 55.750573915666486
+      }
+    },
+    {
+      "name": "Referência anterior ao recorte usa base completa explicitada",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "12 meses usa calendário, 29/02 → 28/02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Primeira data não inventa referência",
+      "pass": true,
+      "detail": "7 DIAS\nSem observação em 25/12/2017\n— p.p.\n— hm³\n—% rel.\n30 DIAS\nSem observação em 02/12/2017\n— p.p.\n— hm³\n—% rel.\n12 MESES\nSem observação em 01/01/2017\n— p.p.\n— hm³\n—% rel."
+    },
+    {
+      "name": "Sazonalidade sem históricos anteriores é indisponível",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Previsão única é comparação de barras na mesma data-alvo",
+      "pass": true,
+      "detail": {
+        "traces": [
+          {
+            "name": "Previsão D+7",
+            "type": "bar",
+            "mode": null,
+            "x": [
+              "2026-12-07"
+            ],
+            "y": [
+              62.7542617
+            ],
+            "hovertemplate": "Alvo: %{customdata[0]}<br>Previsto: %{customdata[1]}<br>Origem: %{customdata[2]}<br>Versão: %{customdata[3]}<extra>Previsão experimental D+7</extra>",
+            "customdata": [
+              [
+                "07/12/2026",
+                "62,75%",
+                "30/11/2026",
+                "2"
+              ]
+            ]
+          },
+          {
+            "name": "Checagem externa pós-corte",
+            "type": "bar",
+            "mode": null,
+            "x": [
+              "2026-12-07"
+            ],
+            "y": [
+              64.63996087860141
+            ],
+            "hovertemplate": "Alvo: %{customdata[0]}<br>Observado: %{customdata[1]}<br>Origem da previsão: %{customdata[2]}<br>Erro absoluto: %{customdata[3]} p.p.<extra>Checagem externa pós-corte</extra>",
+            "customdata": [
+              [
+                "07/12/2026",
+                "64,64%",
+                "30/11/2026",
+                "1,886"
+              ]
+            ]
+          }
+        ],
+        "axis": {
+          "type": "category",
+          "tickvals": [
+            "2026-12-07"
+          ],
+          "ticktext": [
+            "07/12/2026"
+          ]
+        },
+        "displayedTicks": [
+          "07/12/2026"
+        ],
+        "legend": [
+          "Previsão D+7",
+          "Checagem externa pós-corte"
+        ]
+      }
+    },
+    {
+      "name": "Eixo único exibe só DD/MM/AAAA",
+      "pass": true,
+      "detail": {
+        "type": "category",
+        "tickvals": [
+          "2026-12-07"
+        ],
+        "ticktext": [
+          "07/12/2026"
+        ]
+      }
+    },
+    {
+      "name": "Previsão e checagem externa valores/legendas distintas",
+      "pass": true,
+      "detail": [
+        {
+          "name": "Previsão D+7",
+          "type": "bar",
+          "mode": null,
+          "x": [
+            "2026-12-07"
+          ],
+          "y": [
+            62.7542617
+          ],
+          "hovertemplate": "Alvo: %{customdata[0]}<br>Previsto: %{customdata[1]}<br>Origem: %{customdata[2]}<br>Versão: %{customdata[3]}<extra>Previsão experimental D+7</extra>",
+          "customdata": [
+            [
+              "07/12/2026",
+              "62,75%",
+              "30/11/2026",
+              "2"
+            ]
+          ]
+        },
+        {
+          "name": "Checagem externa pós-corte",
+          "type": "bar",
+          "mode": null,
+          "x": [
+            "2026-12-07"
+          ],
+          "y": [
+            64.63996087860141
+          ],
+          "hovertemplate": "Alvo: %{customdata[0]}<br>Observado: %{customdata[1]}<br>Origem da previsão: %{customdata[2]}<br>Erro absoluto: %{customdata[3]} p.p.<extra>Checagem externa pós-corte</extra>",
+          "customdata": [
+            [
+              "07/12/2026",
+              "64,64%",
+              "30/11/2026",
+              "1,886"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tooltip em português e alvo/origem dd/mm",
+      "pass": true,
+      "detail": [
+        [
+          "07/12/2026",
+          "62,75%",
+          "30/11/2026",
+          "2"
+        ]
+      ]
+    },
+    {
+      "name": "Tooltip efetivo do Plotly com data, previsão e origem em português",
+      "pass": true,
+      "detail": "Previsão experimental D+7Alvo: 07/12/2026Previsto: 62,75%Origem: 30/11/2026Versão: 2"
+    },
+    {
+      "name": "D+7 e checagem retrospectiva claramente documentados",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Reservatório individual não recebe modelo do sistema",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Novos KPIs responsivos 390px sem overflow",
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "doc": 390,
+        "cards": [
+          [
+            117,
+            117
+          ],
+          [
+            117,
+            117
+          ],
+          [
+            117,
+            117
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Sem erros inesperados nem rede externa",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "network": [],
+        "unexpected": []
+      }
+    },
+    {
+      "name": "Fixture: denominador zero impede somente divisão relativa",
+      "pass": true,
+      "detail": "7 DIAS\nBase 23/11/2026\n+60,78 p.p.\n+596,61 hm³\n—% rel."
+    },
+    {
+      "name": "Fixture: dado ausente mantém p.p., hm³ e relativo indisponíveis",
+      "pass": true,
+      "detail": "30 DIAS\nSem observação em 31/10/2026\n— p.p.\n— hm³\n—% rel."
+    },
+    {
+      "name": "Fixture: data selecionada sem percentual não cria movimento analítico",
+      "pass": true,
+      "detail": "Percentual ausente na data selecionada; sem estimativa.\nTendência 30 dias indisponível.\nSazonalidade · novembro: média diária de anos anteriores 38,57%. (240 registros / 8 anos).\n3 de 3 comparações em p.p. indisponíveis; não são zero."
+    },
+    {
+      "name": "Fixture: múltiplos alvos, eixo cronológico, datas reais sem horas",
+      "pass": true,
+      "detail": {
+        "type": "date",
+        "tickvals": [
+          "2026-11-20",
+          "2026-12-07",
+          "2026-12-14"
+        ],
+        "ticktext": [
+          "20/11/2026",
+          "07/12/2026",
+          "14/12/2026"
+        ]
+      }
+    },
+    {
+      "name": "Fixture: três séries sem interpolação; observação Gold e externa separadas",
+      "pass": true,
+      "detail": [
+        {
+          "name": "Previsão D+7",
+          "type": "scatter",
+          "mode": "markers",
+          "x": [
+            "2026-11-20",
+            "2026-12-07",
+            "2026-12-14"
+          ],
+          "y": [
+            55.25,
+            62.7542617,
+            65.25
+          ],
+          "hovertemplate": "Alvo: %{customdata[0]}<br>Previsto: %{customdata[1]}<br>Origem: %{customdata[2]}<br>Versão: %{customdata[3]}<extra>Previsão experimental D+7</extra>",
+          "customdata": [
+            [
+              "20/11/2026",
+              "55,25%",
+              "13/11/2026",
+              "qa-fixture"
+            ],
+            [
+              "07/12/2026",
+              "62,75%",
+              "30/11/2026",
+              "2"
+            ],
+            [
+              "14/12/2026",
+              "65,25%",
+              "07/12/2026",
+              "qa-fixture"
+            ]
+          ]
+        },
+        {
+          "name": "Observação histórica",
+          "type": "scatter",
+          "mode": "markers",
+          "x": [
+            "2026-11-20"
+          ],
+          "y": [
+            56.78104242
+          ],
+          "hovertemplate": "Alvo: %{customdata[0]}<br>Observado: %{customdata[1]}<extra>Observação histórica ANA/SAR</extra>",
+          "customdata": [
+            [
+              "20/11/2026",
+              "56,78%"
+            ]
+          ]
+        },
+        {
+          "name": "Checagem externa pós-corte",
+          "type": "scatter",
+          "mode": "markers",
+          "x": [
+            "2026-12-07"
+          ],
+          "y": [
+            64.63996087860141
+          ],
+          "hovertemplate": "Alvo: %{customdata[0]}<br>Observado: %{customdata[1]}<br>Origem da previsão: %{customdata[2]}<br>Erro absoluto: %{customdata[3]} p.p.<extra>Checagem externa pós-corte</extra>",
+          "customdata": [
+            [
+              "07/12/2026",
+              "64,64%",
+              "30/11/2026",
+              "1,886"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fixture: alvo sem observação não recebe valor zero",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sem erros inesperados nem rede externa",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "network": [],
+        "unexpected": []
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 💧 AQUA NEXUS — Brazil Water Intelligence
 
-**Future Intelligence · MLOps & Digital Twin Series — Projeto 01 / v1.2 — Living Water**  
+**Future Intelligence · MLOps & Digital Twin Series — Projeto 01 / v1.3 — Analytical Intelligence**  
 Análise hídrica histórica, engenharia de dados, previsão de sete dias e gêmeo digital conceitual do Sistema Cantareira.
 
 <p align="center">
@@ -11,11 +11,23 @@ Análise hídrica histórica, engenharia de dados, previsão de sete dias e gêm
   <img src="assets/technology_badges.svg" alt="Python 3.12 · SQLite · Pandas · Scikit-learn · MLflow · FastAPI · Three.js · Plotly · Docker · Pytest" width="760">
 </p>
 
-[Dashboard público](https://callout84.github.io/Brazil-Water-Intelligence/) · [HTML offline](index.html) · [Relatório de homologação v1.2](docs/homologacao_v12.md) · [Notebook Colab](notebooks/AQUA_NEXUS_Colab.ipynb)
+[Dashboard público](https://callout84.github.io/Brazil-Water-Intelligence/) · [HTML offline](index.html) · [Relatório de homologação v1.3](docs/homologacao_v13.md) · [Notebook Colab](notebooks/AQUA_NEXUS_Colab.ipynb)
 
 ![AQUA NEXUS — capa](assets/AQUA_NEXUS_Capa.png)
 
 > **Projeto educacional.** Dados históricos públicos, sujeitos a revisão; não é telemetria ao vivo, alerta oficial, réplica hidráulica ou recomendação operacional. A geometria 3D é própria e conceitual.
+
+## Analytical Intelligence v1.3
+
+Evolução incremental da **Living Water**: a maquete, as águas, os dados históricos da ANA, o banco SQLite e o champion Ridge v2 foram preservados. A apresentação agora inclui:
+
+- **Visão executiva:** variações em 7 e 30 dias e 12 meses, em pontos percentuais, variação relativa e hm³, com datas de comparação exatas. Sem observação ou denominador zero, a comparação correspondente permanece indisponível. Referências podem anteceder o recorte ativo, e sua data é mostrada.
+- **Contexto:** pontos de atenção calculados, média móvel descritiva de 30 dias completos e sazonalidade do mesmo mês de anos precedentes; não são alertas oficiais nem previsões.
+- **Previsão experimental D+7:** data-alvo em DD/MM/AAAA, comparação pontual entre previsão e observação/checagem retrospectiva quando disponíveis; sem horários ou datas artificiais, nem geração de novas previsões no navegador.
+- **MLOps Control Center:** champion, versão, baseline, ganhos MAE/RMSE, experimentos, decisões efetivamente registradas e critérios individualizados de elegibilidade para retreinamento. A elegibilidade técnica não autoriza automaticamente uma execução local.
+- **Ciência experimental:** diagnóstico independente com os dados congelados, erro por estação, drift sazonal, relações descritivas de fluxos/armazenamento e investigação de precipitação. O diagnóstico de intervalos não sustenta a publicação de bandas como previsões estatisticamente calibradas. [Metodologia experimental](docs/experimental_v13.md).
+
+**Validação local v1.3:** 130/130 regressão Chromium, 27/27 Living Water, 38/38 executivo/Plotly, 33/33 MLOps e 31 testes Python + 18 subtestes (1 skip esperado). [Homologação v1.3](docs/homologacao_v13.md) · [MLOps v1.3](docs/MLOPS_v13.md) · [Changelog](CHANGELOG.md) · [Checkpoint v1.2](docs/checkpoint_v1.2.json).
 
 ## Living Water v1.2
 
@@ -87,7 +99,7 @@ python scripts/build_project.py
 python -m pytest -q
 ```
 
-Para uma atualização exclusivamente visual, sem regenerar dados ou modelos, execute `python scripts/verify_checkpoint.py`, `python dashboard/build.py` e copie `dashboard/index.html` para `index.html`. Para verificar os arquivos científicos antes de regenerar a base: `python scripts/verify_checkpoint.py`. Para testes do dashboard: `python -m playwright install chromium` e `python scripts/qa_dashboard.py`. Para servir localmente a API: `uvicorn src.api:app --host 127.0.0.1 --port 8000` e acesse `http://127.0.0.1:8000/docs`. Execute `python -m src.mlops monitor` para uma avaliação de drift, `python -m src.mlops conditional-retrain` para checar o gatilho de retreinamento, e `python -m src.mlops rollback --version N` apenas com uma versão anteriormente aprovada. Para Docker: `docker compose run --rm trainer` e depois `docker compose up api tracking`. Os serviços usam um volume isolado do runtime do host. A execução Docker Compose foi validada em runner isolado do GitHub Actions (trainer, API, MLflow Tracking e limpeza do volume de teste).
+Para uma atualização da apresentação, sem regenerar dados ou modelos, execute `python scripts/verify_checkpoint.py`, `python dashboard/build.py` e copie `dashboard/index.html` para `index.html`. Para verificar os arquivos científicos antes de regenerar a base: `python scripts/verify_checkpoint.py`. A CI v1.3 verifica os checkpoints e recompila somente a apresentação, sem executar pipelines de geração ou retreinar o champion publicado. Para testes do dashboard: `python -m playwright install chromium` e `python scripts/qa_dashboard.py`. Para servir localmente a API: `uvicorn src.api:app --host 127.0.0.1 --port 8000` e acesse `http://127.0.0.1:8000/docs`. Execute `python -m src.mlops monitor` para uma avaliação de drift, `python -m src.mlops conditional-retrain` para checar o gatilho de retreinamento, e `python -m src.mlops rollback --version N` apenas com uma versão anteriormente aprovada. Para Docker: `docker compose run --rm trainer` e depois `docker compose up api tracking`. Os serviços usam um volume isolado do runtime do host. A execução Docker Compose foi validada em runner isolado do GitHub Actions (trainer, API, MLflow Tracking e limpeza do volume de teste).
 
 ## Arquitetura e tecnologia
 

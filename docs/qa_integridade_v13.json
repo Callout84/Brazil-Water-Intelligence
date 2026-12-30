@@ -1,0 +1,19 @@
+{
+  "base_commit": "d6e3beb703bae8b3f900b177190b52b1ee1146a3",
+  "html_sha256": "c2c5202ad01332e63a0a2035344c85b32edd9a43514c8101dd5a7e0b3e516800",
+  "identical_html_files": true,
+  "three_javascript_plotly_payload_first_3_blocks_byte_identical": true,
+  "living_water_scene_byte_identical": true,
+  "analytical_infrastructure_tracked_files_checked": 39,
+  "changed": [],
+  "checkpoint_protected_count": 43,
+  "private_raw_markup_excluded": 5,
+  "old_workflow_archived": true,
+  "new_workflow_only_static_build_no_training": true,
+  "sqlite_integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "original_sqlite_test_archive": "docs/checkpoints/water_data_test_v1.2.py.txt",
+  "original_sqlite_test_archive_sha256": "9f88fe2365b5419fcbcb8e7c299025ea0ab72cb2e7e267862746b41d9a5d3c77",
+  "current_sqlite_test_sha256": "6e5016f0129761c81f86033a146873d560f02c71966cd90db34bbcad8f174f71",
+  "sqlite_cross_version_test": "Strict schema, storage class, exact row contents and views; same writer retains byte equality. Fixture rejects 5 tampering types."
+}

@@ -1,0 +1,28 @@
+PASS root file WebGL AQUA NEXUS v1.3 • Brazil Water Intelligence
+PASS default water moving, historical replay off 
+PASS cascade disabled 
+PASS low: actual reservoir reflection/wave pixels move independently of spillway {'pixels': 9990, 'changed_ge3_fraction': 0.9563563563563564, 'mae': 17.8313980647314, 'std_luminance_a': 17.220647115409452, 'std_luminance_b': 16.423751547383, 'bright_a': 0.025225225225225224, 'bright_b': 0.01991991991991992}
+PASS low: actual data/level and camera stay fixed {'volume': 60.7818167, 'target': 3.4802635600500005, 'frames': 6, 'seconds': 5.2331, 'drawCalls': 19, 'triangles': 190032}
+PASS medium: actual reservoir reflection/wave pixels move independently of spillway {'pixels': 9990, 'changed_ge3_fraction': 0.9430430430430431, 'mae': 16.87907907907908, 'std_luminance_a': 17.34808433515715, 'std_luminance_b': 17.365024165643174, 'bright_a': 0.024924924924924926, 'bright_b': 0.026126126126126126}
+PASS medium: actual data/level and camera stay fixed {'volume': 60.7818167, 'target': 3.4802635600500005, 'frames': 6, 'seconds': 8.899500000000003, 'drawCalls': 19, 'triangles': 330432}
+PASS high: actual reservoir reflection/wave pixels move independently of spillway {'pixels': 9990, 'changed_ge3_fraction': 0.9516516516516517, 'mae': 16.431097764431097, 'std_luminance_a': 17.0874370984264, 'std_luminance_b': 17.154108364006987, 'bright_a': 0.022022022022022022, 'bright_b': 0.022622622622622622}
+PASS high: actual data/level and camera stay fixed {'volume': 60.7818167, 'target': 3.4802635600500005, 'frames': 7, 'seconds': 12.499599999999994, 'drawCalls': 19, 'triangles': 400632}
+PASS cascade restores 8 meshes 
+PASS cascade animation actual pixels {'pixels': 6944, 'changed_ge3_fraction': 0.6074308755760369, 'mae': 31.934043778801843, 'std_luminance_a': 24.26205544156695, 'std_luminance_b': 31.108007322219837, 'bright_a': 0.10181451612903226, 'bright_b': 0.19470046082949308}
+PASS downstream actual foam/reflection pixels move {'pixels': 4731, 'changed_ge3_fraction': 0.9549778059606848, 'mae': 28.407243007116183, 'std_luminance_a': 18.050158263892765, 'std_luminance_b': 24.698292150706383, 'bright_a': 0.028112449799196786, 'bright_b': 0.08032128514056225}
+PASS manual freeze holds animation and exact visual pixels {'pixels': 9990, 'changed_ge3_fraction': 0.0, 'mae': 0.0, 'std_luminance_a': 17.05481947818725, 'std_luminance_b': 17.05481947818725, 'bright_a': 0.022822822822822823, 'bright_b': 0.022822822822822823}
+PASS button semantics 
+PASS flow toggle visual cascade change despite frozen time {'pixels': 6944, 'changed_ge3_fraction': 0.5865495391705069, 'mae': 31.187403993855607, 'std_luminance_a': 31.117048117766238, 'std_luminance_b': 24.417174495400047, 'bright_a': 0.19498847926267282, 'bright_b': 0.10311059907834101}
+PASS flow toggle does not alter upstream frozen reflection {'pixels': 9990, 'changed_ge3_fraction': 0.0, 'mae': 0.0, 'std_luminance_a': 17.05481947818725, 'std_luminance_b': 17.05481947818725, 'bright_a': 0.022822822822822823, 'bright_b': 0.022822822822822823}
+PASS historical play/pause independent from frozen water time {'start': '2018-01-01', 'date': '2018-01-02', 'time': 81.86336399999999}
+PASS manual resume with historical date stationary {'t0': 81.86336399999999, 't1': 82.896764}
+PASS 2D fallback suspends WebGL time and disables controls 
+PASS return 3D resumes independent visual time 
+PASS root layout no horizontal overflow 
+PASS root errors/network absent {'errors': [], 'net': [], 'console': []}
+PASS dashboard mobile reduced-motion default freezes actual water pixels {'pixels': 4662, 'changed_ge3_fraction': 0.0, 'mae': 0.0, 'std_luminance_a': 18.759059963609303, 'std_luminance_b': 18.759059963609303, 'bright_a': 0.027456027456027456, 'bright_b': 0.027456027456027456}
+PASS dashboard mobile no horizontal overflow 
+PASS mobile touch opt-in re-enables water motion 
+PASS mobile touch pause works 
+PASS dashboard mobile errors/network absent {'errors': [], 'net': [], 'console': []}
+TOTAL 27 27

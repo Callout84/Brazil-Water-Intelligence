@@ -1,0 +1,66 @@
+PASS Valores 7/30/12m Atibainha 7 {'actual': [3.88, 3.74, 9.5], 'expected': [3.8800000000000026, 3.740000000000002, 9.502816556453594], 'old_date': '2026-11-23'}
+PASS Valores 7/30/12m Atibainha 30 {'actual': [6.12, 5.9, 15.86], 'expected': [6.119999999999997, 5.899999999999999, 15.859030837004399], 'old_date': '2026-10-31'}
+PASS Valores 7/30/12m Atibainha 12m {'actual': [20.13, 19.38, 81.9], 'expected': [20.130000000000003, 19.38, 81.89585028478439], 'old_date': '2025-11-30'}
+PASS Valores 7/30/12m Cachoeira 7 {'actual': [1.47, 1.03, 2.04], 'expected': [1.4699999999999989, 1.029999999999994, 2.042233953876075], 'old_date': '2026-11-23'}
+PASS Valores 7/30/12m Cachoeira 30 {'actual': [2.38, 1.66, 3.35], 'expected': [2.3800000000000097, 1.6599999999999966, 3.348811031377529], 'old_date': '2026-10-31'}
+PASS Valores 7/30/12m Cachoeira 12m {'actual': [33.73, 23.5, 84.92], 'expected': [33.730000000000004, 23.499999999999996, 84.91943605236658], 'old_date': '2025-11-30'}
+PASS Valores 7/30/12m Jaguari-Jacareí 7 {'actual': [3.06, 24.69, 5.2], 'expected': [3.059999999999995, 24.689999999999998, 5.20054384772263], 'old_date': '2026-11-23'}
+PASS Valores 7/30/12m Jaguari-Jacareí 30 {'actual': [10.83, 87.47, 21.21], 'expected': [10.829999999999998, 87.46999999999997, 21.206187585666726], 'old_date': '2026-10-31'}
+PASS Valores 7/30/12m Jaguari-Jacareí 12m {'actual': [42.96, 347.12, 226.82], 'expected': [42.959999999999994, 347.12, 226.8215417106652], 'old_date': '2025-11-30'}
+PASS Valores 7/30/12m Paiva Castro 7 {'actual': [-2.68, -0.2, -8.29], 'expected': [-2.6799999999999997, -0.20000000000000018, -8.289514382926075], 'old_date': '2026-11-23'}
+PASS Valores 7/30/12m Paiva Castro 30 {'actual': [-13.52, -1.03, -31.32], 'expected': [-13.520000000000003, -1.0300000000000002, -31.318044938614783], 'old_date': '2026-10-31'}
+PASS Valores 7/30/12m Paiva Castro 12m {'actual': [7.96, 0.61, 36.7], 'expected': [7.959999999999997, 0.6099999999999999, 36.69893960350391], 'old_date': '2025-11-30'}
+PASS Valores 7/30/12m Sistema Cantareira 7 {'actual': [2.98, 29.26, 5.16], 'expected': [2.9809690700000004, 29.25999999999999, 5.157310302925051], 'old_date': '2026-11-23'}
+PASS Valores 7/30/12m Sistema Cantareira 30 {'actual': [9.58, 94.0, 18.7], 'expected': [9.57659236, 94.0, 18.702373602372933], 'old_date': '2026-10-31'}
+PASS Valores 7/30/12m Sistema Cantareira 12m {'actual': [39.79, 390.61, 189.62], 'expected': [39.794816409999996, 390.61, 189.61650478921297], 'old_date': '2025-11-30'}
+PASS Sazonalidade histórica: mês e anos anteriores corretos {'expected': '38,57%', 'n': 240, 'text': 'Faixa indicativa normal (≥60%); sem autorização operacional.\nTendência 30 dias: alta de 9,58 p.p.\nSazonalidade · novembro: média diária de anos anteriores 3
+PASS Ponto de atenção descritivo e data histórica Faixa indicativa normal (≥60%); sem autorização operacional.
+Tendência 30 dias: alta de 9,58 p.p.
+Sazonalidade · novembro: média diária de anos anteriores 38,57%; dia +22,21 p.p. vs média. (240 regist
+PASS Média móvel 30 observações consecutivas {'expected': 55.75057391566666, 'last': 55.750573915666486}
+PASS Referência anterior ao recorte usa base completa explicitada 
+PASS 12 meses usa calendário, 29/02 → 28/02 
+PASS Primeira data não inventa referência 7 DIAS
+Sem observação em 25/12/2017
+— p.p.
+— hm³
+—% rel.
+30 DIAS
+Sem observação em 02/12/2017
+— p.p.
+— hm³
+—% rel.
+12 MESES
+Sem observação em 01/01/2017
+— p.p.
+— hm³
+—% rel.
+PASS Sazonalidade sem históricos anteriores é indisponível 
+PASS Previsão única é comparação de barras na mesma data-alvo {'traces': [{'name': 'Previsão D+7', 'type': 'bar', 'mode': None, 'x': ['2026-12-07'], 'y': [62.7542617], 'hovertemplate': 'Alvo: %{customdata[0]}<br>Previsto: %{customdata[1]}<br>Origem: %{customdata
+PASS Eixo único exibe só DD/MM/AAAA {'type': 'category', 'tickvals': ['2026-12-07'], 'ticktext': ['07/12/2026']}
+PASS Previsão e checagem externa valores/legendas distintas [{'name': 'Previsão D+7', 'type': 'bar', 'mode': None, 'x': ['2026-12-07'], 'y': [62.7542617], 'hovertemplate': 'Alvo: %{customdata[0]}<br>Previsto: %{customdata[1]}<br>Origem: %{customdata[2]}<br>Ver
+PASS Tooltip em português e alvo/origem dd/mm [['07/12/2026', '62,75%', '30/11/2026', '2']]
+PASS Tooltip efetivo do Plotly com data, previsão e origem em português Previsão experimental D+7Alvo: 07/12/2026Previsto: 62,75%Origem: 30/11/2026Versão: 2
+PASS D+7 e checagem retrospectiva claramente documentados 
+PASS Reservatório individual não recebe modelo do sistema 
+PASS Novos KPIs responsivos 390px sem overflow {'w': 390, 'doc': 390, 'cards': [[117, 117], [117, 117], [117, 117]]}
+PASS Sem erros inesperados nem rede externa {'errors': [], 'network': [], 'unexpected': []}
+PASS Fixture: denominador zero impede somente divisão relativa 7 DIAS
+Base 23/11/2026
++60,78 p.p.
++596,61 hm³
+—% rel.
+PASS Fixture: dado ausente mantém p.p., hm³ e relativo indisponíveis 30 DIAS
+Sem observação em 31/10/2026
+— p.p.
+— hm³
+—% rel.
+PASS Fixture: data selecionada sem percentual não cria movimento analítico Percentual ausente na data selecionada; sem estimativa.
+Tendência 30 dias indisponível.
+Sazonalidade · novembro: média diária de anos anteriores 38,57%. (240 registros / 8 anos).
+3 de 3 comparações em
+PASS Fixture: múltiplos alvos, eixo cronológico, datas reais sem horas {'type': 'date', 'tickvals': ['2026-11-20', '2026-12-07', '2026-12-14'], 'ticktext': ['20/11/2026', '07/12/2026', '14/12/2026']}
+PASS Fixture: três séries sem interpolação; observação Gold e externa separadas [{'name': 'Previsão D+7', 'type': 'scatter', 'mode': 'markers', 'x': ['2026-11-20', '2026-12-07', '2026-12-14'], 'y': [55.25, 62.7542617, 65.25], 'hovertemplate': 'Alvo: %{customdata[0]}<br>Previsto: 
+PASS Fixture: alvo sem observação não recebe valor zero 
+PASS Sem erros inesperados nem rede externa {'errors': [], 'network': [], 'unexpected': []}
+TOTAL 38/38

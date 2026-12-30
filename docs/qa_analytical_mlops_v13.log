@@ -1,0 +1,42 @@
+AQUA NEXUS v1.3 — QA focal MLOps (execução local)
+Execução: 2026-12-30, com script scripts/qa_analytical_mlops.py sobre o HTML offline.
+Comando: CHROMIUM=/tmp/aqua-chromium/chromium LD_LIBRARY_PATH=/tmp/aqua-chromium python scripts/qa_analytical_mlops.py --out /tmp/aqua_mlops_qa
+SHA-256 HTML testado, idêntico em index.html e dashboard/index.html: c2c5202ad01332e63a0a2035344c85b32edd9a43514c8101dd5a7e0b3e516800
+Navegador: Chromium 131.0.6778.0 (versão consultada posteriormente no mesmo executável utilizado).
+Resultado do processo: código de saída 0.
+Saída registrada da execução original (não reexecutada para este relatório):
+
+PASS HTMLs identical
+PASS Champion identity and real active version
+PASS Four separately visible eligibility criteria
+PASS Dataset criterion from snapshot
+PASS Minimum days criterion from monitor
+PASS Drift criterion from consecutive real windows
+PASS Technical/operational decision separated
+PASS Detailed real reasons instead of only drift alert
+PASS No action control in eligibility panel
+PASS Four independent metric/partition comparisons
+PASS Actual MAE/RMSE comparison 1
+PASS Actual MAE/RMSE comparison 2
+PASS Actual MAE/RMSE comparison 3
+PASS Actual MAE/RMSE comparison 4
+PASS Candidate metrics preserved
+PASS Candidate details expand and remain legible
+PASS Real monthly drift observations and thresholds
+PASS Actual experiments (runs and partition status)
+PASS Actual model versions retained
+PASS Exact event count and no invented rollback
+PASS Registered rejection reason retained
+PASS Audit helper present in compiled entrypoint
+PASS Exact three-gate conjunction
+PASS Missing snapshot never asserts permission or metrics
+PASS Threshold pass is technical eligibility only
+PASS Nonconsecutive PSI months fail gate
+PASS Inconsistent exported decision cannot authorize
+PASS Unmatched active version prevents metric attribution
+PASS Zero baseline denominator returns unavailable
+PASS MLOps audit scope not silently changed by filter
+PASS Responsive page without viewport overflow
+PASS Four eligibility cards fit mobile width
+PASS No uncaught JS or external requests during QA
+33 verificações MLOps v1.3 aprovadas.
