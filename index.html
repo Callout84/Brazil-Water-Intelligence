@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>AQUA NEXUS v1.2 • Brazil Water Intelligence</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>AQUA NEXUS v1.3 • Brazil Water Intelligence</title>
 <style>
 :root{--bg:#06121f;--panel:#0c2234;--panel2:#123149;--border:#23455b;--cyan:#06b6d4;--blue:#60a5fa;--mint:#34d399;--txt:#e6f3fc;--muted:#9bb4c6;--warn:#fbbf24;--bad:#fb7185;--side:244px}*{box-sizing:border-box}html{scrollbar-color:#29485d #06121f}body{margin:0;background:radial-gradient(ellipse at 65% 0,#0d2636 0%,transparent 45%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:14px;font-variant-numeric:tabular-nums}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;z-index:99;background:#102b40;padding:10px}button,select,input{background:#0a1b2a;color:var(--txt);border:1px solid var(--border);border-radius:6px;padding:9px 11px;font:inherit;min-height:36px}button{cursor:pointer;white-space:nowrap}button:hover,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:#0d6980;border-color:#119bb0;color:white;font-weight:650}.ghost{background:#0a1d2b}a{color:#67d8f1}.fine,small{color:var(--muted);font-size:12px;line-height:1.5}.eyebrow,.section-label,.nav-caption{font-size:10px;letter-spacing:.15em;color:#57c1d3;font-weight:750}.eyebrow{margin:0 0 4px}.status-point{display:inline-block;width:8px;height:8px;background:var(--mint);border-radius:50%;box-shadow:0 0 8px #34d39966;margin-right:7px}.status-point.warning{background:var(--warn);box-shadow:none}.status-point.missing{background:#8191a4;box-shadow:none}
 #side{position:fixed;inset:0 auto 0 0;width:var(--side);border-right:1px solid #224357;background:linear-gradient(155deg,#112c3f,#091a2a 65%);display:flex;flex-direction:column;z-index:10;transition:width .16s}.brand{display:flex;align-items:center;gap:9px;padding:24px 12px 18px;white-space:nowrap;border-bottom:1px solid #27455a}.brandmark{font-size:35px;line-height:1;color:#64d6e5}.brand b,.brand strong{font-size:17px;letter-spacing:.055em}.brand strong{color:#36cce1;margin-left:3px}.brand small{display:block;font-size:7px;letter-spacing:.08em;color:#b1cddd;margin-top:2px}.brand button{font-size:16px;padding:3px 6px;min-height:29px;margin-left:auto}.sidebar-body{padding:19px 13px;display:flex;flex:1;flex-direction:column}.nav-caption{margin:4px 8px 12px}nav{display:grid;gap:7px}.navbutton{display:flex;align-items:center;text-align:left;gap:13px;border:1px solid transparent;background:transparent;color:#b8d0de;font-size:13px;padding:13px 12px}.navbutton i{font-style:normal;color:#7fb1c4;font-size:19px;line-height:1}.navbutton.active{border-color:#22869a;background:linear-gradient(90deg,#124c60aa,#1d394d55);box-shadow:inset 3px 0 var(--cyan);color:#f0faff}.side-footer{margin-top:auto;padding:13px 10px;border:1px solid #244657;border-radius:7px;font-size:10px;letter-spacing:.08em;color:#b9e3e2}.side-footer small{letter-spacing:0}.byline{padding:7px 10px 0;font-size:11px;color:#b8dae5;font-weight:bold}.byline span{font-size:9px;letter-spacing:.05em;color:#81a5b8;font-weight:500}body.collapsed{--side:64px}body.collapsed .brand{padding:17px 6px;display:grid;justify-items:center}body.collapsed .brand>span:nth-child(2),body.collapsed .navbutton span,body.collapsed .nav-caption,body.collapsed .side-footer,body.collapsed .byline{display:none}body.collapsed .brand button{margin:0}body.collapsed .sidebar-body{padding:15px 6px}body.collapsed .navbutton{justify-content:center;padding:12px 5px}
@@ -48,6 +48,49 @@ main{padding:22px 24px;max-width:2100px}
 @media(max-width:1100px){:root{--side:184px}.scene{height:440px}.scene-readout{width:173px}.executive-grid{grid-template-columns:minmax(0,2.65fr) minmax(190px,1fr)}}
 @media(max-width:850px){:root{--side:64px}.executive-grid{grid-template-columns:1fr}.kpis{grid-template-rows:auto}.scene{height:clamp(365px,53vh,520px)}}
 @media(max-width:480px){:root{--side:0px}main{padding:67px 10px 15px}.scene{height:410px}.sceneLegend{left:7px;top:6px;max-width:calc(100% - 14px)}.sceneLegend button{font-size:9px}.scene-readout{left:7px;top:77px;width:154px;padding:7px 8px}.readout-top{font-size:7px}#sceneLevel{font-size:28px}#sceneName{font-size:10px}.scene-feature{right:6px;bottom:36px;width:calc(100% - 12px);padding:7px;font-size:9px}.feature-buttons button{min-height:29px}#sceneTips{left:7px;font-size:8px;bottom:7px;max-width:94%}.scene-controls{gap:5px}.scene-panel{padding:8px}}
+
+/* v1.3 — MLOps: evidências do snapshot, sem ações de treinamento. */
+#mlops .ml-eligibility{margin-top:12px;padding:15px;min-width:0}
+#mlops .ml-eligibility-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#mlops .ml-eligibility-head h2{margin:4px 0 10px}
+#mlops .ml-gate-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+#mlops .ml-gate{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:10px 12px;border:1px solid #325268;border-radius:7px;background:#081c2a99}
+#mlops .ml-gate strong{font-size:13px;color:#e3f2fa}
+#mlops .ml-gate p{font-size:11px;margin:0;line-height:1.5;color:#b8d5e5;overflow-wrap:anywhere}
+#mlops .ml-pill{display:inline-block;border:1px solid #476174;border-radius:5px;padding:4px 7px;font-size:11px;font-weight:650;line-height:1.3;color:#d2e3ee;background:#203746;white-space:normal}
+#mlops .ml-pill.pass{border-color:#278b6d;color:#8bf4c9;background:#133f34}
+#mlops .ml-pill.fail{border-color:#b27c31;color:#fde68a;background:#48371c}
+#mlops .ml-pill.unknown{border-color:#718699;color:#cbd5e1;background:#293b49}
+#mlops .ml-reasons{margin-top:10px;padding:9px 11px;border-left:2px solid #409bb4;background:#0c2638}
+#mlops .ml-reasons strong{font-size:12px;color:#dcecf5}
+#mlops .ml-reasons ul{margin:5px 0;padding-left:18px;font-size:12px;color:#c2d9e6;line-height:1.5}
+#mlops .ml-reasons .fine{margin:5px 0 0}
+#mlops .ml-all-metrics{margin-top:9px;font-size:12px;color:#9bdff0}
+#mlops .ml-all-metrics summary{cursor:pointer;padding:7px 0}
+#mlops #comparisonTable table th,#mlops #comparisonTable table td{padding:7px}
+#mlops #comparisonTable .ml-positive{color:#8bf4c9;font-weight:650}
+#mlops #comparisonTable .ml-negative{color:#fca5a5;font-weight:650}
+#mlops #promotionTable td:nth-child(4){min-width:180px;max-width:320px;white-space:normal;line-height:1.4;overflow-wrap:anywhere}
+#mlops #promotionTable,#mlops #trainTable,#mlops #versionTable,#mlops #comparisonTable,#mlops #metricsTable{max-width:100%}
+@media(max-width:1150px){#mlops .ml-gate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){#mlops .ml-gate-grid{grid-template-columns:minmax(0,1fr)}#mlops .ml-eligibility{padding:10px}#mlops .ml-eligibility-head{align-items:flex-start}}
+
+/* v1.3 analytical intelligence — compact descriptive context, not operational alerts. */
+.executive-context{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(260px,1fr);gap:10px;margin:0 0 12px;align-items:stretch}
+.delta-section{min-width:0}.context-heading{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin:0 0 6px}.context-heading small{font-size:10px;color:var(--muted)}
+.delta-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.delta-card{padding:9px 11px;min-width:0;border-left:2px solid #406f88;font-variant-numeric:tabular-nums}
+.delta-top{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px;color:#c6e8ef;font-size:10px;font-weight:700;letter-spacing:.025em}.delta-top small{font-weight:400;color:var(--muted);font-size:9px;letter-spacing:0}
+.delta-card strong{display:block;font-size:clamp(20px,1.85vw,30px);font-weight:700;line-height:1.18;margin:4px 0 5px;white-space:nowrap}.delta-card strong small{font-size:.55em;font-weight:600}
+.delta-up{color:var(--mint)}.delta-down{color:var(--bad)}.delta-neutral{color:var(--txt)}
+.delta-sub{display:flex;gap:4px 9px;flex-wrap:wrap;font-size:11px;color:#c5dce8}
+.context-note{font-size:10px;line-height:1.3;color:var(--muted);margin:5px 0 0}
+.attention-card{padding:9px 11px;min-width:0}.attention-card ul{list-style:none;padding:0;margin:3px 0;display:grid;gap:4px;font-size:11px;line-height:1.32}
+.attention-card li{padding-left:11px;position:relative;color:#c8dfeb}.attention-card li:before{content:'•';position:absolute;left:0;color:var(--blue)}.attention-card li.attention-warning:before{color:var(--warn)}.attention-card li.attention-warning{color:#f4d68a}
+.forecast-plot{height:290px}#forecastStatus{line-height:1.45}
+@media(max-width:1100px){.executive-context{grid-template-columns:minmax(0,1.9fr) minmax(215px,1fr)}.delta-top{display:block}.delta-top small{display:block;margin-top:2px}.delta-card{padding:8px 7px}.delta-sub{font-size:10px}.attention-card{padding:8px}}
+@media(max-width:850px){.executive-context{grid-template-columns:1fr;gap:6px}.delta-top{display:flex}.delta-card strong{font-size:24px}.attention-card ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.delta-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.delta-card{padding:7px 5px}.delta-top{display:block}.delta-top small{font-size:8px}.delta-card strong{font-size:18px}.delta-sub{font-size:9px;gap:3px}.attention-card ul{grid-template-columns:1fr;font-size:10px}.forecast-plot{height:310px}.context-heading{gap:3px}}
 </style>
 </head>
 <body>
@@ -55,13 +98,17 @@ main{padding:22px 24px;max-width:2100px}
 <aside id="side" aria-label="Navegação principal">
 <div class="brand"><span class="brandmark">◈</span><span><b>AQUA</b><strong>NEXUS</strong><small>BRAZIL WATER INTELLIGENCE</small></span><button id="menu" aria-label="Recolher menu" aria-expanded="true">☰</button></div>
 <div class="sidebar-body"><p class="nav-caption">CENTRAL HÍDRICA</p><nav id="nav"><button class="navbutton active" data-view="executive" aria-label="Visão executiva" title="Visão executiva"><i>◈</i><span>Visão executiva</span></button><button class="navbutton" data-view="historical" aria-label="Séries históricas" title="Séries históricas"><i>▥</i><span>Séries históricas</span></button><button class="navbutton" data-view="mlops" aria-label="MLOps Control Center" title="MLOps Control Center"><i>⌘</i><span>MLOps Control Center</span></button><button class="navbutton" data-view="governance" aria-label="Governança e fontes" title="Governança e fontes"><i>◎</i><span>Governança & fontes</span></button></nav>
-<div class="side-footer"><span class="status-point"></span> DADOS HISTÓRICOS<br><small>Não é telemetria em tempo real.</small></div><p class="byline">HEWERSON FRANCELINO<br><span>PORTFÓLIO EDUCACIONAL · V1.2</span></p>
+<div class="side-footer"><span class="status-point"></span> DADOS HISTÓRICOS<br><small>Não é telemetria em tempo real.</small></div><p class="byline">HEWERSON FRANCELINO<br><span>PORTFÓLIO EDUCACIONAL · V1.3</span></p>
 </div></aside>
 <main id="main">
 <header><div><p class="eyebrow">01 / FUTURE INTELLIGENCE SERIES</p><h1 id="viewTitle">Central hídrica 3D</h1><p class="subtitle">Sistema Cantareira <span> · </span> monitoramento histórico e inteligência analítica</p></div><div class="header-right"><span class="pill" id="coverage">Carregando base</span><span class="pill">ANA / SAR</span><span class="pill warning">SEM TELEMETRIA AO VIVO</span></div></header>
 <div class="toolbar" aria-label="Filtros sincronizados"><label>Reservatório<select id="reservoir"></select></label><label>De<input type="date" id="start"></label><label>Até<input type="date" id="end"></label><button id="reset" class="ghost">Restaurar</button><button id="csv" class="primary">↓ CSV do recorte</button><p id="filterNotice" role="status"></p></div>
 <section id="executive" class="view active" aria-label="Visão executiva">
 <div class="statusbar" aria-live="polite"><div><span class="status-point" id="statusDot"></span><b id="currentStatus">Carregando</b><span id="statusDetail"></span></div><span id="observedCount"></span></div>
+<section class="executive-context" aria-label="Evolução temporal e pontos de atenção">
+<div class="delta-section"><div class="context-heading"><span class="section-label">EVOLUÇÃO DO VOLUME ÚTIL</span><small>Comparação por data exata na base completa (pode anteceder o recorte).</small></div><div id="deltaCards" class="delta-cards"></div><p class="context-note">p.p. = diferença entre percentuais; % rel. = variação do percentual observado sobre a base (indisponível se zero); hm³ = diferença do volume armazenado.</p></div>
+<aside class="panel attention-card" aria-label="Pontos de atenção"><div class="context-heading"><span class="section-label">PONTOS DE ATENÇÃO</span></div><ul id="attentionList"></ul><p class="context-note">Leitura histórica descritiva, não alerta operacional.</p></aside>
+</section>
 <div class="executive-grid">
 <div class="panel scene-panel"><div class="panel-heading"><div><span class="section-label">01 / DIGITAL TWIN</span><h2>Central de controle dos reservatórios</h2></div><span class="tag">CENÁRIO 3D CONCEITUAL</span></div>
 <div id="sceneContainer" class="scene"><div class="scene-grid"></div><div id="sceneLegend" class="sceneLegend"></div><div id="sceneTips">Arraste para orbitar • roda do mouse para zoom • clique para selecionar</div><div id="fallback" hidden><div class="fallback-title">Vista esquemática 2D</div><div id="fallbackCards"></div></div><div id="sceneReadout" class="scene-readout"><div class="readout-top"><span>VOLUME ÚTIL OBSERVADO</span><span id="sceneDate">—</span></div><div id="sceneName">—</div><strong id="sceneLevel">—</strong><small>ANA / SAR · ALTURA ILUSTRATIVA</small></div><div id="sceneFeature" class="scene-feature"><div id="sceneDescription">Explore a estrutura genérica. O escoamento é meramente ilustrativo.</div><div class="feature-buttons"><button data-feature="reservatorio">Reservatório</button><button data-feature="barragem">Barragem</button><button data-feature="jusante">Jusante</button></div></div><div id="sceneHUD"><span class="crosshair">⌖</span><small>AQUA NEXUS // SCENE</small></div></div>
@@ -74,15 +121,15 @@ main{padding:22px 24px;max-width:2100px}
 <div class="panel kpi split"><div><span>AFLUÊNCIA</span><div class="value" id="kpiIn">—</div><small>m³/s</small></div><div><span>DEFLUÊNCIA</span><div class="value" id="kpiOut">—</div><small>m³/s · jusante</small></div></div>
 </div>
 </div>
-<div class="analytics-grid"><div class="panel chartpanel"><div class="panel-heading"><div><span class="section-label">02 / SÉRIE HISTÓRICA</span><h2>Volume útil (%) e data selecionada</h2></div><button id="plotPng" class="ghost">↓ PNG</button></div><div class="plot" id="volumePlot"></div></div><div class="panel chartpanel"><div class="panel-heading"><div><span class="section-label">03 / COMPARATIVO</span><h2>Reservatórios na mesma data</h2></div></div><div id="compareRows"></div><p class="fine">O sistema usa soma de volumes úteis / capacidade conjunta, nunca soma de percentuais.</p></div></div>
+<div class="analytics-grid"><div class="panel chartpanel"><div class="panel-heading"><div><span class="section-label">02 / SÉRIE HISTÓRICA</span><h2>Volume útil (%) e data selecionada</h2></div><button id="plotPng" class="ghost">↓ PNG</button></div><div class="plot" id="volumePlot"></div><p class="fine">Média móvel retrospectiva de 30 dias, somente com 30 observações válidas consecutivas no recorte; não é previsão.</p></div><div class="panel chartpanel"><div class="panel-heading"><div><span class="section-label">03 / COMPARATIVO</span><h2>Reservatórios na mesma data</h2></div></div><div id="compareRows"></div><p class="fine">O sistema usa soma de volumes úteis / capacidade conjunta, nunca soma de percentuais.</p></div></div>
 </section>
 <section id="historical" class="view" aria-label="Séries históricas"><div class="panel chartpanel"><div class="panel-heading"><div><span class="section-label">OBSERVAÇÕES DA FONTE</span><h2>Comparação histórica entre reservatórios</h2></div><button id="historyPng">↓ PNG</button></div><div id="historyPlot" class="plot tall"></div></div><div class="analytics-grid"><div class="panel chartpanel"><div class="panel-heading"><h2>Afluência e defluência</h2></div><div id="flowPlot" class="plot"></div><p class="fine">Defluência imediatamente a jusante; não representa todas as transferências do sistema.</p></div><div class="panel chartpanel"><div class="panel-heading"><h2>Volume médio mensal (%)</h2></div><div id="monthPlot" class="plot"></div></div></div><div class="panel tablepanel"><div class="panel-heading"><h2>Últimos registros do recorte</h2></div><div class="tablewrap" id="recentTable"></div></div></section>
 <section id="mlops" class="view" aria-label="MLOps Control Center"><div class="statusbar"><div><span class="status-point"></span><b>REPRODUÇÃO HISTÓRICA / EXECUÇÃO LOCAL</b></div><span>GitHub Pages não executa Python, MLflow nem FastAPI</span></div>
-<div class="ml-summary" id="mlSummary"></div><div class="analytics-grid"><div class="panel chartpanel"><h2>Previsão experimental · até 7 dias</h2><div id="forecastPlot" class="plot"></div><p class="fine">Horizonte fixo D+7; origem no fim da base ou data histórica. Não é monitoramento atual.</p><div id="externalCheck"></div></div><div class="panel chartpanel"><h2>Comparação com baseline</h2><div id="metricsTable" class="tablewrap"></div></div></div>
-<div class="analytics-grid"><div class="panel chartpanel"><h2>Data drift na reprodução</h2><div id="driftPlot" class="plot"></div></div><div class="panel chartpanel"><h2>Erros com resultados observados</h2><div id="errorsPlot" class="plot"></div></div></div>
-<div class="panel tablepanel"><h2>Histórico de treinamento</h2><div id="trainTable" class="tablewrap"></div></div><div class="analytics-grid"><div class="panel tablepanel"><h2>Versões registradas</h2><div id="versionTable" class="tablewrap"></div></div><div class="panel tablepanel"><h2>Promoção, rejeição e rollback</h2><div id="promotionTable" class="tablewrap"></div></div></div><div class="panel" id="mlNotes"></div></section>
-<section id="governance" class="view" aria-label="Governança e fontes"><div class="analytics-grid"><div class="panel"><span class="section-label">GOVERNANÇA</span><h2>Fonte, recorte e limites</h2><p>ANA — Sistema de Acompanhamento de Reservatórios (SAR). Dados históricos observados, sujeitos a revisão pela fonte. A visualização não representa as condições atuais.</p><a href="https://www.ana.gov.br/sar/" target="_blank" rel="noopener">Consultar SAR / ANA ↗</a><div id="metadata"></div><p>Ausência de dado permanece ausente. Não há telemetria, interpolação de registros faltantes nem equivalência do percentual com a altura da água. A maquete 3D não reproduz a geometria real de reservatórios e barragens.</p></div><div class="panel"><span class="section-label">ARQUITETURA</span><h2>Bronze → Silver → Gold</h2><div class="pipeline"><b>Bronze</b><span>→</span><b>Silver</b><span>→</span><b>Gold</b><span>→</span><b>Dashboard</b></div><p>O dashboard estático empacota a base analítica e o estado MLOps de uma execução verificada. A API, banco e treinamento são componentes locais e separados.</p><h3>Identidade do autor</h3><p>Hewerson Francelino, estudante iniciante de Data Science na Alura, ainda sem ensino superior, em busca da primeira oportunidade profissional na área. Projeto idealizado e orientado pelo autor, com desenvolvimento, automação e validação assistidos por IA.</p><p>Three.js e Plotly.js, sob licenças MIT. Modelos 3D procedurais originais.</p></div></div></section>
-<footer>AQUA NEXUS v1.2 · Projeto educacional de Data Science & MLOps · Dados históricos e modelagem 3D conceitual · Não constitui serviço oficial de monitoramento.</footer></main>
+<div class="ml-summary" id="mlSummary"></div><div class="panel ml-eligibility" id="retrainEligibility"></div><div class="analytics-grid"><div class="panel chartpanel"><h2>Previsão experimental · D+7</h2><div id="forecastPlot" class="plot forecast-plot"></div><p class="fine" id="forecastStatus">Horizonte fixo de sete dias; previsão registrada, não monitoramento atual.</p><div id="externalCheck"></div></div><div class="panel chartpanel"><span class="section-label">VALIDAÇÃO TEMPORAL · MESMA PARTIÇÃO</span><h2>Baseline × Champion</h2><div id="comparisonTable" class="tablewrap"></div><p class="fine" id="comparisonNote"></p><details class="ml-all-metrics"><summary>Ver métricas de todos os candidatos</summary><div id="metricsTable" class="tablewrap"></div></details></div></div>
+<div class="analytics-grid"><div class="panel chartpanel"><h2>Data drift por período</h2><div id="driftPlot" class="plot"></div><p class="fine" id="driftContext"></p></div><div class="panel chartpanel"><h2>Erros com resultados observados</h2><div id="errorsPlot" class="plot"></div></div></div>
+<div class="panel tablepanel"><h2>Histórico de experimentos</h2><p class="fine" id="runSummary"></p><div id="trainTable" class="tablewrap"></div></div><div class="analytics-grid"><div class="panel tablepanel"><h2>Versões registradas</h2><div id="versionTable" class="tablewrap"></div></div><div class="panel tablepanel"><h2>Promoção, rejeição e rollback</h2><p class="fine" id="eventSummary"></p><div id="promotionTable" class="tablewrap"></div></div></div><div class="panel" id="mlNotes"></div></section>
+<section id="governance" class="view" aria-label="Governança e fontes"><div class="analytics-grid"><div class="panel"><span class="section-label">GOVERNANÇA</span><h2>Fonte, recorte e limites</h2><p>ANA — Sistema de Acompanhamento de Reservatórios (SAR). Dados históricos observados, sujeitos a revisão pela fonte. A visualização não representa as condições atuais.</p><a href="https://www.ana.gov.br/sar/" target="_blank" rel="noopener">Consultar SAR / ANA ↗</a><div id="metadata"></div><p>Ausência de dado permanece ausente. Não há telemetria, interpolação de registros faltantes nem equivalência do percentual com a altura da água. A maquete 3D não reproduz a geometria real de reservatórios e barragens.</p></div><div class="panel"><span class="section-label">ARQUITETURA</span><h2>Bronze → Silver → Gold</h2><div class="pipeline"><b>Bronze</b><span>→</span><b>Silver</b><span>→</span><b>Gold</b><span>→</span><b>Dashboard</b></div><p>O dashboard estático empacota a base analítica e o estado MLOps de uma execução verificada. A API, banco e treinamento são componentes locais e separados.</p><h3>Identidade do autor</h3><p>Hewerson Francelino, estudante iniciante de Data Science na Alura, ainda sem ensino superior, com intenção de ingressar futuramente na faculdade e em busca da primeira oportunidade profissional na área. Projeto idealizado e orientado pelo autor, com desenvolvimento, automação e validação assistidos por IA.</p><p>Three.js e Plotly.js, sob licenças MIT. Modelos 3D procedurais originais.</p></div></div></section>
+<footer>AQUA NEXUS v1.3 · Projeto educacional de Data Science & MLOps · Dados históricos e modelagem 3D conceitual · Não constitui serviço oficial de monitoramento.</footer></main>
 <script>console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),
 /**
  * @license
@@ -133,6 +180,51 @@ function refreshRange(){state.rangeDates=dates.filter(d=>d>=state.from&&d<=state
 function rangeRows(){return (series.get(state.reservoir)||[]).filter(r=>r.date>=state.from&&r.date<=state.to)}
 function previousVolume(){const pos=dates.indexOf(state.date);if(pos<0)return null;for(let i=pos-1;i>=0;i--){let r=rec(dates[i],state.reservoir);if(valid(r?.volume_pct))return r}return null}
 function threshold(v){if(!valid(v))return'Indisponível';if(v>=60)return'Normal';if(v>=40)return'Atenção';if(v>=30)return'Alerta';if(v>=20)return'Restrição';return'Especial'}
+// Descriptive indicators: exact calendar targets; no substitute for a missing reading.
+const brDate=iso=>typeof iso==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(iso)?iso.split('-').reverse().join('/'):'—';
+const signed=(v,d=2)=>valid(v)?(v>0?'+':'')+fmt(v,d):'—';
+const pct2=v=>valid(v)?fmt(v,2)+'%':'—';
+function calendarReference(date,span){
+ if(!date||brDate(date)==='—')return null;
+ const d=new Date(date+'T00:00:00Z');if(!Number.isFinite(d.getTime()))return null;
+ if(span==='12m'){const year=d.getUTCFullYear()-1,month=d.getUTCMonth(),day=d.getUTCDate();const last=new Date(Date.UTC(year,month+1,0)).getUTCDate();return new Date(Date.UTC(year,month,Math.min(day,last))).toISOString().slice(0,10)}
+ d.setUTCDate(d.getUTCDate()-Number(span));return d.toISOString().slice(0,10)
+}
+function comparisonAt(name,date,span){
+ const reference=calendarReference(date,span),now=rec(date,name),prior=reference?rec(reference,name):null;
+ const pp=valid(now?.volume_pct)&&valid(prior?.volume_pct)?now.volume_pct-prior.volume_pct:null;
+ const hm3=valid(now?.volume_hm3)&&valid(prior?.volume_hm3)?now.volume_hm3-prior.volume_hm3:null;
+ const relative=valid(pp)&&prior.volume_pct!==0?100*pp/prior.volume_pct:null;
+ return {reference,referenceObserved:valid(prior?.volume_pct)||valid(prior?.volume_hm3),previousPct:valid(prior?.volume_pct)?prior.volume_pct:null,pp,hm3,relative}
+}
+const monthNames=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const seasonBuckets=new Map();
+for(const n of ordered){const groups=new Map();for(const r of series.get(n)||[]){if(!valid(r.volume_pct))continue;const key=r.date.slice(0,7);let a=groups.get(key);if(!a){a={sum:0,n:0};groups.set(key,a)}a.sum+=r.volume_pct;a.n++}seasonBuckets.set(n,groups)}
+function sameMonthContext(name,date){
+ const r=rec(date,name),month=date?.slice(5,7),year=date?.slice(0,4);if(!month||!year)return {mean:null,n:0,years:0,delta:null};
+ let sum=0,n=0,years=0;for(const [key,a] of seasonBuckets.get(name)||[]){if(key.slice(5,7)===month&&key.slice(0,4)<year){sum+=a.sum;n+=a.n;years++}}
+ const mean=n?sum/n:null;return {mean,n,years,delta:valid(mean)&&valid(r?.volume_pct)?r.volume_pct-mean:null}
+}
+function executiveContext(){
+ const refs=[comparisonAt(state.reservoir,state.date,'7'),comparisonAt(state.reservoir,state.date,'30'),comparisonAt(state.reservoir,state.date,'12m')];
+ const cards=refs.map((c,i)=>{const label=['7 dias','30 dias','12 meses'][i],tone=!valid(c.pp)?'neutral':c.pp>0?'up':c.pp<0?'down':'neutral';
+ const ref=c.referenceObserved?'Base '+brDate(c.reference):'Sem observação em '+brDate(c.reference);
+ return '<div class="panel delta-card" data-span="'+['7','30','12m'][i]+'"><div class="delta-top"><span>'+label.toUpperCase()+'</span><small>'+esc(ref)+'</small></div><strong class="delta-'+tone+'" data-field="pp">'+signed(c.pp)+' <small>p.p.</small></strong><div class="delta-sub"><span data-field="hm3">'+signed(c.hm3)+' hm³</span><span data-field="relative">'+signed(c.relative)+'% rel.</span></div></div>'});
+ $('deltaCards').innerHTML=cards.join('');
+ const r=rec(state.date,state.reservoir),v=r?.volume_pct,d30=refs[1],missing=refs.filter(c=>!valid(c.pp)).length,same=sameMonthContext(state.reservoir,state.date),month=monthNames[Number(state.date?.slice(5,7))-1]||'mês';
+ const items=[];
+ if(!valid(v))items.push(['neutral','Percentual ausente na data selecionada; sem estimativa.']);
+ else if(state.reservoir===systemName&&threshold(v)!=='Normal')items.push(['warning','Faixa indicativa: '+threshold(v)+'. Não é decisão operacional.']);
+ else if(state.reservoir===systemName)items.push(['neutral','Faixa indicativa normal (≥60%); sem autorização operacional.']);
+ else items.push(['neutral','Reservatório individual; sem classificação oficial de risco.']);
+ if(valid(d30.pp))items.push([d30.pp<0?'warning':'neutral','Tendência 30 dias: '+(d30.pp>0?'alta':d30.pp<0?'queda':'estabilidade')+' de '+fmt(Math.abs(d30.pp),2)+' p.p.']);
+ else items.push(['neutral','Tendência 30 dias indisponível.']);
+ if(valid(same.mean))items.push(['neutral', 'Sazonalidade · '+month+': média diária de anos anteriores '+pct2(same.mean)+(valid(same.delta)?'; dia '+signed(same.delta)+' p.p. vs média.':'.')+' ('+same.n+' registros / '+same.years+' anos).']);
+ else items.push(['neutral','Sazonalidade: sem registros do mesmo mês em anos anteriores.']);
+ if(missing)items.push(['neutral',missing+' de 3 comparações em p.p. indisponíveis; não são zero.']);
+ $('attentionList').innerHTML=items.map(([tone,text])=>'<li class="attention-'+tone+'">'+esc(text)+'</li>').join('');
+}
+function rolling30(values){let sum=0,n=0;return values.map((v,i)=>{if(valid(v)){sum+=v;n++}if(i>=30&&valid(values[i-30])){sum-=values[i-30];n--}return i>=29&&n===30?sum/30:null})}
 function updateExecutive(){
  const r=rec(state.date,state.reservoir),v=r?.volume_pct;
  $('selectedReservoir').textContent=state.reservoir||'Sem dados';$('kpiVolume').textContent=percent(v);$('levelBar').style.width=valid(v)?clamp(v,0,100)+'%':'0%';
@@ -143,6 +235,7 @@ function updateExecutive(){
  $('statusDot').className='status-point '+(!valid(v)?'missing':state.reservoir===systemName&&label!=='Normal'?'warning':'');
  $('statusDetail').textContent=state.reservoir===systemName?'Faixa indicativa por volume diário; não é autorização operacional.':'Percentual do reservatório selecionado; sem classificação de risco oficial.';
  $('observedCount').textContent=lakes.filter(n=>valid(rec(state.date,n)?.volume_pct)).length+'/'+lakes.length+' reservatórios com observação em '+(state.date||'—');
+ executiveContext();
  $('compareRows').innerHTML=lakes.map(n=>{const x=rec(state.date,n)?.volume_pct;return '<div class="compareRow '+(state.reservoir===n?'active':'')+'"><button data-lake="'+esc(n)+'">'+esc(n)+'</button><div class="progress"><div style="width:'+(valid(x)?clamp(x,0,100):0)+'%"></div></div><b>'+percent(x)+'</b></div>'}).join('');
  const last=(series.get(state.reservoir)||[]).filter(x=>x.date<=state.date&&valid(x.volume_pct)).slice(-31);
  if(last.length>1){let mn=Math.min(...last.map(x=>x.volume_pct)),mx=Math.max(...last.map(x=>x.volume_pct)),p=last.map((x,i)=> (i*240/(last.length-1)).toFixed(1)+','+(39-35*(x.volume_pct-mn)/Math.max(mx-mn,.1)).toFixed(1)).join(' ');$('spark').innerHTML='<defs><linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2cd9e3" stop-opacity=".35"/><stop offset="100%" stop-color="#2cd9e3" stop-opacity=".02"/></linearGradient></defs><polygon fill="url(#sparkFill)" points="0,44 '+p+' 240,44"/><polyline points="'+p+'" fill="none" stroke="#59d9e6" stroke-width="1.7"/>'}else $('spark').innerHTML='';
@@ -151,7 +244,7 @@ function updateExecutive(){
  if(scene)scene.update();
 }
 function refreshGraphs(){if(typeof Plotly==='undefined')return;const cal=actualCalendar();
- if(state.view==='executive') {let y=cal.map(d=>rec(d,state.reservoir)?.volume_pct??null);if(y.some(valid))Plotly.react($('volumePlot'),[trace(state.reservoir,cal,y,color(state.reservoir),{fill:'tozeroy',fillcolor:'rgba(6,182,212,.11)',hovertemplate:'%{x|%d/%m/%Y} · %{y:.2f}%<extra>'+state.reservoir+'</extra>'})],layout('%',{showlegend:false,shapes:dateLine(),xaxis:{...axis(''),type:'date'}}),config);else emptyPlot('volumePlot');}
+ if(state.view==='executive') {let y=cal.map(d=>rec(d,state.reservoir)?.volume_pct??null);if(y.some(valid)){const traces=[trace(state.reservoir,cal,y,color(state.reservoir),{fill:'tozeroy',fillcolor:'rgba(6,182,212,.11)',hovertemplate:'%{x|%d/%m/%Y} · %{y:.2f}%<extra>'+state.reservoir+'</extra>'})],trend=rolling30(y);if(trend.some(valid))traces.push(trace('Média móvel 30 dias',cal,trend,'#fbbf24',{line:{color:'#fbbf24',width:1.6,dash:'dot'},hovertemplate:'%{x|%d/%m/%Y} · %{y:.2f}%<extra>Média móvel 30 dias</extra>'}));Plotly.react($('volumePlot'),traces,layout('%',{showlegend:traces.length>1,margin:{l:48,r:17,t:30,b:40},shapes:dateLine(),xaxis:{...axis(''),type:'date',hoverformat:'%d/%m/%Y'},separators:',.'}),config)}else emptyPlot('volumePlot');}
  if(state.view==='historical'){let ts=ordered.map(n=>trace(n,cal,cal.map(d=>rec(d,n)?.volume_pct??null),color(n),{hovertemplate:'%{x|%d/%m/%Y} · %{y:.2f}%<extra>'+n+'</extra>'}));if(cal.length&&rows.length)Plotly.react($('historyPlot'),ts,layout('%',{shapes:dateLine(),margin:{l:50,r:18,t:45,b:45}}),config);else emptyPlot('historyPlot');
  let a=cal.map(d=>rec(d,state.reservoir)?.afluencia_m3s??null),b=cal.map(d=>rec(d,state.reservoir)?.defluencia_m3s??null);if(a.some(valid)||b.some(valid))Plotly.react($('flowPlot'),[trace('Afluência',cal,a,'#60a5fa'),trace('Defluência',cal,b,'#fbbf24')],layout('m³/s',{shapes:dateLine(),margin:{l:50,r:15,t:28,b:40}}),config);else emptyPlot('flowPlot','Sem vazão agregada; selecione um reservatório.');
  const byMonth=Array.from({length:12},()=>[]);for(const r of rangeRows())if(valid(r.volume_pct))byMonth[Number(r.date.slice(5,7))-1].push(r.volume_pct);const means=byMonth.map(a=>a.length?a.reduce((s,x)=>s+x,0)/a.length:null);
@@ -168,14 +261,121 @@ function exportCSV(){const cols=['date','reservoir','volume_pct','volume_hm3','c
 function exportPlot(id){if($(id).data?.length)Plotly.downloadImage($(id),{format:'png',filename:'aqua-nexus-'+id,scale:2})}
 function table(id,data,fields,limit=150){let arr=(data||[]).slice(0,limit);$(id).innerHTML=arr.length?'<table><thead><tr>'+fields.map(f=>'<th>'+esc(f[1])+'</th>').join('')+'</tr></thead><tbody>'+arr.map(r=>'<tr>'+fields.map(f=>'<td>'+esc(typeof r[f[0]]==='number'?fmt(r[f[0]],f[2]??3):r[f[0]])+'</td>').join('')+'</tr>').join('')+'</tbody></table>':'<div class="empty">Sem registros desta operação.</div>'}
 function recentTable(){table('recentTable',rangeRows().slice(-100).reverse(),[['date','Data'],['reservoir','Reservatório'],['volume_pct','Volume útil (%)',2],['volume_hm3','Volume (hm³)',2],['cota_m','Cota (m)',2],['afluencia_m3s','Afluência (m³/s)',2],['defluencia_m3s','Defluência (m³/s)',2]])}
-function renderMLOps(){const active=ml.active_model||'Sem modelo ativo';$('mlSummary').innerHTML='<div class="panel kpi"><span>MODELO ATIVO</span><div class="value">'+esc(typeof active==='object'?active.model||active.name:active)+'</div><small>'+esc(ml.status==='executed_local'?'Execução local concluída':ml.status||'Sem estado MLOps registrado')+(ml.active_version?' · versão '+esc(ml.active_version):'')+'</small></div><div class="panel kpi"><span>ÚLTIMA EXECUÇÃO REGISTRADA</span><div class="value">'+esc(ml.last_updated||'—')+'</div><small>Snapshot local · não é atualização ao vivo</small></div><div class="panel kpi"><span>VERSÕES DE MODELO</span><div class="value">'+esc((ml.versions||[]).length)+'</div><small>Histórico local de registro</small></div>';
- const forecast=(ml.forecast||[]).filter(r=>r.reservoir===state.reservoir),check=ml.external_check;let checkForSelection=check&&check.reservoir===state.reservoir&&valid(check.actual_pct);if(forecast.length){const x=forecast.map(r=>r.date||r.target),y=forecast.map(r=>r.volume_pct??r.forecast_pct);const ft=[trace('Projeção D+7',x,y,'#a78bfa',{mode:'lines+markers',marker:{color:'#a78bfa',size:11},line:{color:'#a78bfa',dash:'dash'},customdata:forecast.map(r=>[r.origin,r.version]),hovertemplate:'%{x|%d/%m/%Y} · %{y:.2f}%<br>Origem: %{customdata[0]} · versão %{customdata[1]}<extra>Previsão</extra>'})];if(checkForSelection)ft.push(trace('Observação pontual externa', [check.target],[check.actual_pct],'#34d399',{mode:'markers',marker:{symbol:'diamond',color:'#34d399',size:10},hovertemplate:'%{x|%d/%m/%Y} · %{y:.2f}%<extra>Checagem externa</extra>'}));Plotly.react($('forecastPlot'),ft,layout('%',{showlegend:!!checkForSelection,margin:{l:48,r:17,t:28,b:40}}),config)}else emptyPlot('forecastPlot',state.reservoir!==ml.model_scope?'Modelo somente para '+(ml.model_scope||'o sistema agregado')+'; selecione-o.':'Sem previsão disponível para este reservatório.');$('externalCheck').innerHTML=checkForSelection?'<div class="external-check"><span>CHECAGEM RETROSPECTIVA EXTERNA · PÓS-CORTE</span><div>Origem '+esc(check.origin)+' → alvo '+esc(check.target)+' | versão '+esc(check.version)+'</div><b>Previsto '+percent(check.forecast_pct)+' · observado '+percent(check.actual_pct)+' · erro '+fmt(check.absolute_error_pp,3)+' p.p.</b><small>Uma observação externa isolada, não incluída em treinamento, seleção de modelos nem métricas de holdout. Não é dado ao vivo.</small></div>':'';
- const m=[...(ml.metrics||[])];for(const r of ml.baseline_metrics||[])if(!m.some(x=>x.model===r.model&&x.phase===r.phase))m.push(r);table('metricsTable',m,[['model','Modelo'],['phase','Partição'],['mae','MAE (p.p.)'],['rmse','RMSE (p.p.)'],['n','n',0]]);
- const drift=ml.drift||[];if(drift.length&&drift.some(r=>valid(r.psi)))Plotly.react($('driftPlot'),[trace('PSI',drift.map(r=>r.window_end),drift.map(r=>r.psi),'#fbbf24',{mode:'lines+markers',customdata:drift.map(r=>r.status),hovertemplate:'%{x|%d/%m/%Y}<br>PSI %{y:.3f}<br>%{customdata}<extra></extra>'})],layout('PSI',{showlegend:false}),config);else emptyPlot('driftPlot');
+// MLOPS_AUDIT_BEGIN
+function deriveMLOpsAudit(snapshot){
+ const finite=x=>typeof x==='number'&&Number.isFinite(x);
+ const arr=x=>Array.isArray(x)?x:[];
+ const status=(ok,label,detail)=>({status:ok===true?'pass':ok===false?'fail':'unknown',label,detail});
+ const version=String(snapshot.active_version??'');
+ const versions=arr(snapshot.versions),experiments=arr(snapshot.experiments||snapshot.train_history);
+ const active=versions.find(r=>String(r.version)===version&&r.alias==='champion');
+ const activeName=typeof snapshot.active_model==='object'?snapshot.active_model?.model||snapshot.active_model?.name:snapshot.active_model;
+ const identity=active&&active.model===activeName&&active.run_id?active:null;
+ const metrics=[...arr(snapshot.metrics)];
+ for(const r of arr(snapshot.baseline_metrics))if(!metrics.some(x=>x.model===r.model&&x.phase===r.phase))metrics.push(r);
+ const sameMetricRow=(a,b)=>a&&b&&['mae','rmse','n'].every(k=>finite(a[k])&&finite(b[k])&&Math.abs(a[k]-b[k])<1e-10);
+ // A model name alone cannot establish version identity after another training/rollback.
+ const match=(model,phase,runId)=>{
+  const candidates=metrics.filter(r=>r.model===model&&r.phase===phase);
+  if(candidates.length!==1)return null;
+  const row=candidates[0];
+  const runs=experiments.filter(r=>r.model===model&&r.phase===phase&&r.status==='FINISHED'&&(!runId||r.run_id===runId)&&r.run_id&&sameMetricRow(r,row)&&versions.some(v=>v.run_id===r.run_id&&v.model===model));
+  return runs.length===1?{...row,run_id:runs[0].run_id}:null;
+ };
+ const comparison=[];
+ for(const phase of ['development','holdout']){
+  const baseline=match('persistencia',phase,null),champion=identity?match(activeName,phase,identity.run_id):null;
+  const comparable=baseline&&champion&&baseline.n===champion.n&&baseline.n>0;
+  for(const metric of ['mae','rmse']){
+   const b=comparable?baseline[metric]:null,c=comparable?champion[metric]:null;
+   comparison.push({phase,metric,baseline:b,champion:c,n:comparable?baseline.n:null,improvement:finite(b)&&b>0&&finite(c)?100*(b-c)/b:null});
+  }
+ }
+ const mon=snapshot.monitoring;
+ const scope=snapshot.model_scope;
+ const monitoringValid=!!(identity&&mon&&String(mon.champion)===version);
+ const windows=arr(snapshot.drift).filter(r=>typeof scope==='string'&&r.reservoir===scope).slice().sort((a,b)=>String(a.window_start).localeCompare(String(b.window_start)));
+ const latest=windows.slice(-2);
+ const monthIndex=d=>typeof d==='string'&&/^\d{4}-(0[1-9]|1[0-2])-\d{2}$/.test(d)?12*Number(d.slice(0,4))+Number(d.slice(5,7)):NaN;
+ const driftKnown=monitoringValid&&latest.length===2&&latest.every(r=>finite(r.psi)&&finite(r.n)&&r.n>=20&&Number.isFinite(monthIndex(r.window_start)));
+ const driftPass=driftKnown?monthIndex(latest[1].window_start)-monthIndex(latest[0].window_start)===1&&latest.every(r=>r.psi>=.25):null;
+ const dataset=monitoringValid&&typeof mon.new_dataset==='boolean'?mon.new_dataset:null;
+ const minimum=monitoringValid&&finite(mon.minimum_new_days)&&mon.minimum_new_days>0?mon.minimum_new_days:null;
+ const days=monitoringValid&&finite(mon.new_calendar_days)?mon.new_calendar_days:null;
+ const enoughDays=minimum!==null&&days!==null?days>=minimum:null;
+ const recorded=monitoringValid&&typeof mon.condition_met==='boolean'?mon.condition_met:null;
+ const derived=dataset===null||enoughDays===null||driftPass===null?null:dataset&&enoughDays&&driftPass;
+ const consistent=recorded!==null&&derived!==null&&recorded===derived;
+ const technicallyEligible=consistent?recorded:null;
+ const criteria=[
+  status(dataset,'Novo dataset disponível?',dataset===true?'SHA do dataset difere da versão ativa (registro).':dataset===false?'SHA inalterado em relação ao dataset da versão ativa.':'Comparação de SHA não disponível para a versão ativa.'),
+  status(enoughDays,'Dados novos suficientes?',days!==null&&minimum!==null?days+' / '+minimum+' dias adicionais desde a última observação conhecida da versão ativa.':'Número de dias adicionais ou mínimo não registrado.'),
+  status(driftPass,'Critério de drift atingido?',driftKnown?(monthIndex(latest[1].window_start)-monthIndex(latest[0].window_start)===1?'Duas janelas':'Janelas não consecutivas')+' · '+latest.map(r=>r.window_start.slice(5,7)+'/'+r.window_start.slice(0,4)+' PSI '+r.psi.toLocaleString('pt-BR',{minimumFractionDigits:3,maximumFractionDigits:3})+' (n='+r.n+')').join(' e ')+' · limiar ≥ 0,25.':'Duas janelas mensais válidas (≥20 observações) não disponíveis para avaliação.')
+ ];
+ const reasons=criteria.filter(r=>r.status!=='pass').map(r=>r.detail);
+ if(!consistent)reasons.push('O estado técnico exportado não existe ou não pode ser conciliado com os três critérios; nenhuma aprovação é presumida.');
+ else if(technicallyEligible===true)reasons.push('Os três critérios técnicos foram atingidos no snapshot. Isso não inicia o comando local nem registra autorização humana.');
+ else reasons.push('O monitor exige os três critérios simultaneamente; o retreinamento não está habilitado neste snapshot.');
+ return {identity,activeName,versions,experiments,metrics,comparison,criteria,reasons,technicallyEligible,monitoringValid,recorded,consistent,windows,latest,monitorReason:monitoringValid?mon.reason:null,events:arr(snapshot.promotions),eventsAvailable:Array.isArray(snapshot.promotions),windowsMeta:snapshot.windows||{}};
+}
+// MLOPS_AUDIT_END
+const mlPhase=s=>({development:'Desenvolvimento',holdout:'Holdout temporal'})[s]||s;
+const mlModel=s=>({persistencia:'Persistência (baseline)',ridge:'Ridge',random_forest:'Random Forest'})[s]||s;
+const mlStatus=s=>({approved:'Aprovada',rejected:'Rejeitada',candidate:'Candidata',FINISHED:'Concluído',FAILED:'Falhou',RUNNING:'Em andamento',KILLED:'Interrompido'})[s]||s;
+const mlEvent=s=>({approve:'Aprovação',initialize:'Inicialização',promote:'Promoção',reject:'Rejeição',rollback:'Rollback'})[s]||s;
+function renderMLOpsAudit(audit){
+ const label=audit.identity?'Alias champion confirmado no snapshot':'Identidade de versão não confirmada';
+ $('mlSummary').innerHTML='<div class="panel kpi"><span>CHAMPION · VERSÃO ATIVA</span><div class="value">'+esc(mlModel(audit.activeName)||'Sem modelo ativo')+(audit.identity?' · v'+esc(audit.identity.version):'')+'</div><small>'+esc(label)+'</small></div><div class="panel kpi"><span>ÚLTIMA EXECUÇÃO REGISTRADA</span><div class="value">'+esc(ml.last_updated||'—')+'</div><small>Snapshot local · não é atualização ao vivo</small></div><div class="panel kpi"><span>MODELOS REGISTRADOS</span><div class="value">'+esc(audit.versions.length)+'</div><small>'+esc(ml.model_scope||'Escopo não registrado')+' · modelos locais</small></div>';
+ const eligibility=audit.technicallyEligible===true?['pass','Elegível tecnicamente']:audit.technicallyEligible===false?['fail','Bloqueado pelos critérios técnicos']:['unknown','Elegibilidade não verificável'];
+ $('retrainEligibility').innerHTML='<div class="ml-eligibility-head"><div><span class="section-label">MONITORAMENTO · SNAPSHOT LOCAL</span><h2>Elegibilidade para retreinamento</h2></div><span class="ml-pill '+eligibility[0]+'">'+eligibility[1]+'</span></div><div class="ml-gate-grid">'+audit.criteria.map(c=>'<article class="ml-gate"><strong>'+esc(c.label)+'</strong><span class="ml-pill '+c.status+'">'+({pass:'Atingido',fail:'Não atingido',unknown:'Indisponível'})[c.status]+'</span><p>'+esc(c.detail)+'</p></article>').join('')+'<article class="ml-gate"><strong>Retreinamento autorizado?</strong><span class="ml-pill '+eligibility[0]+'">'+(audit.technicallyEligible===true?'Tecnicamente elegível':audit.technicallyEligible===false?'Não · bloqueio técnico':'Não verificável')+'</span><p>Não há autorização operacional registrada no dashboard; a execução depende de comando Python local. Nenhuma ação é disparada nesta página.</p></article></div><div class="ml-reasons"><strong>Motivo da decisão</strong><ul>'+audit.reasons.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul><p class="fine">Motivo original do monitor: '+esc(audit.monitorReason||'não registrado')+'. PSI alto pode refletir sazonalidade e não prova piora de desempenho.</p></div>';
+ const phaseRows=audit.comparison;
+ $('comparisonTable').innerHTML=phaseRows.some(r=>r.baseline!==null)?'<table><thead><tr><th>Partição</th><th>Métrica</th><th>Baseline</th><th>Champion</th><th>Melhoria</th></tr></thead><tbody>'+phaseRows.map(r=>'<tr><td>'+esc(mlPhase(r.phase))+'</td><td>'+r.metric.toUpperCase()+' (p.p.)</td><td>'+fmt(r.baseline,3)+'</td><td>'+fmt(r.champion,3)+'</td><td class="'+(valid(r.improvement)?(r.improvement>=0?'ml-positive':'ml-negative'):'')+'">'+(valid(r.improvement)?(r.improvement>=0?'+':'')+fmt(r.improvement,1)+'%':'Indisponível')+'</td></tr>').join('')+'</tbody></table>':'<div class="empty">Comparação não verificável para a versão ativa no snapshot.</div>';
+ const slices=[...new Set(phaseRows.filter(r=>r.n!==null).map(r=>mlPhase(r.phase)+': n='+r.n))];
+ $('comparisonNote').textContent='Melhoria relativa = (erro baseline − erro champion) / erro baseline × 100; menor erro é melhor. '+(slices.length?slices.join(' · ')+'. ':'')+'Sem divisão por zero ou comparação entre partições/modelos não conciliados.';
+ table('metricsTable',audit.metrics.map(r=>({...r,model:mlModel(r.model),phase:mlPhase(r.phase)})),[['model','Modelo'],['phase','Partição'],['mae','MAE (p.p.)'],['rmse','RMSE (p.p.)'],['n','n',0]]);
+ const drift=audit.windows;if(drift.length&&drift.some(r=>valid(r.psi)))Plotly.react($('driftPlot'),[trace('PSI',drift.map(r=>r.window_end),drift.map(r=>r.psi),'#fbbf24',{mode:'lines+markers',customdata:drift.map(r=>[r.status,r.n,r.window_start,r.window_end]),hovertemplate:'%{customdata[2]} a %{customdata[3]}<br>PSI %{y:.3f}<br>%{customdata[0]} · n=%{customdata[1]}<extra></extra>'}),trace('Limiar de drift alto (0,25)',drift.map(r=>r.window_end),drift.map(()=>.25),'#f87171',{line:{color:'#f87171',dash:'dash',width:1.5},hoverinfo:'skip'}),trace('Limiar de atenção (0,10)',drift.map(r=>r.window_end),drift.map(()=>.10),'#60a5fa',{line:{color:'#60a5fa',dash:'dot',width:1.5},hoverinfo:'skip'})],layout('PSI',{showlegend:true,margin:{l:45,r:15,t:52,b:40},xaxis:{...axis(''),type:'date',tickformat:'%m/%Y'},yaxis:{...axis('PSI'),rangemode:'tozero'},legend:{orientation:'h',x:0,y:1.22,font:{size:9}}}),config);else emptyPlot('driftPlot');
+ $('driftContext').textContent='Janelas mensais com ≥20 registros do '+(ml.model_scope||'escopo registrado')+'. Últimas janelas exibidas: '+(audit.latest.length?audit.latest.map(r=>r.window_start.slice(5,7)+'/'+r.window_start.slice(0,4)+' — PSI '+fmt(r.psi,3)).join(' | '):'indisponíveis')+'.';
+ const previous=audit.events.filter(r=>r.event==='rollback').length;
+ const eventCounts=['initialize','approve','promote','reject','rollback'].map(event=>mlEvent(event)+': '+audit.events.filter(r=>r.event===event).length);
+ $('eventSummary').textContent=!audit.eventsAvailable?'Registro de decisões indisponível no snapshot.':eventCounts.join(' · ')+(previous===0?' · Nenhum rollback registrado neste snapshot; seu exercício em teste isolado não é evento operacional.':' · Eventos de rollback registrados.');
+ const runs=new Set(audit.experiments.map(r=>r.run_id).filter(Boolean));
+ $('runSummary').textContent=runs.size+' runs únicos registrados · '+audit.experiments.length+' avaliações por partição. Holdout não consultado é mantido ausente; não equivale a erro zero.';
+ table('trainTable',[...audit.experiments].reverse().map(r=>({...r,model:mlModel(r.model),phase:mlPhase(r.phase),status:mlStatus(r.status)})),[['model','Modelo'],['run_id','Run ID'],['phase','Partição'],['status','Status do run'],['started_at','Execução UTC'],['mae','MAE (p.p.)'],['rmse','RMSE (p.p.)'],['n','n',0]]);
+ table('versionTable',audit.versions.map(r=>({...r,model:mlModel(r.model),status:mlStatus(r.status)})),[['version','Versão',0],['model','Modelo'],['run_id','Run ID'],['status','Status'],['alias','Alias'],['created_at','Criado em UTC']]);
+ table('promotionTable',[...audit.events].reverse().map(r=>({...r,event:mlEvent(r.event)})),[['event','Evento'],['version','Versão',0],['previous_version','Anterior',0],['reason','Motivo registrado'],['timestamp','Data UTC']]);
+}
+// A recorded D+7 forecast targets one exact date. No synthetic daily forecast or live refresh.
+function renderForecast(){
+ const selection=state.reservoir,forecast=(ml.forecast||[]).map(r=>({...r,target:r.date||r.target,value:r.volume_pct??r.forecast_pct})).filter(r=>r.reservoir===selection&&brDate(r.target)!=='—'&&valid(r.value)).sort((a,b)=>a.target.localeCompare(b.target));
+ const ext=ml.external_check,matched=ext&&ext.reservoir===selection&&valid(ext.actual_pct)&&forecast.find(r=>r.target===ext.target&&r.origin===ext.origin&&String(r.version)===String(ext.version));
+ const exactDates=[...new Set(forecast.map(r=>r.target))],targetObservations=exactDates.map(target=>({target,value:rec(target,selection)?.volume_pct})).filter(r=>valid(r.value));
+ if(!forecast.length){
+  emptyPlot('forecastPlot',selection!==ml.model_scope?'Modelo somente para '+(ml.model_scope||'o sistema agregado')+'; selecione-o.':'Sem previsão D+7 disponível no snapshot.');
+  $('externalCheck').textContent='';$('forecastStatus').textContent='Nenhuma previsão disponível para a seleção. O dashboard não gera novas projeções.';return;
+ }
+ const one=exactDates.length===1,foreHover='Alvo: %{customdata[0]}<br>Previsto: %{customdata[1]}<br>Origem: %{customdata[2]}<br>Versão: %{customdata[3]}<extra>Previsão experimental D+7</extra>',
+ obsHover='Alvo: %{customdata[0]}<br>Observado: %{customdata[1]}<extra>Observação histórica ANA/SAR</extra>',
+ checkHover='Alvo: %{customdata[0]}<br>Observado: %{customdata[1]}<br>Origem da previsão: %{customdata[2]}<br>Erro absoluto: %{customdata[3]} p.p.<extra>Checagem externa pós-corte</extra>';
+ const make=(name,arr,c,hover,shape='circle')=>{
+  const x=arr.map(r=>r.target),y=arr.map(r=>r.value),customdata=arr.map(r=>r.details);
+  return one?{name,x,y,customdata,type:'bar',marker:{color:c,line:{color:'#d9efff',width:.6}},text:y.map(pct2),textposition:'auto',hovertemplate:hover}:
+  trace(name,x,y,c,{mode:name==='Previsão D+7'?'markers':'markers',marker:{color:c,size:11,symbol:shape,line:{color:'#d9efff',width:.7}},customdata,hovertemplate:hover})
+ };
+ const ft=[make('Previsão D+7',forecast.map(r=>({target:r.target,value:r.value,details:[brDate(r.target),pct2(r.value),brDate(r.origin),String(r.version??'—')]})),'#a78bfa',foreHover)];
+ if(targetObservations.length)ft.push(make('Observação histórica',targetObservations.map(r=>({...r,details:[brDate(r.target),pct2(r.value)]})),'#60a5fa',obsHover,'square'));
+ if(matched)ft.push(make('Checagem externa pós-corte',[{target:ext.target,value:ext.actual_pct,details:[brDate(ext.target),pct2(ext.actual_pct),brDate(ext.origin),fmt(ext.absolute_error_pp,3)]}],'#34d399',checkHover,'diamond'));
+ const ticks=exactDates.length<=8?exactDates:exactDates.filter((_,i)=>i===0||i===exactDates.length-1||i%Math.ceil(exactDates.length/7)===0);
+ const maxY=Math.max(100,...ft.flatMap(t=>t.y).filter(valid)),xa={...axis('Data-alvo'),type:one?'category':'date',tickmode:'array',tickvals:ticks,ticktext:ticks.map(brDate),automargin:true};
+ if(!one){xa.tickformat='%d/%m/%Y';xa.hoverformat='%d/%m/%Y'}
+ Plotly.react($('forecastPlot'),ft,layout('Volume útil (%)',{showlegend:true,hovermode:'closest',barmode:'group',bargap:.35,bargroupgap:.20,margin:{l:60,r:18,t:45,b:48},xaxis:xa,yaxis:{...axis('Volume útil (%)'),range:[0,maxY*1.04],ticksuffix:'%'},legend:{orientation:'h',x:0,y:1.16,font:{size:10}},separators:',.'}),config);
+ const hasActual=targetObservations.length||matched;
+ const windowText=one?'Origem '+brDate(forecast[0].origin)+' → alvo '+brDate(exactDates[0])+'.':exactDates.length+' datas-alvo registradas; sem interpolação entre previsões.';
+ $('forecastStatus').textContent=windowText+' Horizonte fixo D+7 (não “até 7 dias”). '+(hasActual?'Observações exibidas apenas quando disponíveis na data-alvo.':'Sem observação disponível na data-alvo; não há erro observado calculável.')+' O recorte não reexecuta o modelo.';
+ $('externalCheck').innerHTML=matched?'<div class="external-check"><span>CHECAGEM RETROSPECTIVA EXTERNA · PÓS-CORTE</span><div>Origem '+esc(brDate(ext.origin))+' → alvo '+esc(brDate(ext.target))+' | versão '+esc(ext.version)+'</div><b>Previsto '+pct2(matched.value)+' · observado '+pct2(ext.actual_pct)+' · erro absoluto '+fmt(ext.absolute_error_pp,3)+' p.p.</b><small>Fonte: '+esc(ext.source||'ANA/SAR')+'. Uma observação externa isolada, não incluída em treinamento, seleção de modelos nem métricas de holdout. Não é dado ao vivo.</small></div>':'';
+}
+function renderMLOps(){const audit=deriveMLOpsAudit(ml);renderMLOpsAudit(audit);
+ renderForecast();
  const errors=ml.errors||[];if(errors.length)Plotly.react($('errorsPlot'),[trace('MAE',errors.map(r=>r.window_end),errors.map(r=>r.mae),'#06b6d4'),trace('RMSE',errors.map(r=>r.window_end),errors.map(r=>r.rmse),'#a78bfa')],layout('p.p.',{margin:{l:50,r:15,t:30,b:45}}),config);else emptyPlot('errorsPlot');
- table('trainTable',[...(ml.train_history||ml.experiments||[])].reverse(),[['model','Modelo'],['run_id','Run ID'],['phase','Partição'],['started_at','Execução'],['mae','MAE (p.p.)'],['rmse','RMSE (p.p.)'],['n','n',0]]);
- table('versionTable',ml.versions,[['version','Versão',0],['model','Modelo'],['run_id','Run ID'],['status','Status'],['alias','Alias'],['created_at','Criado em']]);
- table('promotionTable',[...(ml.promotions||[])].reverse(),[['event','Evento'],['version','Versão',0],['previous_version','Anterior',0],['reason','Critério'],['timestamp','Data']]);
  const notes=Array.isArray(ml.notes)?ml.notes:[ml.notes].filter(Boolean);$('mlNotes').innerHTML='<h2>Premissas e limites</h2><p>Escopo dos experimentos, erros, drift e previsão: '+esc(ml.model_scope||'não definido')+'. Os controles de reservatório são aplicados ao gráfico de previsão; as auditorias MLOps permanecem no escopo registrado.</p><ul>'+notes.map(n=>'<li>'+esc(typeof n==='object'?JSON.stringify(n):n)+'</li>').join('')+'<li>O dashboard apresenta resultados registrados localmente, sem serviço Python ativo. Os dados observados não são inferidos a partir de animações.</li></ul>';
 }
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');

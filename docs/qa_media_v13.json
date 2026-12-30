@@ -1,0 +1,137 @@
+{
+  "html_sha256": "c2c5202ad01332e63a0a2035344c85b32edd9a43514c8101dd5a7e0b3e516800",
+  "frames": 167,
+  "fps": 12,
+  "silent_video": true,
+  "water_motion": [
+    {
+      "source_frames": 8,
+      "unique_source_frames": 8,
+      "changed_canvas_pixels": 85172,
+      "observed_date": "2026-11-30",
+      "volume_pct": 60.7818167,
+      "pause_clock_frozen": true,
+      "elapsed_capture_seconds": 58.207139334999965,
+      "source_frame_sha256": [
+        "78bdbf107fb31e3a48b80055db13cdd28507606467718cf33f8e839755c1cdfa",
+        "1c41f74ea8ba636bad7646eca1f5ad475c0e7733325f918683e78170f080a9f4",
+        "dcfbf0750cb6782244f9dd3c8ebf819aedc94ab11be1162fd1644bc37fbf84b2",
+        "c840b2a8f956bec755756693bb687bd3b8769f35f0af1521b3f3a3add5e91e1c",
+        "dcda7430426845715fddec1f4af250046014592bfb7efa847d8a7e59219f1da4",
+        "c6c234c0f48391ff644ecf1e525ed037e24eefe7f67f2f3240c1aaa318b1f12f",
+        "23e938dd02edaa142f39c99b499b5cbcc1f2f701c6934830c106f5ebbc58b6bf",
+        "f7d24ba4f02a7e635ae20457715e98b053f49d6845bf8b0461ce3a26c8d60d16"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "segment": "Visão executiva: série histórica e indicadores de evolução",
+      "frame": 0,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "sha256": "dd7eb085e2d0f32a46d8052237fe54696a80206075e11618641a4fdaffd537fe"
+    },
+    {
+      "segment": "Living Water: movimento independente da data histórica",
+      "frame": 18,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive"
+    },
+    {
+      "segment": "Animação pausada",
+      "frame": 50,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "sha256": "5b0ba3694bf755e10411922fe8d64853e402646015cc5bfb2e1e03e15b5fc7f1"
+    },
+    {
+      "segment": "Reprodução histórica real independente da animação",
+      "frame": 60,
+      "dates": [
+        "2026-11-02",
+        "2026-11-13",
+        "2026-11-17"
+      ],
+      "source_frame_sha256": [
+        "e06a3c73e22ce7fa70d3f66f57bd5a28a2ae51595f1af7aa0f14b1c81cb3a659",
+        "13e941ecf23749767f6d6643e60fc55f77f63a4ecb3c612d36ca9d73808c1ac9",
+        "6169dde82a27b53b2111194a12af07495a85fc03b7efa36898fb454a26133835"
+      ]
+    },
+    {
+      "segment": "Indicadores reagem ao reservatório e à data",
+      "frame": 75,
+      "date": "2026-10-12",
+      "reservoir": "Atibainha",
+      "view": "executive",
+      "sha256": "95e17e36a7c143b4b1dca1496c31625274be0544993cf511c0f5a4c0b6dfdd9d"
+    },
+    {
+      "segment": "MLOps: champion, ganhos e elegibilidade de retreinamento",
+      "frame": 95,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "mlops",
+      "sha256": "c126757d6dd68cd1e8080bbd08d14d3abe13a5b50ac1ede6f8bbc35bb1387942"
+    },
+    {
+      "segment": "D+7: previsão e checagem retrospectiva, data única",
+      "frame": 121,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "mlops",
+      "sha256": "2b9bcd67b0d8d005697bf8a37fdddaac44299787df1b1ad42bb57bc61b51f069"
+    },
+    {
+      "segment": "Critérios e bloqueio de retreinamento",
+      "frame": 145,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "mlops",
+      "sha256": "0fc089481dcb1169a27b938ce68fa4ba144abafeb7707c3551a1c1aaa2e70da5"
+    }
+  ],
+  "mp4": {
+    "sha256": "19a79846d228960400a4291beaa3bd1098ba84b3cb4f5f588be19826788fb795",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 13.916667,
+    "bytes": 1117866
+  },
+  "gif": {
+    "sha256": "4c45a956361a13304effa4a4a2ec6d2dbced568d76630d0cb9c9b4dca4d56f13",
+    "width": 960,
+    "height": 540,
+    "duration_ms": 13910,
+    "frames": 167,
+    "bytes": 2207805
+  },
+  "cover": {
+    "source_sha256": "e3b3dc0a33f340460fa2daad3874ce207ac6d2d7d0ba05d4a67b31a02e607dce",
+    "sha256": "b63ae49bce5a71db9ff188661b4e74cb2533741a8b1d13c83a4ebc04e3becdf6",
+    "width": 1600,
+    "height": 900
+  },
+  "contact_sheet": {
+    "sha256": "b802c6adf5af035b022d5d436b296529651e55e4acb1bd12b54bb5c63495e255",
+    "sampled_frames": [
+      0,
+      24,
+      47,
+      71,
+      95,
+      119,
+      142,
+      166
+    ]
+  },
+  "decode_all_mp4_frames_exit_code": 0,
+  "gif_decoded_all_frames_no_black_quadrant": true,
+  "no_js_errors": true,
+  "no_remote_requests": true,
+  "note": "Capturas reais de Chromium, retimadas a 12 fps; não representam FPS, nem dados artificiais."
+}

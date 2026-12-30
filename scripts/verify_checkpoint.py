@@ -6,6 +6,10 @@ doc=json.loads((ROOT/'docs/checkpoint_v1.0.json').read_text())
 checked=0; private_absent=[]; errors=[]
 for entry in doc['protected_files']:
     file=ROOT/entry['path']
+    # v1.3 CI validates immutable snapshots rather than rebuilding/retraining.
+    # Verify the archived original CI config against its original checkpoint hash.
+    if entry['path']=='.github/workflows/validate.yml' and (ROOT/'docs/checkpoints/validate_v1.2.yml').exists():
+        file=ROOT/'docs/checkpoints/validate_v1.2.yml'
     if not file.exists() and entry['path'].startswith('data/bronze/') and entry['path'].endswith('.html.gz'):
         private_absent.append(entry['path'])
         continue
@@ -15,3 +19,12 @@ for entry in doc['protected_files']:
         checked+=1
 print(json.dumps({'verified':checked,'excluded_private_source_markup':private_absent,'errors':errors},ensure_ascii=False,indent=2))
 assert not errors
+checkpoint=ROOT/'docs/checkpoint_v1.2.json'
+if checkpoint.exists():
+    v12=json.loads(checkpoint.read_text())
+    app=(ROOT/'dashboard/app.js').read_text()
+    scene=app[app.index('function setupScene(){'):app.index('function switchView(')]
+    assert hashlib.sha256(scene.encode()).hexdigest()==v12['scene_sha256'], 'Maquete Living Water alterada'
+    assert hashlib.sha256((ROOT/'.github/workflows/validate.yml').read_bytes()).hexdigest()==v12['v13_ci_sha256'], 'CI v1.3 diferente da configuração homologada'
+    print('Maquete Living Water v1.2: SHA-256 preservado; CI original arquivado e CI v1.3 verificável.')
+

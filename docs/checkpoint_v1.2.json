@@ -1,0 +1,9 @@
+{
+  "base_commit": "d6e3beb703bae8b3f900b177190b52b1ee1146a3",
+  "html_sha256": "f9b45e3f7bc84f4b16e7bd558f2456dcf5056a5136c5fb2dc373482d16852a13",
+  "scene_sha256": "94758c99aec11a6ccc00c3192b2dafe57ca5085806305109a1790e3e95d7d493",
+  "source_manifest": "docs/checkpoints/publication_manifest_v1.2.json",
+  "archived_ci": "docs/checkpoints/validate_v1.2.yml",
+  "note": "v1.2 frozen source manifest; historical CI preserved as archive; v1.3 pushes run read-only build and tests, without regenerating project data or champion.",
+  "v13_ci_sha256": "d4f6caf9958ae4a9607122ca8f5606e1a696d21ce979de8c74a2dc41d62b09e4"
+}

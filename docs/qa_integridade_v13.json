@@ -1,0 +1,15 @@
+{
+  "base_commit": "d6e3beb703bae8b3f900b177190b52b1ee1146a3",
+  "html_sha256": "c2c5202ad01332e63a0a2035344c85b32edd9a43514c8101dd5a7e0b3e516800",
+  "identical_html_files": true,
+  "three_javascript_plotly_payload_first_3_blocks_byte_identical": true,
+  "living_water_scene_byte_identical": true,
+  "analytical_infrastructure_tracked_files_checked": 40,
+  "changed": [],
+  "checkpoint_protected_count": 43,
+  "private_raw_markup_excluded": 5,
+  "old_workflow_archived": true,
+  "new_workflow_only_static_build_no_training": true,
+  "sqlite_integrity_check": "ok",
+  "foreign_key_violations": 0
+}
