@@ -1,4 +1,4 @@
-s..............................                                     [100%]
+s...............................                       [100%]
 =============================== warnings summary ===============================
 ../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
   /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
@@ -45,4 +45,4 @@ tests/test_mlops.py::test_tracking_register_and_reproducible_replay
     tools: Optional[list[ChatTool]] = Field(None, min_items=1)
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-30 passed, 1 skipped, 17 warnings, 5 subtests passed in 20.16s
+31 passed, 1 skipped, 17 warnings, 18 subtests passed in 20.84s

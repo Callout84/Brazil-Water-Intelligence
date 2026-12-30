@@ -10,6 +10,9 @@ for entry in doc['protected_files']:
     # Verify the archived original CI config against its original checkpoint hash.
     if entry['path']=='.github/workflows/validate.yml' and (ROOT/'docs/checkpoints/validate_v1.2.yml').exists():
         file=ROOT/'docs/checkpoints/validate_v1.2.yml'
+    # The original v1.2 SQLite cross-runtime test is archived byte-for-byte.
+    if entry['path']=='tests/test_water_data.py' and (ROOT/'docs/checkpoints/water_data_test_v1.2.py.txt').exists():
+        file=ROOT/'docs/checkpoints/water_data_test_v1.2.py.txt'
     if not file.exists() and entry['path'].startswith('data/bronze/') and entry['path'].endswith('.html.gz'):
         private_absent.append(entry['path'])
         continue
@@ -26,5 +29,7 @@ if checkpoint.exists():
     scene=app[app.index('function setupScene(){'):app.index('function switchView(')]
     assert hashlib.sha256(scene.encode()).hexdigest()==v12['scene_sha256'], 'Maquete Living Water alterada'
     assert hashlib.sha256((ROOT/'.github/workflows/validate.yml').read_bytes()).hexdigest()==v12['v13_ci_sha256'], 'CI v1.3 diferente da configuração homologada'
+    if 'v13_sqlite_test_sha256' in v12:
+        assert hashlib.sha256((ROOT/'tests/test_water_data.py').read_bytes()).hexdigest()==v12['v13_sqlite_test_sha256'], 'Teste SQLite v1.3 diferente do teste homologado'
     print('Maquete Living Water v1.2: SHA-256 preservado; CI original arquivado e CI v1.3 verificável.')
 

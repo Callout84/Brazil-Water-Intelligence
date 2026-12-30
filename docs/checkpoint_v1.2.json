@@ -5,5 +5,7 @@
   "source_manifest": "docs/checkpoints/publication_manifest_v1.2.json",
   "archived_ci": "docs/checkpoints/validate_v1.2.yml",
   "note": "v1.2 frozen source manifest; historical CI preserved as archive; v1.3 pushes run read-only build and tests, without regenerating project data or champion.",
-  "v13_ci_sha256": "d4f6caf9958ae4a9607122ca8f5606e1a696d21ce979de8c74a2dc41d62b09e4"
+  "v13_ci_sha256": "d4f6caf9958ae4a9607122ca8f5606e1a696d21ce979de8c74a2dc41d62b09e4",
+  "archived_sqlite_test": "docs/checkpoints/water_data_test_v1.2.py.txt",
+  "v13_sqlite_test_sha256": "6e5016f0129761c81f86033a146873d560f02c71966cd90db34bbcad8f174f71"
 }

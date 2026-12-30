@@ -27,7 +27,7 @@ Evolução incremental da **Living Water**: a maquete, as águas, os dados hist�
 - **MLOps Control Center:** champion, versão, baseline, ganhos MAE/RMSE, experimentos, decisões efetivamente registradas e critérios individualizados de elegibilidade para retreinamento. A elegibilidade técnica não autoriza automaticamente uma execução local.
 - **Ciência experimental:** diagnóstico independente com os dados congelados, erro por estação, drift sazonal, relações descritivas de fluxos/armazenamento e investigação de precipitação. O diagnóstico de intervalos não sustenta a publicação de bandas como previsões estatisticamente calibradas. [Metodologia experimental](docs/experimental_v13.md).
 
-**Validação local v1.3:** 130/130 regressão Chromium, 27/27 Living Water, 38/38 executivo/Plotly, 33/33 MLOps e 30 testes Python + 5 subtestes (1 skip esperado). [Homologação v1.3](docs/homologacao_v13.md) · [MLOps v1.3](docs/MLOPS_v13.md) · [Changelog](CHANGELOG.md) · [Checkpoint v1.2](docs/checkpoint_v1.2.json).
+**Validação local v1.3:** 130/130 regressão Chromium, 27/27 Living Water, 38/38 executivo/Plotly, 33/33 MLOps e 31 testes Python + 18 subtestes (1 skip esperado). [Homologação v1.3](docs/homologacao_v13.md) · [MLOps v1.3](docs/MLOPS_v13.md) · [Changelog](CHANGELOG.md) · [Checkpoint v1.2](docs/checkpoint_v1.2.json).
 
 ## Living Water v1.2
 

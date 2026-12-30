@@ -6,7 +6,7 @@
 - Previsão experimental D+7 com data-alvo brasileira, comparação pontual sem datas artificiais e separação entre previsto, observado e checagem externa.
 - MLOps Control Center com champion/versionamento, baseline e melhoria, histórico efetivo e critérios individuais de elegibilidade para retreinamento.
 - Diagnóstico científico separado e reprodutível de erros sazonais, relações descritivas de armazenamento e vazões, precipitação e intervalos de previsão.
-- CI preserva a base científica, verifica checkpoint e executa build de apresentação e testes; configuração anterior arquivada.
+- CI preserva a base científica, verifica checkpoint e executa build de apresentação e testes; configuração anterior arquivada. Teste de reconstrução SQLite verifica igualdade semântica entre versões do motor e mantém verificação binária no mesmo motor; teste anterior também arquivado.
 - A maquete Living Water v1.2, o payload, dados, champion, SQLite, SQL e pipelines históricos não foram alterados.
 
 ## v1.2 — Living Water (30/12/2026)

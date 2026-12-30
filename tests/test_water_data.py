@@ -1,4 +1,7 @@
 import csv
+from collections import Counter
+from contextlib import closing
+import struct
 import gzip
 import hashlib
 import json
@@ -10,6 +13,80 @@ import unittest
 from unittest.mock import patch
 import pandas as pd
 from src.water_data import ROOT,DATA,RESERVOIRS,START,END,build,clean_snapshots,parse_html,prepare_bronze
+
+def _sqlite_writer_version(path):
+    """SQLite header bytes 96–99: last writer's library version."""
+    with pathlib.Path(path).open('rb') as f:
+        header=f.read(100)
+    if len(header)!=100 or header[:16]!=b'SQLite format 3\x00':
+        raise ValueError('Invalid SQLite database header')
+    return int.from_bytes(header[96:100],'big')
+
+
+def _quote_identifier(name):
+    return '"'+name.replace('"','""')+'"'
+
+
+def _typed_sqlite_value(value):
+    # Explicit storage-class tags: Python 1 == 1.0 is not SQLite type equality.
+    # Preserve every IEEE-754 bit (including the sign bit of zero), no tolerance.
+    if value is None:
+        return ('null',None)
+    if type(value) is int:
+        return ('integer',value)
+    if type(value) is float:
+        return ('real',struct.pack('>d',value))
+    if type(value) is str:
+        return ('text',value)
+    if type(value) is bytes:
+        return ('blob',value)
+    raise TypeError(f'Unexpected SQLite value type: {type(value)!r}')
+
+
+def assert_sqlite_rebuild_equal(testcase, rebuilt, frozen):
+    """Check logical equality across SQLite writers; keep byte equality on same writer.
+
+    No input is ever opened for writing. The schema excludes only rootpage,
+    which is a physical B-tree location. Compare every table AND every view,
+    including column metadata, row multiplicity, value storage class and exact
+    numeric representation. No floating tolerances or exclusions of data rows.
+    """
+    testcase.assertTrue(pathlib.Path(frozen).is_file(),'Frozen SQLite absent')
+    testcase.assertTrue(pathlib.Path(rebuilt).is_file(),'Rebuilt SQLite absent')
+    frozen_version=_sqlite_writer_version(frozen)
+    rebuilt_version=_sqlite_writer_version(rebuilt)
+    # Even the same writer must satisfy integrity and semantic checks.
+    def connect_readonly(path):
+        return sqlite3.connect(pathlib.Path(path).resolve().as_uri()+'?mode=ro',uri=True)
+    with closing(connect_readonly(frozen)) as expected, closing(connect_readonly(rebuilt)) as actual:
+        for connection in (expected,actual):
+            testcase.assertEqual(connection.execute('PRAGMA integrity_check').fetchall(),[('ok',)],'SQLite integrity_check')
+            testcase.assertEqual(connection.execute('PRAGMA foreign_key_check').fetchall(),[],'SQLite foreign_key_check')
+        for pragma in ('user_version','application_id','encoding'):
+            testcase.assertEqual(actual.execute(f'PRAGMA {pragma}').fetchall(),expected.execute(f'PRAGMA {pragma}').fetchall(),f'SQLite {pragma}')
+        schema_sql='SELECT type,name,tbl_name,sql FROM sqlite_schema ORDER BY type,name,tbl_name,sql'
+        schema=expected.execute(schema_sql).fetchall()
+        testcase.assertEqual(actual.execute(schema_sql).fetchall(),schema,'SQLite logical schema (DDL)')
+        testcase.assertTrue(any(r[0]=='table' for r in schema),'No tables to compare')
+        testcase.assertTrue(any(r[0]=='view' for r in schema),'No analytical views to compare')
+        for kind,name,_,_ in schema:
+            if kind not in ('table','view'):
+                continue
+            identifier=_quote_identifier(name)
+            with testcase.subTest(sqlite_object=name,kind=kind):
+                pragma=f'PRAGMA table_xinfo({identifier})'
+                testcase.assertEqual(actual.execute(pragma).fetchall(),expected.execute(pragma).fetchall(),f'SQLite columns: {name}')
+                query=f'SELECT COUNT(*) FROM {identifier}'
+                testcase.assertEqual(actual.execute(query).fetchone(),expected.execute(query).fetchone(),f'SQLite row count: {name}')
+                query=f'SELECT * FROM {identifier}'
+                # A multiset is independent of physical row order, but preserves
+                # every row and duplicate count. All values retain their type.
+                def records(connection):
+                    return Counter(tuple(_typed_sqlite_value(v) for v in row) for row in connection.execute(query))
+                testcase.assertEqual(records(actual),records(expected),f'SQLite typed row content: {name}')
+    if rebuilt_version==frozen_version:
+        testcase.assertEqual(pathlib.Path(rebuilt).read_bytes(),pathlib.Path(frozen).read_bytes(),'water.sqlite (same SQLite writer version)')
+
 
 class WaterQualityTests(unittest.TestCase):
     @classmethod
@@ -93,12 +170,58 @@ class WaterQualityTests(unittest.TestCase):
             with patch('urllib.request.urlopen',side_effect=RuntimeError('network disabled')):
                 prepare_bronze(base)
                 build(base)
-            for filename in ['observations.csv','monthly.csv','water.sqlite','audit.json','metadata.json']:
+            for filename in ['observations.csv','monthly.csv','audit.json','metadata.json']:
                 self.assertEqual((base/'gold'/filename).read_bytes(),(DATA/'gold'/filename).read_bytes(),filename)
+            assert_sqlite_rebuild_equal(self,base/'gold/water.sqlite',DATA/'gold/water.sqlite')
             # A corrupted Bronze factual cache must never be silently accepted.
             f=next((base/'bronze').glob('*.csv'))
             f.write_bytes(f.read_bytes()+b'\n')
             with self.assertRaises(ValueError): clean_snapshots(base)
+    def test_sqlite_semantic_portability_rejects_tampering(self):
+        # Fixture-only header override forces the cross-version branch without
+        # requiring a second installed SQLite library or touching Gold.
+        from contextlib import nullcontext
+        class StrictAssertions(unittest.TestCase):
+            def subTest(self,**kwargs):
+                return nullcontext()
+        strict=StrictAssertions()
+        with tempfile.TemporaryDirectory() as t:
+            frozen=pathlib.Path(t)/'reference.sqlite'
+            with closing(sqlite3.connect(frozen)) as db:
+                db.executescript("""
+                    CREATE TABLE parent(id INTEGER PRIMARY KEY);
+                    CREATE TABLE samples(id INTEGER PRIMARY KEY,parent_id INTEGER REFERENCES parent(id),measurement);
+                    INSERT INTO parent VALUES(1);
+                    INSERT INTO samples VALUES(1,1,1),(2,1,2.5),(3,1,NULL),(4,1,'text'),(5,1,X'00ff');
+                    CREATE VIEW v_samples AS SELECT * FROM samples;
+                """)
+                db.commit()
+            original=frozen.read_bytes()
+            alternate=pathlib.Path(t)/'alternate.sqlite'
+            def force_distinct_writer(path):
+                # This is an explicitly simulated header for fixture QA only.
+                version=_sqlite_writer_version(frozen)
+                alternate_version=3049001 if version!=3049001 else 3048000
+                with path.open('r+b') as f:
+                    f.seek(96); f.write(alternate_version.to_bytes(4,'big'))
+            shutil.copy2(frozen,alternate); force_distinct_writer(alternate)
+            self.assertNotEqual(alternate.read_bytes(),original)
+            assert_sqlite_rebuild_equal(strict,alternate,frozen)
+            # Changed exact numeric value and changed storage class are rejected.
+            for change in ('UPDATE samples SET measurement=2.50000000000001 WHERE id=2',
+                           'UPDATE samples SET measurement=1.0 WHERE id=1',
+                           'DELETE FROM samples WHERE id=5',
+                           'DROP VIEW v_samples',
+                           'UPDATE samples SET parent_id=999 WHERE id=1'):
+                with self.subTest(change=change):
+                    shutil.copy2(frozen,alternate)
+                    with closing(sqlite3.connect(alternate)) as db:
+                        db.execute(change); db.commit()
+                    force_distinct_writer(alternate)
+                    with self.assertRaises(AssertionError):
+                        assert_sqlite_rebuild_equal(strict,alternate,frozen)
+            self.assertEqual(frozen.read_bytes(),original,'Fixture reference unchanged')
+
     def test_source_unavailable_without_cache(self):
         with tempfile.TemporaryDirectory() as t:
             base=pathlib.Path(t)

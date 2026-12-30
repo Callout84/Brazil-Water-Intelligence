@@ -31,8 +31,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1557,
-      "sha256": "8b9c28db473498359de8063098dcc764f81a4973a57dbefd2273dff63ed5fb0e"
+      "bytes": 1725,
+      "sha256": "74dc5b4581a4d81e8eec5104023b7edc1c28cbc930024878e9de6031b8c4480e"
     },
     {
       "path": "Dockerfile",
@@ -46,8 +46,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13891,
-      "sha256": "d9741c84fe91548f130a9f6c12978e188017334dfdad3aebdcf4662d7fb5fa48"
+      "bytes": 13892,
+      "sha256": "5968fe1e9b1bf5c52544afb7a9241141f3edc0efbb72b7276d75a689f0e7a84d"
     },
     {
       "path": "assets/AQUA_NEXUS_Capa.png",
@@ -416,8 +416,8 @@
     },
     {
       "path": "docs/checkpoint_v1.2.json",
-      "bytes": 617,
-      "sha256": "f90a9237fa10d72e95de00c0c19c59a8e8fbfd13911e0805f33c990dbf1241a5"
+      "bytes": 787,
+      "sha256": "028dd12a578a93c441c33a94af09fe46dd3e8320185387e253b9c1337bf9e287"
     },
     {
       "path": "docs/checkpoints/publication_manifest_v1.2.json",
@@ -428,6 +428,11 @@
       "path": "docs/checkpoints/validate_v1.2.yml",
       "bytes": 551,
       "sha256": "3c1c35cf432d406812b669a52085d94d59f02a67d6ae6a19cc06cfe1b677bf21"
+    },
+    {
+      "path": "docs/checkpoints/water_data_test_v1.2.py.txt",
+      "bytes": 7336,
+      "sha256": "9f88fe2365b5419fcbcb8e7c299025ea0ab72cb2e7e267862746b41d9a5d3c77"
     },
     {
       "path": "docs/dec7_external_check.json",
@@ -471,8 +476,8 @@
     },
     {
       "path": "docs/homologacao_v13.md",
-      "bytes": 8730,
-      "sha256": "e53a74e3fc5920afce88710c5441b0254eba37a16b610c8c13714d7ceba22078"
+      "bytes": 9844,
+      "sha256": "fb96f2f4b73ae28ec173f2ddd455c1a1ed64622571dd1775d4acf9fa44c20046"
     },
     {
       "path": "docs/identidade_autor.md",
@@ -508,6 +513,11 @@
       "path": "docs/qa_checkpoint_v13.log",
       "bytes": 447,
       "sha256": "fd9652c656cdf62fa1a63086ec5e4db196a2dbba3d9c77fce966e3fb0573ff5d"
+    },
+    {
+      "path": "docs/qa_ci_sqlite_initial_v13.log",
+      "bytes": 2126,
+      "sha256": "2dc088c98c6c16eeb917c8b494685699744d47ce351401afc2c40c8ccdf79eb9"
     },
     {
       "path": "docs/qa_dashboard_independent.json",
@@ -596,8 +606,8 @@
     },
     {
       "path": "docs/qa_integridade_v13.json",
-      "bytes": 597,
-      "sha256": "5d4b2c6787bc63c882d727351eca194179c2441e5392e4d9700eeb4cc8a614fc"
+      "bytes": 1052,
+      "sha256": "94e8eb38336e6d50fb70dd455e7d1680d3c25b34f694398ff7cfc993fb4a5d15"
     },
     {
       "path": "docs/qa_media.json",
@@ -666,8 +676,8 @@
     },
     {
       "path": "docs/qa_pytest_v13.log",
-      "bytes": 4512,
-      "sha256": "91a146dac5489d7bb827ef351403aed274032d9c58ac0258dea023f5a389216e"
+      "bytes": 4500,
+      "sha256": "bad0ca85cd1537dab48e07524f7fe9f57fe627b62a0cf1f368e1374a218255f0"
     },
     {
       "path": "docs/qa_release_smoke.json",
@@ -796,8 +806,8 @@
     },
     {
       "path": "scripts/verify_checkpoint.py",
-      "bytes": 1765,
-      "sha256": "8bdc97d1e0d187095f57065831796cc28954c5f067ddc441d1eae3d6fe33bc7b"
+      "bytes": 2236,
+      "sha256": "8b0dc8fe19836090c6da98a940633f980603c942111f51f1df75a9842544f179"
     },
     {
       "path": "sql/analytics_examples.sql",
@@ -856,8 +866,8 @@
     },
     {
       "path": "tests/test_water_data.py",
-      "bytes": 7336,
-      "sha256": "9f88fe2365b5419fcbcb8e7c299025ea0ab72cb2e7e267862746b41d9a5d3c77"
+      "bytes": 14419,
+      "sha256": "6e5016f0129761c81f86033a146873d560f02c71966cd90db34bbcad8f174f71"
     }
   ]
 }
