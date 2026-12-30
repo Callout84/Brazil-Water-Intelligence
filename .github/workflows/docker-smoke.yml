@@ -1,0 +1,49 @@
+name: Docker smoke - local MLOps and API
+"on":
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/docker-smoke.yml'
+      - 'Dockerfile'
+      - 'compose.yaml'
+      - 'requirements.txt'
+      - 'src/**'
+      - 'sql/**'
+permissions:
+  contents: read
+jobs:
+  container-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Compose
+        run: docker compose config --quiet
+      - name: Build image and reproduce model in isolated runner volume
+        run: docker compose run --rm --build trainer
+      - name: Start local API and tracking
+        run: docker compose up -d --build api tracking
+      - name: Verify local HTTP interfaces
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 45); do
+            if curl -fsS http://127.0.0.1:8000/health > /tmp/aqua-health.json && python -c 'import json; d=json.load(open("/tmp/aqua-health.json")); assert d["status"] == "ready" and not d["live_telemetry"]' && curl -fsS http://127.0.0.1:5000/health; then
+              break
+            fi
+            sleep 2
+          done
+          python -c 'import json; d=json.load(open("/tmp/aqua-health.json")); assert d["status"] == "ready" and d["active_version"] == "2" and not d["live_telemetry"]'
+          curl -fsS http://127.0.0.1:5000/health
+          curl -fsS http://127.0.0.1:8000/mlops > /tmp/aqua-mlops.json
+          curl -fsS -G --data-urlencode 'reservoir=Sistema Cantareira' http://127.0.0.1:8000/predict > /tmp/aqua-predict.json
+          python -c 'import json; d=json.load(open("/tmp/aqua-predict.json")); assert d["target"]=="2026-12-07" and abs(d["forecast_pct"]-62.7542617)<1e-5'
+          curl -fsS -G --data-urlencode 'reservoir=Sistema Cantareira' --data-urlencode 'limit=1' http://127.0.0.1:8000/observations
+          test "$(curl -sS -G -o /dev/null -w '%{http_code}' --data-urlencode 'reservoir=Atibainha' http://127.0.0.1:8000/predict)" = 422
+          echo 'Container MLOps/API smoke passed'
+      - name: Container diagnostics
+        if: failure()
+        run: docker compose logs --no-color --tail=100
+      - name: Stop isolated services and remove test volume
+        if: always()
+        run: docker compose down --volumes --remove-orphans

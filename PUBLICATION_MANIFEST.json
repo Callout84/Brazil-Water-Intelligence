@@ -8,6 +8,11 @@
       "sha256": "bf5f54c51483d22db50c59b303bd2afb1ce769422968c02916e6a8d4581fe00c"
     },
     {
+      "path": ".github/workflows/docker-smoke.yml",
+      "bytes": 2303,
+      "sha256": "ae589a8e74210b1af94aaa7974c4d861996032a94d0f09248f3a9b84c8cde06a"
+    },
+    {
       "path": ".github/workflows/validate.yml",
       "bytes": 551,
       "sha256": "3c1c35cf432d406812b669a52085d94d59f02a67d6ae6a19cc06cfe1b677bf21"
