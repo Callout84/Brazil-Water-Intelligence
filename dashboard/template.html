@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>AQUA NEXUS v1.1 • Brazil Water Intelligence</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>AQUA NEXUS v1.2 • Brazil Water Intelligence</title>
 <style>/*CSS*/</style>
 </head>
 <body>
@@ -8,7 +8,7 @@
 <aside id="side" aria-label="Navegação principal">
 <div class="brand"><span class="brandmark">◈</span><span><b>AQUA</b><strong>NEXUS</strong><small>BRAZIL WATER INTELLIGENCE</small></span><button id="menu" aria-label="Recolher menu" aria-expanded="true">☰</button></div>
 <div class="sidebar-body"><p class="nav-caption">CENTRAL HÍDRICA</p><nav id="nav"><button class="navbutton active" data-view="executive" aria-label="Visão executiva" title="Visão executiva"><i>◈</i><span>Visão executiva</span></button><button class="navbutton" data-view="historical" aria-label="Séries históricas" title="Séries históricas"><i>▥</i><span>Séries históricas</span></button><button class="navbutton" data-view="mlops" aria-label="MLOps Control Center" title="MLOps Control Center"><i>⌘</i><span>MLOps Control Center</span></button><button class="navbutton" data-view="governance" aria-label="Governança e fontes" title="Governança e fontes"><i>◎</i><span>Governança & fontes</span></button></nav>
-<div class="side-footer"><span class="status-point"></span> DADOS HISTÓRICOS<br><small>Não é telemetria em tempo real.</small></div><p class="byline">HEWERSON FRANCELINO<br><span>PORTFÓLIO EDUCACIONAL · V1.1</span></p>
+<div class="side-footer"><span class="status-point"></span> DADOS HISTÓRICOS<br><small>Não é telemetria em tempo real.</small></div><p class="byline">HEWERSON FRANCELINO<br><span>PORTFÓLIO EDUCACIONAL · V1.2</span></p>
 </div></aside>
 <main id="main">
 <header><div><p class="eyebrow">01 / FUTURE INTELLIGENCE SERIES</p><h1 id="viewTitle">Central hídrica 3D</h1><p class="subtitle">Sistema Cantareira <span> · </span> monitoramento histórico e inteligência analítica</p></div><div class="header-right"><span class="pill" id="coverage">Carregando base</span><span class="pill">ANA / SAR</span><span class="pill warning">SEM TELEMETRIA AO VIVO</span></div></header>
@@ -35,7 +35,7 @@
 <div class="analytics-grid"><div class="panel chartpanel"><h2>Data drift na reprodução</h2><div id="driftPlot" class="plot"></div></div><div class="panel chartpanel"><h2>Erros com resultados observados</h2><div id="errorsPlot" class="plot"></div></div></div>
 <div class="panel tablepanel"><h2>Histórico de treinamento</h2><div id="trainTable" class="tablewrap"></div></div><div class="analytics-grid"><div class="panel tablepanel"><h2>Versões registradas</h2><div id="versionTable" class="tablewrap"></div></div><div class="panel tablepanel"><h2>Promoção, rejeição e rollback</h2><div id="promotionTable" class="tablewrap"></div></div></div><div class="panel" id="mlNotes"></div></section>
 <section id="governance" class="view" aria-label="Governança e fontes"><div class="analytics-grid"><div class="panel"><span class="section-label">GOVERNANÇA</span><h2>Fonte, recorte e limites</h2><p>ANA — Sistema de Acompanhamento de Reservatórios (SAR). Dados históricos observados, sujeitos a revisão pela fonte. A visualização não representa as condições atuais.</p><a href="https://www.ana.gov.br/sar/" target="_blank" rel="noopener">Consultar SAR / ANA ↗</a><div id="metadata"></div><p>Ausência de dado permanece ausente. Não há telemetria, interpolação de registros faltantes nem equivalência do percentual com a altura da água. A maquete 3D não reproduz a geometria real de reservatórios e barragens.</p></div><div class="panel"><span class="section-label">ARQUITETURA</span><h2>Bronze → Silver → Gold</h2><div class="pipeline"><b>Bronze</b><span>→</span><b>Silver</b><span>→</span><b>Gold</b><span>→</span><b>Dashboard</b></div><p>O dashboard estático empacota a base analítica e o estado MLOps de uma execução verificada. A API, banco e treinamento são componentes locais e separados.</p><h3>Identidade do autor</h3><p>Hewerson Francelino, estudante iniciante de Data Science na Alura, ainda sem ensino superior, em busca da primeira oportunidade profissional na área. Projeto idealizado e orientado pelo autor, com desenvolvimento, automação e validação assistidos por IA.</p><p>Three.js e Plotly.js, sob licenças MIT. Modelos 3D procedurais originais.</p></div></div></section>
-<footer>AQUA NEXUS v1.1 · Projeto educacional de Data Science & MLOps · Dados históricos e modelagem 3D conceitual · Não constitui serviço oficial de monitoramento.</footer></main>
+<footer>AQUA NEXUS v1.2 · Projeto educacional de Data Science & MLOps · Dados históricos e modelagem 3D conceitual · Não constitui serviço oficial de monitoramento.</footer></main>
 <script>/*THREE*/</script>
 <script>/*PLOTLY*/</script>
 <script id="payload" type="application/json">/*PAYLOAD*/</script>

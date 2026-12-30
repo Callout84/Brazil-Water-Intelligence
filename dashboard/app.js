@@ -177,7 +177,8 @@ void main(){
  vec3 col=mix(base,vec3(.24,.48,.60),.15+fres*.48);
  col+=vec3(.035,.10,.13)*crest+vec3(1.,.94,.76)*spec*.48;
  if(downstream>.5){
-  float centerFoam=exp(-pow(p.x/11.0,2.))*exp(-max(p.y-8.,0.)*.095)*smoothstep(3.,9.,p.y);
+  float lateral=p.x/11.0;
+  float centerFoam=exp(-lateral*lateral)*exp(-max(p.y-8.,0.)*.095)*smoothstep(3.,9.,p.y);
   float rip=.5+.5*sin(p.y*1.65-time*3.8+sin(p.x*.64)*1.9);
   float foam=flow*centerFoam*pow(rip,4.)*.76;
   col=mix(col,vec3(.78,.94,.95),foam);
