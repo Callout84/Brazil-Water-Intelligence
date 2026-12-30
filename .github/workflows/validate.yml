@@ -32,6 +32,10 @@ jobs:
         run: |
           python scripts/experimental_v13.py
           git diff --exit-code -- docs/experimental_v13_results.json
+      - name: Manual-update gate (verify only; no training or publishing)
+        run: python scripts/update_v14.py
+      - name: Execute v1.4 notebook locally in IPython
+        run: python scripts/run_notebook_v14_qa.py
       - run: python -m pytest -q
       - run: python scripts/qa_dashboard.py
       - run: python scripts/qa_water_motion.py --output /tmp/aqua-water-qa

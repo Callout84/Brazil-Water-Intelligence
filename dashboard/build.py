@@ -32,6 +32,13 @@ def build():
         if path.suffix=='.js':val=re.sub(r'</script',r'<\\/script',val,flags=re.I)
         html=html.replace(token,val)
     html=html.replace('/*PAYLOAD*/',json.dumps(record,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<','\\u003c'))
+    # Payload experimental separado: preserva integralmente o registro Gold + MLOps original.
+    v14={
+        'meteorology':read_json(ROOT/'data'/'analytical_v14'/'meteorology_gate.json',None),
+        'eda':read_json(ROOT/'data'/'analytical_v14'/'eda.json',None),
+        'candidates':read_json(ROOT/'data'/'experimental'/'v1.4'/'predictive_water.json',None),
+    }
+    html=html.replace('/*PAYLOAD_V14*/',json.dumps(v14,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<','\\u003c'))
     (D/'index.html').write_text(html,encoding='utf-8')
     print(f'Dashboard: dashboard/index.html ({len(rows):,} Gold rows)')
 if __name__=='__main__':build()

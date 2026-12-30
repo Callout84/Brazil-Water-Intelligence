@@ -88,3 +88,17 @@ main{padding:22px 24px;max-width:2100px}
 @media(max-width:1100px){.executive-context{grid-template-columns:minmax(0,1.9fr) minmax(215px,1fr)}.delta-top{display:block}.delta-top small{display:block;margin-top:2px}.delta-card{padding:8px 7px}.delta-sub{font-size:10px}.attention-card{padding:8px}}
 @media(max-width:850px){.executive-context{grid-template-columns:1fr;gap:6px}.delta-top{display:flex}.delta-card strong{font-size:24px}.attention-card ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.delta-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.delta-card{padding:7px 5px}.delta-top{display:block}.delta-top small{font-size:8px}.delta-card strong{font-size:18px}.delta-sub{font-size:9px;gap:3px}.attention-card ul{grid-template-columns:1fr;font-size:10px}.forecast-plot{height:310px}.context-heading{gap:3px}}
+
+/* v1.4 — complementary science views; executive 3D identity unchanged. */
+.date-caption{font-size:10px;line-height:1.35;color:#a9c7d6;align-self:center;white-space:nowrap}
+.v14-context{margin:10px 0;min-width:0}.v14-context h2{margin-bottom:8px}.v14-context details{margin-top:12px}.v14-context summary,.chartpanel summary{font-size:12px;color:#8cdaea;cursor:pointer}
+.v14-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:8px 0}
+.v14-kpi{background:#0b2236;border:1px solid #294e66;border-left:2px solid #2999b7;border-radius:7px;padding:10px 12px;min-width:0}
+.v14-kpi span{display:block;font-size:10px;font-weight:600;color:var(--muted)}.v14-kpi b{display:block;font-size:clamp(16px,1.7vw,25px);font-variant-numeric:tabular-nums;line-height:1.3;margin:4px 0;color:var(--txt);overflow-wrap:anywhere}.v14-kpi small{color:#b0c8d7;font-size:10px}
+.v14-state{border:1px solid #496c80;border-left:4px solid #a78bfa;border-radius:7px;background:#111e36;padding:10px 13px;margin:8px 0;font-size:12px;line-height:1.5}
+.v14-state.blocked{border-left-color:var(--warn)}.v14-state b{display:block;color:#d3c3ff;font-size:14px}.v14-state.blocked b{color:#f9d484}.v14-state ul{padding-left:17px;margin:4px 0}
+.v14-context .tablewrap,.chartpanel .tablewrap{max-width:100%;overflow-x:auto;margin-top:8px}
+.meteo-sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:10px}.meteo-source{border:1px solid #29495e;border-radius:7px;background:#0b2236;padding:12px;min-width:0;overflow-wrap:anywhere;font-size:12px}.meteo-source h3{margin:0 0 5px}.meteo-source small{color:var(--muted)}.meteo-source ul{padding-left:18px}.meteo-source a{display:inline-block;margin:3px 8px 3px 0;color:#67e8f9;font-size:12px}
+.v14-hash{font-size:10px;overflow-wrap:anywhere;color:#adcad9}
+@media(max-width:850px){.v14-kpis{grid-template-columns:repeat(auto-fit,minmax(132px,1fr))}}
+@media(max-width:480px){.date-caption{font-size:9px;white-space:normal}.v14-context{padding:10px}.v14-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.v14-kpi{padding:8px}.v14-kpi b{font-size:18px}.meteo-sources{grid-template-columns:1fr}nav .navbutton{min-width:30px;padding:6px}.meteo-source{padding:10px}}

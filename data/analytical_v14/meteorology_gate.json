@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.4",
+  "status": "blocked",
+  "review_date": "2026-12-30",
+  "forecast_use": false,
+  "admitted_station_count": 0,
+  "admitted_observation_count": 0,
+  "admitted_stations": [],
+  "available_series": {
+    "precipitation_daily_mm": null,
+    "precipitation_7d_mm": null,
+    "precipitation_15d_mm": null,
+    "precipitation_30d_mm": null,
+    "temperature_c": null
+  },
+  "reasons": [
+    "Dados meteorológicos públicos identificados, mas nenhum conjunto demonstrou simultaneamente cobertura histórica, adequação às bacias, licença aplicável, qualidade e disponibilidade na origem D.",
+    "Não se demonstrou representação espacial das cabeceiras e áreas a montante das quatro unidades SAR. Nenhuma estação isolada foi admitida por proximidade.",
+    "A janela diária do SAR não tem horário explícito; INMET/CEMADEN apresentam UTC. Sem comprovação temporal e de disponibilidade por origem, não se adiciona feature meteorológica ao ML.",
+    "Não há correlação chuva-volume, defasagem chuva-volume, precipitação diária/acumulada, temperatura ou períodos secos/chuvosos medidos no painel homologado. Estados ausentes permanecem nulos."
+  ],
+  "ingestion_audit": {
+    "state": "not_executed_no_admitted_data",
+    "rows_ingested": null,
+    "rows_valid": null,
+    "rows_missing": null,
+    "rows_rejected": null,
+    "rows_duplicated": null,
+    "note": "A sondagem de disponibilidade das fontes não é ingestão Bronze/Silver/Gold; contagens de amostras de acesso não representam linhas homologadas."
+  },
+  "sources": [
+    {
+      "id": "ana",
+      "name": "ANA / HidroWeb e SAR",
+      "status": "blocked",
+      "access": "Páginas HidroWeb 200 (HTML), API automatizada exige cadastro; serviço BHO 200. SAR Gold existente permanece única base homologada.",
+      "reason": "Sem observações pluviométricas/estações admitidas, histórico completo, áreas de contribuição delineadas e janela de disponibilidade confirmada; API HidroWeb/SRDH exige autorização.",
+      "checks": {
+        "documentation": "pass",
+        "access": "partial",
+        "redistribution": "partial",
+        "historical_coverage": "not_tested",
+        "station_coordinates": "not_tested",
+        "basin_representativeness": "blocked",
+        "time_alignment": "blocked",
+        "data_quality": "not_tested",
+        "forecast_availability": "blocked"
+      },
+      "links": [
+        {
+          "label": "SAR Cantareira",
+          "url": "https://www.ana.gov.br/sar/outros-sistemas-hidricos/cantareira/cantareira"
+        },
+        {
+          "label": "PDA ANA 2025–2027",
+          "url": "https://www.gov.br/ana/pt-br/todos-os-documentos-do-portal/documentos-cor/planos-de-dados-abertos/plano-de-dados-abertos-2025-2027/view"
+        },
+        {
+          "label": "Decreto 8777",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm"
+        },
+        {
+          "label": "HidroWeb",
+          "url": "https://www.snirh.gov.br/hidroweb/apresentacao"
+        },
+        {
+          "label": "Cadastro API HidroWeb",
+          "url": "https://www.snirh.gov.br/hidroweb/acesso-api"
+        },
+        {
+          "label": "Manual SRDH",
+          "url": "https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/monitoramento-hidrologico/orientacoes-manuais/manuais/manual_srdh_publica.pdf/view"
+        },
+        {
+          "label": "BHO6",
+          "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/base-de-dados-geoespaciais-da-ana-permite-gestao-mais-eficiente-das-bacias-hidrograficas/"
+        },
+        {
+          "label": "Serviço hidrográfico",
+          "url": "https://portal1.snirh.gov.br/server/rest/services/dados_abertos/Hidrografia/MapServer"
+        }
+      ],
+      "cadence": "Diária (SAR e postos convencionais); telemetria depende de estação e tipo; não se presume janela uniforme.",
+      "variables": "Precipitação, nível, vazão (HidroWeb); armazenamento/volume SAR já disponível, sem chuva."
+    },
+    {
+      "id": "inmet",
+      "name": "INMET — estações automáticas",
+      "status": "blocked",
+      "access": "Índice anual 200 e ZIP 2026 respondeu HTTP 206 com assinatura ZIP real: diretório central e duas estações candidatas obtidos por Range sem descarregar 90 MB.",
+      "reason": "Sondagem de 2026 não valida 2018–2026, redistribuição nominal do recurso, representatividade de bacia, horário de fechamento SAR e disponibilidade na origem. A509/A744 são candidatas não admitidas.",
+      "checks": {
+        "documentation": "pass",
+        "access": "pass",
+        "redistribution": "partial",
+        "historical_coverage": "partial",
+        "station_coordinates": "partial",
+        "basin_representativeness": "blocked",
+        "time_alignment": "blocked",
+        "data_quality": "partial",
+        "forecast_availability": "blocked"
+      },
+      "links": [
+        {
+          "label": "Dados Históricos Anuais",
+          "url": "https://portal.inmet.gov.br/dadoshistoricos"
+        },
+        {
+          "label": "ZIP oficial 2026",
+          "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip"
+        },
+        {
+          "label": "Catálogo automático",
+          "url": "https://portal.inmet.gov.br/paginas/catalogoaut"
+        },
+        {
+          "label": "Instruções e QA oficial",
+          "url": "https://portal.inmet.gov.br/noticias/saiba-como-acessar-os-dados-meteorol%C3%B3gicos-dispon%C3%ADveis-no-site-do-inmet"
+        }
+      ],
+      "cadence": "Automáticas horárias em UTC; BDMEP convencional diário; códigos de ausência e registros brutos exigem QA.",
+      "variables": "Precipitação horária em mm, temperatura, umidade, vento e outras variáveis meteorológicas.",
+      "sample_quality": {
+        "scope": "01/01–30/11/2026 UTC, counts only; no raw weather rows published or admitted; numeric screening is not full meteorological validation.",
+        "samples": [
+          {
+            "station": "A509 Monte Verde/MG",
+            "expected_hours": 8016,
+            "hours_numeric_nonnegative_nonsentinel": 8014,
+            "hours_missing_or_rejected": 2,
+            "duplicate_hours": 0,
+            "complete_utc_days": 332,
+            "expected_utc_days": 334
+          },
+          {
+            "station": "A744 Bragança Paulista/SP",
+            "expected_hours": 8016,
+            "hours_numeric_nonnegative_nonsentinel": 7901,
+            "hours_missing_or_rejected": 115,
+            "duplicate_hours": 0,
+            "complete_utc_days": 265,
+            "expected_utc_days": 334
+          }
+        ]
+      }
+    },
+    {
+      "id": "cemaden",
+      "name": "CEMADEN — pluviômetros automáticos",
+      "status": "blocked",
+      "access": "Formulário público de download respondeu 200, direcionou para HTTP, e contém e-mail e CAPTCHA. Não se submeteu o formulário.",
+      "reason": "Sem arquivo histórico ou termos específicos homologados; coordenadas/representatividade/cobertura e qualidade não verificadas. Não houve cadastro, autenticação, CAPTCHA ou contato.",
+      "checks": {
+        "documentation": "pass",
+        "access": "blocked",
+        "redistribution": "partial",
+        "historical_coverage": "not_tested",
+        "station_coordinates": "not_tested",
+        "basin_representativeness": "blocked",
+        "time_alignment": "blocked",
+        "data_quality": "not_tested",
+        "forecast_availability": "blocked"
+      },
+      "links": [
+        {
+          "label": "Pluviômetros automáticos",
+          "url": "https://www2.cemaden.gov.br/pluviometros-automatico/"
+        },
+        {
+          "label": "Mapa interativo",
+          "url": "https://www2.cemaden.gov.br/mapainterativo/"
+        },
+        {
+          "label": "Formulário de download",
+          "url": "https://www2.cemaden.gov.br/mapainterativo/download/downhidro.php"
+        },
+        {
+          "label": "Manual Mapa Interativo",
+          "url": "https://mapainterativo.cemaden.gov.br/arquivos/MapaInterativo.pdf"
+        },
+        {
+          "label": "Orientação QA",
+          "url": "https://www2.cemaden.gov.br/contato-cemaden/"
+        },
+        {
+          "label": "Divulgação dados abertos",
+          "url": "https://www.gov.br/cemaden/pt-br/com-chuvas-no-sul-impulsionadas-pelo-el-nino-rede-de-pluviometros-expande-monitoramento-de-desastres-em-2026/"
+        }
+      ],
+      "cadence": "Transmissão típica de acumulados a cada 10 min em UTC; séries podem conter falhas.",
+      "variables": "Acumulados de precipitação; não se assume disponibilidade contínua nem intervalo idêntico de coleta."
+    }
+  ],
+  "evidence_path": "data/analytical_v14/meteorology_access_evidence.json",
+  "geometry_policy": "Delimitação BHO6 e contribuição real a montante de cada reservatório, validação de coordenadas/CRS, cobertura espacial e temporal por ano, representação das transferências PCJ/Alto Tietê/Paraíba do Sul; nenhuma estação apenas por distância.",
+  "forecast_policy": "Usar somente observações comprovadamente disponíveis até emissão D; dados futuros observados e revisões retrospectivas não podem compor features. Não executar automaticamente ingestão ou treinamento."
+}

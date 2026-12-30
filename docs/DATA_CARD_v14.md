@@ -1,0 +1,9 @@
+# Data Card adicional v1.4 — fontes e experimentos
+
+**Dados históricos originais:** ANA/SAR, de 01/01/2018 a 30/11/2026; 13.024 registros dos quatro reservatórios e 3.256 agregados. A licença nominal específica não foi atribuída; reúso factual com atribuição conforme política de dados abertos e o [Data Card original](DATA_CARD.md). Nenhuma alteração aos dados ou aos checksums.
+
+**Meteorologia:** status blocked; nenhuma estação ou medida admitida. Investigação documental e amostragem anônima limitada em INMET provaram disponibilidade de arquivos específicos, não cobertura integral, licença de redistribuição, representatividade territorial ou disponibilidade temporal compatível com D+7. As estações amostradas não são usadas para treinamento, nem tratadas como representativas da bacia. Nenhuma nova série de precipitação/temperatura redistribuída. Veja [pesquisa detalhada](meteorologia_eda_v14.md) e [gate](../data/analytical_v14/meteorology_gate.json). Ausências permanecem nulas.
+
+**Novos derivados:** EDA descritiva de SAR em data/analytical_v14, séries diárias observadas, períodos mensais/sazonais, P10 histórico descritivo, variações absolutas e relativas e correlações de fluxo/variação de estoque. O sistema agregado continua calculado por volumes/capacidade, não pela soma de percentuais. Não inferir chuva de afluência; correlação não é causalidade. Candidatos D+7 em data/experimental/v1.4 são resultados retrospectivos experimentais, não observações oficiais. As divisões temporais e calibração estão no [Model Card v1.4](MODEL_CARD_v14.md).
+
+**Armazenamento e exportação:** fontes Bronze/Silver/Gold originais permanecem no próprio checkpoint e SQL original; derivados v1.4 ficam em SQLite, arquivos CSV, JSON, Excel e notebook separados. O manifesto de publicação identifica hashes; a validação protege a versão congelada e recusa alterações não aprovadas.

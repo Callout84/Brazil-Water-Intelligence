@@ -1,0 +1,185 @@
+{
+  "status": "executed_local_isolated",
+  "dataset_sha256": "01ee4547a25247482d9259b2aa8aa002bc4b01b01f726efef9b9357a2ca435d3",
+  "runtime_distributed": false,
+  "champion_modified": false,
+  "registered_model_count": 5,
+  "run_count": 15,
+  "runs": [
+    {
+      "run_id": "ca8169e3f9c847a2b806486825635e33",
+      "scope": "Jaguari-Jacareí",
+      "algorithm": "persistencia",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:00.236000+00:00"
+    },
+    {
+      "run_id": "85add81496dd4585933318a1ddb4f944",
+      "scope": "Jaguari-Jacareí",
+      "algorithm": "ridge",
+      "status": "FINISHED",
+      "selected": true,
+      "started_utc": "2026-12-30T14:15:00.341000+00:00"
+    },
+    {
+      "run_id": "357854a1c932424b95b933f55b786121",
+      "scope": "Jaguari-Jacareí",
+      "algorithm": "random_forest",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:01.549000+00:00"
+    },
+    {
+      "run_id": "1655b85764534f9abb4bf27a4ff2e868",
+      "scope": "Cachoeira",
+      "algorithm": "persistencia",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:01.575000+00:00"
+    },
+    {
+      "run_id": "85c6b2bf2318429a978d3fb568cedc66",
+      "scope": "Cachoeira",
+      "algorithm": "ridge",
+      "status": "FINISHED",
+      "selected": true,
+      "started_utc": "2026-12-30T14:15:01.601000+00:00"
+    },
+    {
+      "run_id": "fb436f9f4a0b4bf9b1d736faf4756a68",
+      "scope": "Cachoeira",
+      "algorithm": "random_forest",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:01.734000+00:00"
+    },
+    {
+      "run_id": "f4f87f55db0f477a84b382731f749ce2",
+      "scope": "Atibainha",
+      "algorithm": "persistencia",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:01.759000+00:00"
+    },
+    {
+      "run_id": "a4c884fbc4fd428c9cbff4ae1d9e40e8",
+      "scope": "Atibainha",
+      "algorithm": "ridge",
+      "status": "FINISHED",
+      "selected": true,
+      "started_utc": "2026-12-30T14:15:01.792000+00:00"
+    },
+    {
+      "run_id": "576272dad854446198c955c68ac1a646",
+      "scope": "Atibainha",
+      "algorithm": "random_forest",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:01.925000+00:00"
+    },
+    {
+      "run_id": "19d66e2b44494d9fb1cdd2d7c4d51f68",
+      "scope": "Paiva Castro",
+      "algorithm": "persistencia",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:01.950000+00:00"
+    },
+    {
+      "run_id": "762994bc50f44e57b041a8a386397ad0",
+      "scope": "Paiva Castro",
+      "algorithm": "ridge",
+      "status": "FINISHED",
+      "selected": true,
+      "started_utc": "2026-12-30T14:15:01.977000+00:00"
+    },
+    {
+      "run_id": "430cf336c0a04dbe932dac4c32a832d6",
+      "scope": "Paiva Castro",
+      "algorithm": "random_forest",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:02.113000+00:00"
+    },
+    {
+      "run_id": "ad8f16d0cee54b0a810b0c21473e8790",
+      "scope": "Sistema Cantareira",
+      "algorithm": "persistencia",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:02.140000+00:00"
+    },
+    {
+      "run_id": "796166e8a9b14a5e99fbd745a4c52f20",
+      "scope": "Sistema Cantareira",
+      "algorithm": "ridge",
+      "status": "FINISHED",
+      "selected": true,
+      "started_utc": "2026-12-30T14:15:02.174000+00:00"
+    },
+    {
+      "run_id": "21d9ca2193fc455899ed0aea49b60d6c",
+      "scope": "Sistema Cantareira",
+      "algorithm": "random_forest",
+      "status": "FINISHED",
+      "selected": false,
+      "started_utc": "2026-12-30T14:15:02.328000+00:00"
+    }
+  ],
+  "versions": [
+    {
+      "name": "aqua-nexus-v14-experimental-1",
+      "version": "1",
+      "scope": "Jaguari-Jacareí",
+      "algorithm": "ridge",
+      "run_id": "85add81496dd4585933318a1ddb4f944",
+      "approval": "experimental_pending",
+      "aliases": [],
+      "load_probe_verified": true
+    },
+    {
+      "name": "aqua-nexus-v14-experimental-2",
+      "version": "1",
+      "scope": "Cachoeira",
+      "algorithm": "ridge",
+      "run_id": "85c6b2bf2318429a978d3fb568cedc66",
+      "approval": "experimental_pending",
+      "aliases": [],
+      "load_probe_verified": true
+    },
+    {
+      "name": "aqua-nexus-v14-experimental-3",
+      "version": "1",
+      "scope": "Atibainha",
+      "algorithm": "ridge",
+      "run_id": "a4c884fbc4fd428c9cbff4ae1d9e40e8",
+      "approval": "experimental_pending",
+      "aliases": [],
+      "load_probe_verified": true
+    },
+    {
+      "name": "aqua-nexus-v14-experimental-4",
+      "version": "1",
+      "scope": "Paiva Castro",
+      "algorithm": "ridge",
+      "run_id": "762994bc50f44e57b041a8a386397ad0",
+      "approval": "experimental_pending",
+      "aliases": [],
+      "load_probe_verified": true
+    },
+    {
+      "name": "aqua-nexus-v14-experimental-5",
+      "version": "1",
+      "scope": "Sistema Cantareira",
+      "algorithm": "ridge",
+      "run_id": "796166e8a9b14a5e99fbd745a4c52f20",
+      "approval": "experimental_pending",
+      "aliases": [],
+      "load_probe_verified": true
+    }
+  ],
+  "events": [],
+  "promotion_status": "blocked",
+  "operational_alias": "not_created"
+}

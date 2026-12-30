@@ -1,0 +1,41 @@
+reservoir_id,reservoir,variable,lag_days,response,n,pearson_r,spearman_rho
+29001,Jaguari-Jacareí,afluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,0.8850650696263411,0.8161295990680115
+29001,Jaguari-Jacareí,afluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,0.7856002437337468,0.7504345935803046
+29001,Jaguari-Jacareí,afluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,0.5860643475306685,0.6427444052054899
+29001,Jaguari-Jacareí,afluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,0.478818930712452,0.5282470193312079
+29001,Jaguari-Jacareí,afluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,0.4061829414215593,0.41797603353058776
+29001,Jaguari-Jacareí,defluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,-0.4573109578809791,-0.483196273118299
+29001,Jaguari-Jacareí,defluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,-0.44567828714542324,-0.4694795689313241
+29001,Jaguari-Jacareí,defluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,-0.3913382745943494,-0.3969878817391841
+29001,Jaguari-Jacareí,defluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,-0.3302171344814189,-0.35145677700319494
+29001,Jaguari-Jacareí,defluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,-0.25618322332015225,-0.2691600320627631
+29002,Cachoeira,afluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,0.44888231303736204,0.21065177731862003
+29002,Cachoeira,afluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,0.3358643155744421,0.1660881944710884
+29002,Cachoeira,afluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,0.0001870370555102549,-0.025132251897149252
+29002,Cachoeira,afluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,-0.0684500913374942,-0.04409541000315202
+29002,Cachoeira,afluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,-0.021640408271414734,-0.01620471366856524
+29002,Cachoeira,defluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,-0.2290454810277181,-0.19998443393274717
+29002,Cachoeira,defluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,-0.17743943375569957,-0.15652240170661083
+29002,Cachoeira,defluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,0.010663304986254379,0.023982744378643037
+29002,Cachoeira,defluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,0.023127360117047836,0.029631179050397888
+29002,Cachoeira,defluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,-0.01104837164033116,0.004311110084240448
+29003,Atibainha,afluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,0.5932833624429974,0.3616704649726018
+29003,Atibainha,afluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,0.30968927694427995,0.1699003397615277
+29003,Atibainha,afluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,-0.02435003496238083,-0.02972208550784479
+29003,Atibainha,afluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,-0.003027531371441456,-0.012097636715503476
+29003,Atibainha,afluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,0.020441424684872374,0.028587724097764125
+29003,Atibainha,defluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,-0.07989010150681358,-0.0328511891970158
+29003,Atibainha,defluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,-0.03389349976729908,0.011412667098306064
+29003,Atibainha,defluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,0.0009640440279335143,0.04456546745702906
+29003,Atibainha,defluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,-0.014725634101157173,0.004118630851223716
+29003,Atibainha,defluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,-0.05700058337504016,-0.036963609095232865
+29004,Paiva Castro,afluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,0.307778400453799,0.12108484372714812
+29004,Paiva Castro,afluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,-0.30995785079006294,-0.2873531187541073
+29004,Paiva Castro,afluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,-0.007911192011407343,0.0035196561827593336
+29004,Paiva Castro,afluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,-0.012776454402460601,0.014320542573750327
+29004,Paiva Castro,afluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,-0.013231132855381769,-0.012543174479565152
+29004,Paiva Castro,defluencia_m3s,0,delta_volume_hm3_day_D_minus_D1,3255,0.003167272694474421,0.008083711445633189
+29004,Paiva Castro,defluencia_m3s,1,delta_volume_hm3_day_D_minus_D1,3255,-0.010789308294468553,-0.018127676244133546
+29004,Paiva Castro,defluencia_m3s,7,delta_volume_hm3_day_D_minus_D1,3249,0.010779029660017068,0.018823779693218683
+29004,Paiva Castro,defluencia_m3s,15,delta_volume_hm3_day_D_minus_D1,3241,-0.010848469337879824,-0.018188983494509692
+29004,Paiva Castro,defluencia_m3s,30,delta_volume_hm3_day_D_minus_D1,3226,0.01596045512673633,0.022904253223548818

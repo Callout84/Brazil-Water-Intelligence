@@ -1,6 +1,6 @@
 # 💧 AQUA NEXUS — Brazil Water Intelligence
 
-**Future Intelligence · MLOps & Digital Twin Series — Projeto 01 / v1.3 — Analytical Intelligence**  
+**Future Intelligence · MLOps & Digital Twin Series — Projeto 01 / v1.4 — Predictive Water Intelligence**  
 Análise hídrica histórica, engenharia de dados, previsão de sete dias e gêmeo digital conceitual do Sistema Cantareira.
 
 <p align="center">
@@ -11,11 +11,23 @@ Análise hídrica histórica, engenharia de dados, previsão de sete dias e gêm
   <img src="assets/technology_badges.svg" alt="Python 3.12 · SQLite · Pandas · Scikit-learn · MLflow · FastAPI · Three.js · Plotly · Docker · Pytest" width="760">
 </p>
 
-[Dashboard público](https://callout84.github.io/Brazil-Water-Intelligence/) · [HTML offline](index.html) · [Relatório de homologação v1.3](docs/homologacao_v13.md) · [Notebook Colab](notebooks/AQUA_NEXUS_Colab.ipynb)
+[Dashboard público (main)](https://callout84.github.io/Brazil-Water-Intelligence/) · [HTML offline da branch](index.html) · [Relatório de homologação v1.4](docs/homologacao_v14.md) · [Notebook Colab v1.4](notebooks/AQUA_NEXUS_v1.4_Colab.ipynb)
 
 ![AQUA NEXUS — capa](assets/AQUA_NEXUS_Capa.png)
 
 > **Projeto educacional.** Dados históricos públicos, sujeitos a revisão; não é telemetria ao vivo, alerta oficial, réplica hidráulica ou recomendação operacional. A geometria 3D é própria e conceitual.
+
+## Predictive Water Intelligence v1.4
+
+Evolução incremental, com a identidade e maquete Living Water preservadas. **A v1.4 foi preparada em branch separada; o GitHub Pages serve apenas a versão integrada à main. A integração inicial depende de autorização do autor.**
+
+- Localização pt-BR refinada: datas e eixos Plotly, meses, legendas, tabelas, tooltips, separadores e timestamps UTC identificados; campos nativos de data seguem o navegador, com espelho de leitura pt-BR.
+- Nova inteligência individual de reservatórios: evolução, sazonalidade, variações e associações descritivas com afluência/defluência. Integração meteorológica explicitamente bloqueada: zero estações admitidas, sem dados fictícios.
+- Cinco séries × três modelos D+7 avaliados: Persistência, Ridge e Random Forest; conjuntos cronológicos com embargo, calibração separada e diagnóstico de cobertura/largura. Todos são **candidatos históricos experimentais**; o Ridge v2 continua champion, sem promoção ou bandas futuras homologadas.
+- MLflow isolado: 15 runs reais e cinco registros candidatos, sem alias champion. Workflow de atualização manual, por padrão verifica; execução opcional é isolada, sem publicação ou retreinamento da versão ativa.
+- Banco auxiliar SQLite, Excel, CSV, notebook Colab e consultas SQL separados dos artefatos históricos. Model cards e Data Card anteriores permanecem intactos.
+
+**Homologação local:** 268 verificações Chromium, 48 Pytest + 36 subtestes (1 skip esperado), 8 células notebook local. [Arquitetura v1.4](docs/arquitetura_v14.md) · [Data Card adicional](docs/DATA_CARD_v14.md) · [Meteorologia e EDA](docs/meteorologia_eda_v14.md) · [Model Card v1.4](docs/MODEL_CARD_v14.md) · [MLOps v1.4](docs/MLOPS_v14.md) · [Notebook v1.4](notebooks/AQUA_NEXUS_v1.4_Colab.ipynb) · [Homologação v1.4](docs/homologacao_v14.md) · [Excel v1.4](data/analytical_v14/AQUA_NEXUS_analytical_v14.xlsx).
 
 ## Analytical Intelligence v1.3
 

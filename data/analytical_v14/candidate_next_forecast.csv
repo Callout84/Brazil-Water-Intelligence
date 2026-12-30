@@ -1,0 +1,6 @@
+reservoir,scope,selected_model,origin,target,forecast_pct,derived_hm3,status
+Jaguari-Jacareí,reservoir_individual,ridge,2026-11-30,2026-12-07,64.35059922,519.97858194,experimental_only
+Cachoeira,reservoir_individual,ridge,2026-11-30,2026-12-07,69.22542979,48.21551185,experimental_only
+Atibainha,reservoir_individual,ridge,2026-11-30,2026-12-07,45.04105491,43.35651945,experimental_only
+Paiva Castro,reservoir_individual,ridge,2026-11-30,2026-12-07,34.68023921,2.6391662,experimental_only
+Sistema Cantareira,aggregate_separate,ridge,2026-11-30,2026-12-07,62.83692787,616.78214925,experimental_only

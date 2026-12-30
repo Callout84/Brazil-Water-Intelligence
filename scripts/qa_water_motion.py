@@ -63,7 +63,7 @@ def main(output,executable=None,hardware=False):
         browser=p.chromium.launch(executable_path=executable,args=launch_args,headless=True)
         version=browser.version
         c,pg,err,net,con=context(browser,path)
-        ck('root file WebGL',snap(pg)['webgl'] and 'v1.3' in pg.title(),pg.title())
+        ck('root file WebGL',snap(pg)['webgl'] and 'v1.4' in pg.title(),pg.title())
         ck('default water moving, historical replay off',scene(pg)['motionEnabled'] and not snap(pg)['state']['playing'])
         pg.screenshot(path=str(OUT/'desktop-default.png'))
         click_and_render(pg,'spillwayToggle');ck('cascade disabled',scene(pg)['visibleCascadeCount']==0 and not scene(pg)['flowIllustrative'])

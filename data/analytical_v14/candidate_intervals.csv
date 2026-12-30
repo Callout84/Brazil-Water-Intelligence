@@ -1,0 +1,11 @@
+reservoir,scope,method,nominal_coverage,status,calibration_n,conformal_rank,coverage,width_mean,n,covered_n,met_empirical_nominal,approved_for_forecast,calibration_offsets_pp
+Jaguari-Jacareí,reservoir_individual,residual_quantile,0.9,historical_experimental_only,358,,0.87988827,3.11568485,358,315,False,False,"[-1.57814781, 1.53753704]"
+Jaguari-Jacareí,reservoir_individual,temporal_split_conformal,0.9,historical_experimental_only,358,324.0,0.89106145,3.29992111,358,319,False,False,"[-1.64996056, 1.64996056]"
+Cachoeira,reservoir_individual,residual_quantile,0.9,historical_experimental_only,358,,0.91061453,19.918907,358,326,True,False,"[-9.83428688, 10.08462012]"
+Cachoeira,reservoir_individual,temporal_split_conformal,0.9,historical_experimental_only,358,324.0,0.91061453,20.12625506,358,326,True,False,"[-10.06312753, 10.06312753]"
+Atibainha,reservoir_individual,residual_quantile,0.9,historical_experimental_only,358,,0.73463687,8.04951488,358,263,False,False,"[-4.41333383, 3.63618105]"
+Atibainha,reservoir_individual,temporal_split_conformal,0.9,historical_experimental_only,358,324.0,0.74022346,8.33448402,358,265,False,False,"[-4.16724201, 4.16724201]"
+Paiva Castro,reservoir_individual,residual_quantile,0.9,historical_experimental_only,358,,0.70391061,11.62357146,358,252,False,False,"[-5.80943097, 5.81414049]"
+Paiva Castro,reservoir_individual,temporal_split_conformal,0.9,historical_experimental_only,358,324.0,0.70391061,11.69035001,358,252,False,False,"[-5.84517501, 5.84517501]"
+Sistema Cantareira,aggregate_separate,residual_quantile,0.9,historical_experimental_only,358,,0.79329609,2.63037164,358,284,False,False,"[-1.25414429, 1.37622734]"
+Sistema Cantareira,aggregate_separate,temporal_split_conformal,0.9,historical_experimental_only,358,324.0,0.77653631,2.59087902,358,278,False,False,"[-1.29543951, 1.29543951]"

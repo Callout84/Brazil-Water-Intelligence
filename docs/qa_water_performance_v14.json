@@ -1,0 +1,38 @@
+{
+  "html_sha256": "efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1",
+  "source": "qa.json, actual renderer counters between WebGL canvas captures",
+  "source_sha256": "67495e09bd88d817050f201f992a458080ba6722f4e3fd820a9a2bea5c463bce",
+  "browser": "131.0.6778.0",
+  "environment": "Chromium SwiftShader software rasterizer; no dedicated GPU. Concurrent QA and screenshot captures running. Coarse observed render cadence, includes capture overhead and CPU contention; not a hardware utilization/benchmark claim. No percentiles or independent frame-time series measured.",
+  "viewport_css_pixels": "1280x720",
+  "cascade_enabled": false,
+  "metrics": [
+    {
+      "quality": "low",
+      "rendered_frames_delta": 5,
+      "raf_derived_elapsed_seconds": 4.733200000000002,
+      "indicative_rendered_fps": 1.056367785008028,
+      "mean_render_interval_ms": 946.6400000000003,
+      "draw_calls": 19,
+      "triangles": 190032
+    },
+    {
+      "quality": "medium",
+      "rendered_frames_delta": 7,
+      "raf_derived_elapsed_seconds": 6.816299999999998,
+      "indicative_rendered_fps": 1.0269501048956182,
+      "mean_render_interval_ms": 973.7571428571426,
+      "draw_calls": 19,
+      "triangles": 330432
+    },
+    {
+      "quality": "high",
+      "rendered_frames_delta": 8,
+      "raf_derived_elapsed_seconds": 9.699600000000004,
+      "indicative_rendered_fps": 0.8247762794342032,
+      "mean_render_interval_ms": 1212.4500000000005,
+      "draw_calls": 19,
+      "triangles": 400632
+    }
+  ]
+}

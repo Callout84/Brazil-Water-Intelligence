@@ -1,0 +1,48 @@
+{
+  "notebook_sha256": "a4cd4ad46986385b064f69f0711af3f8905652701a3b4866661673968d9ce987",
+  "cell_count": 8,
+  "passed": 8,
+  "runtime": "IPython local; não Google Colab remoto",
+  "cells": [
+    {
+      "cell": 1,
+      "passed": true,
+      "output_tail": "Projeto localizado; dados congelados.\n"
+    },
+    {
+      "cell": 3,
+      "passed": true,
+      "output_tail": "Ambiente local; dependências já instaladas.\nOut[0]: CompletedProcess(args=['/tmp/aqua-mlops-venv/bin/python', 'scripts/verify_checkpoint.py'], returncode=0)\n"
+    },
+    {
+      "cell": 5,
+      "passed": true,
+      "output_tail": "0 34.904815 33.596741\nAtibainha      5 279 34.489247 33.197025\nAtibainha      6 270 33.204556 31.959630\nAtibainha      7 279 29.020681 27.932043\nAtibainha      8 279 28.270251 27.209176\nAtibainha      9 270 29.107852 28.016519\nAtibainha     10 279 28.283477 27.223118\nAtibainha     11 270 29.681407 28.568593\nAtibainha     12 248 27.929476 26.882218\n"
+    },
+    {
+      "cell": 6,
+      "passed": true,
+      "output_tail": "Out[0]: "
+    },
+    {
+      "cell": 8,
+      "passed": true,
+      "output_tail": "Status meteorológico: blocked\nEstações admitidas: 0\nSéries: {'precipitation_daily_mm': None, 'precipitation_7d_mm': None, 'precipitation_15d_mm': None, 'precipitation_30d_mm': None, 'temperature_c': None}\nReservatórios com EDA: ['Jaguari-Jacareí', 'Cachoeira', 'Atibainha', 'Paiva Castro', 'Sistema Cantareira']\n"
+    },
+    {
+      "cell": 10,
+      "passed": true,
+      "output_tail": "series', 'series', 'registry']\nChampion preservado: ridge v 2\n        model       phase      mae     rmse   n\n persistencia development 1.116914 1.375542 358\n        ridge development 0.648349 0.919130 358\nrandom_forest development 0.957339 1.486546 358\n persistencia     holdout 1.311030 1.886853 358\n        ridge     holdout 0.916357 1.415480 358\n"
+    },
+    {
+      "cell": 12,
+      "passed": true,
+      "output_tail": "idate_interval_season',), ('candidate_intervals',), ('candidate_metrics',), ('candidate_monthly',), ('candidate_next_forecast',), ('candidate_predictions',), ('candidate_promotion',), ('candidate_windows',), ('flow_correlation',), ('low_episode',), ('manifest',), ('period_summary',), ('reservoir_summary',), ('snapshot_change',), ('weather_gate',)]\n"
+    },
+    {
+      "cell": 14,
+      "passed": true,
+      "output_tail": "Painel HTML sem servidor Python ativo: True\n"
+    }
+  ]
+}

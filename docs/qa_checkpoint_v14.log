@@ -1,0 +1,13 @@
+{
+  "verified": 43,
+  "excluded_private_source_markup": [
+    "data/bronze/29001_2018-01-01_2026-11-30.html.gz",
+    "data/bronze/29002_2018-01-01_2026-11-30.html.gz",
+    "data/bronze/29003_2018-01-01_2025-12-31.html.gz",
+    "data/bronze/29003_2026-01-01_2026-11-30.html.gz",
+    "data/bronze/29004_2018-01-01_2026-11-30.html.gz"
+  ],
+  "errors": []
+}
+Maquete Living Water v1.2: SHA-256 preservado; CI original arquivado e CI v1.3 verificável.
+Checkpoint v1.3: todos os ativos analíticos originais presentes e idênticos; build/CI v1.4 verificados.

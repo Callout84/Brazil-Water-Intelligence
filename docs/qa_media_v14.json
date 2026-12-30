@@ -1,0 +1,150 @@
+{
+  "html_sha256": "efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1",
+  "frames": 173,
+  "fps": 12,
+  "silent_video": true,
+  "water_motion": [
+    {
+      "source_frames": 5,
+      "unique_source_frames": 5,
+      "changed_canvas_pixels": 83550,
+      "observed_date": "2026-11-30",
+      "volume_pct": 60.7818167,
+      "pause_clock_frozen": true,
+      "elapsed_capture_seconds": 22.32052760700003,
+      "source_frame_sha256": [
+        "11177e6604ae36feda32b44cb164c66902f54d76952878808f88bc41dd327417",
+        "d5ba096641b92bc6b01780948dc2a39eb0fc574e265a1924704ec6f0dbd950ec",
+        "40f668f092dbe24e0510b7ea52316ae22b6d750b01f1a246b23e4a05e515ceec",
+        "a422d75ef62b63aa0a2c32ddf9a07da43c8d6b0ea4cc2bc06fb18f5ceb3271e2",
+        "89cb4c228952400272435f9fe954cd77e133cb968005f532739b3ac2fcce2fe9"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "segment": "Visão executiva: série histórica e indicadores de evolução",
+      "frame": 0,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "sha256": "89b52c1056df5cfc06af440a33b3629acaded9f9b27c39b90e491547392e7438"
+    },
+    {
+      "segment": "Living Water: movimento independente da data histórica",
+      "frame": 14,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive"
+    },
+    {
+      "segment": "Animação pausada",
+      "frame": 39,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "sha256": "5ac589528ebb2ede1d8e9fae305621123b14bbd360b2421f6929827aca20982e"
+    },
+    {
+      "segment": "Reprodução histórica real independente da animação",
+      "frame": 49,
+      "dates": [
+        "2026-11-12",
+        "2026-11-25",
+        "2026-11-30"
+      ],
+      "source_frame_sha256": [
+        "71da11c6ec17ffc538c65b3a3c2d8a8fa4994e13c05981249fa1fc624f4289a9",
+        "bf7ad76dc2f332642edbb4f29252ac531fe1401ac688d40bc771046adbb7fe93",
+        "d2af208d078067b09ce0dd0874a3dfb9313785fd890fb755efa40f49bca3db38"
+      ]
+    },
+    {
+      "segment": "Indicadores reagem ao reservatório e à data",
+      "frame": 64,
+      "date": "2026-10-12",
+      "reservoir": "Atibainha",
+      "view": "executive",
+      "sha256": "acef67d212c167842cf2236b1a17ea2d67f2dc61f9a22f2a0c71861dd584fa44"
+    },
+    {
+      "segment": "Análise individual observada, volumes e sazonalidade",
+      "frame": 78,
+      "date": "2026-10-12",
+      "reservoir": "Atibainha",
+      "view": "reservoirs",
+      "sha256": "87f0d7da10e7abc0fcf1da5e8fb754ccd451f63d016200a91c89a99933b482c0"
+    },
+    {
+      "segment": "Três modelos comparados temporalmente; candidatos experimentais",
+      "frame": 100,
+      "date": "2026-10-12",
+      "reservoir": "Atibainha",
+      "view": "reservoirs",
+      "sha256": "7348e518fbdd11a3ae65822e1ce7c33e1b3aed52cdd0a8307495d8069571aa5f"
+    },
+    {
+      "segment": "Cobertura e largura históricas; bandas para previsões futuras bloqueadas",
+      "frame": 122,
+      "date": "2026-10-12",
+      "reservoir": "Atibainha",
+      "view": "reservoirs",
+      "sha256": "7348e518fbdd11a3ae65822e1ce7c33e1b3aed52cdd0a8307495d8069571aa5f"
+    },
+    {
+      "segment": "Inteligência meteorológica: integração bloqueada, evidências e fontes",
+      "frame": 138,
+      "date": "2026-10-12",
+      "reservoir": "Atibainha",
+      "view": "meteorology",
+      "sha256": "4d28f8f19527c6e20943a4cca30d776748835fcd5d49e016c582b30b2403a0ea"
+    },
+    {
+      "segment": "MLOps: champion original, promoção bloqueada",
+      "frame": 158,
+      "date": "2026-10-12",
+      "reservoir": "Sistema Cantareira",
+      "view": "mlops",
+      "sha256": "2e7a6a792436765bb747d1c1c9fd8ac463874d8a1ca8ba3e85ae56e73d48066d"
+    }
+  ],
+  "mp4": {
+    "sha256": "85429799cdb8addef2f9d6f3ffd5b98a9cf3ec26388aa2dc72a8671b5e051f9b",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 14.416667,
+    "bytes": 1105498
+  },
+  "gif": {
+    "sha256": "99e4276610ec7dd8507698da1c01c62ddcf5585358e298e9d76355e3815c26cb",
+    "width": 960,
+    "height": 540,
+    "duration_ms": 14410,
+    "frames": 173,
+    "bytes": 2398858
+  },
+  "cover": {
+    "source_sha256": "9a76e8ad8a3268ef1827eba9ea204be63a667a1a387cd1cc2e08516a3d1c9455",
+    "sha256": "81c54f59e3f7f0cded1e6d8e1ba9421855ccffb3f4e51da22c392834bf0a4f77",
+    "width": 1600,
+    "height": 900
+  },
+  "contact_sheet": {
+    "sha256": "897cb9a1336edad11cd8d29f2c861a50ba74e09231999266a5a4341ba93581c7",
+    "sampled_frames": [
+      0,
+      25,
+      49,
+      74,
+      98,
+      123,
+      147,
+      172
+    ]
+  },
+  "decode_all_mp4_frames_exit_code": 0,
+  "gif_decoded_all_frames_no_black_quadrant": true,
+  "no_js_errors": true,
+  "no_remote_requests": true,
+  "note": "Capturas reais de Chromium, retimadas a 12 fps; não representam FPS, nem dados artificiais."
+}

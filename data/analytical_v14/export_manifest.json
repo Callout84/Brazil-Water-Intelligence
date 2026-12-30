@@ -1,0 +1,19 @@
+{
+  "status": "exported_separate",
+  "frozen_water_sqlite_sha256": "4988e9fbfca50961d49090b80eaab50dc5685c08af55cc93194ec7b438c058aa",
+  "sqlite_sha256": "aaa14fb323233942cf91f9250ea8ac9dd024c83b3936775743d7dbdcd163333e",
+  "excel_sha256": "a23ad98ad59d3ef8c66fad35022ff81ae52646ee4a836a5a6f9f2c672fc74f99",
+  "tables": {
+    "candidate_metrics": 30,
+    "candidate_intervals": 10,
+    "candidate_interval_season": 40,
+    "candidate_predictions": 1790,
+    "candidate_monthly": 60,
+    "candidate_next_forecast": 5,
+    "candidate_promotion": 5,
+    "candidate_windows": 20,
+    "weather_gate": 1
+  },
+  "candidate_status": "experimental_only",
+  "weather_gate": "blocked"
+}

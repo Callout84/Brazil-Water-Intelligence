@@ -1,0 +1,273 @@
+{
+  "sha_root": "efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1",
+  "sha_dashboard": "efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1",
+  "browser": "131.0.6778.0",
+  "total": 27,
+  "passed": 27,
+  "checks": [
+    {
+      "name": "root file WebGL",
+      "pass": true,
+      "detail": "AQUA NEXUS v1.4 • Brazil Water Intelligence"
+    },
+    {
+      "name": "default water moving, historical replay off",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cascade disabled",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "low: actual reservoir reflection/wave pixels move independently of spillway",
+      "pass": true,
+      "detail": {
+        "pixels": 9990,
+        "changed_ge3_fraction": 0.9084084084084084,
+        "mae": 16.163630296963632,
+        "std_luminance_a": 17.69686473039144,
+        "std_luminance_b": 17.55705230983903,
+        "bright_a": 0.026126126126126126,
+        "bright_b": 0.026226226226226227
+      }
+    },
+    {
+      "name": "low: actual data/level and camera stay fixed",
+      "pass": true,
+      "detail": {
+        "volume": 60.7818167,
+        "target": 3.4802635600500005,
+        "frames": 5,
+        "seconds": 4.733200000000002,
+        "drawCalls": 19,
+        "triangles": 190032
+      }
+    },
+    {
+      "name": "medium: actual reservoir reflection/wave pixels move independently of spillway",
+      "pass": true,
+      "detail": {
+        "pixels": 9990,
+        "changed_ge3_fraction": 0.9973973973973974,
+        "mae": 23.442409075742408,
+        "std_luminance_a": 16.862399785395866,
+        "std_luminance_b": 17.301134701361278,
+        "bright_a": 0.02242242242242242,
+        "bright_b": 0.024524524524524523
+      }
+    },
+    {
+      "name": "medium: actual data/level and camera stay fixed",
+      "pass": true,
+      "detail": {
+        "volume": 60.7818167,
+        "target": 3.4802635600500005,
+        "frames": 7,
+        "seconds": 6.816299999999998,
+        "drawCalls": 19,
+        "triangles": 330432
+      }
+    },
+    {
+      "name": "high: actual reservoir reflection/wave pixels move independently of spillway",
+      "pass": true,
+      "detail": {
+        "pixels": 9990,
+        "changed_ge3_fraction": 0.9551551551551551,
+        "mae": 16.87867867867868,
+        "std_luminance_a": 17.51257832727489,
+        "std_luminance_b": 16.699752210585487,
+        "bright_a": 0.02702702702702703,
+        "bright_b": 0.021721721721721723
+      }
+    },
+    {
+      "name": "high: actual data/level and camera stay fixed",
+      "pass": true,
+      "detail": {
+        "volume": 60.7818167,
+        "target": 3.4802635600500005,
+        "frames": 8,
+        "seconds": 9.699600000000004,
+        "drawCalls": 19,
+        "triangles": 400632
+      }
+    },
+    {
+      "name": "cascade restores 8 meshes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cascade animation actual pixels",
+      "pass": true,
+      "detail": {
+        "pixels": 6944,
+        "changed_ge3_fraction": 0.606278801843318,
+        "mae": 31.610887096774192,
+        "std_luminance_a": 24.26744178261458,
+        "std_luminance_b": 31.211090333577943,
+        "bright_a": 0.10152649769585254,
+        "bright_b": 0.19830069124423963
+      }
+    },
+    {
+      "name": "downstream actual foam/reflection pixels move",
+      "pass": true,
+      "detail": {
+        "pixels": 4731,
+        "changed_ge3_fraction": 0.9522299725216656,
+        "mae": 29.284224617769322,
+        "std_luminance_a": 17.868962714645466,
+        "std_luminance_b": 26.079842651641876,
+        "bright_a": 0.030648911435214542,
+        "bright_b": 0.09363770872965546
+      }
+    },
+    {
+      "name": "manual freeze holds animation and exact visual pixels",
+      "pass": true,
+      "detail": {
+        "pixels": 9990,
+        "changed_ge3_fraction": 0.0,
+        "mae": 0.0,
+        "std_luminance_a": 17.06746271942829,
+        "std_luminance_b": 17.06746271942829,
+        "bright_a": 0.023523523523523524,
+        "bright_b": 0.023523523523523524
+      }
+    },
+    {
+      "name": "button semantics",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "flow toggle visual cascade change despite frozen time",
+      "pass": true,
+      "detail": {
+        "pixels": 6944,
+        "changed_ge3_fraction": 0.5865495391705069,
+        "mae": 31.230798771121353,
+        "std_luminance_a": 30.996548065230872,
+        "std_luminance_b": 24.25586064612895,
+        "bright_a": 0.19153225806451613,
+        "bright_b": 0.10181451612903226
+      }
+    },
+    {
+      "name": "flow toggle does not alter upstream frozen reflection",
+      "pass": true,
+      "detail": {
+        "pixels": 9990,
+        "changed_ge3_fraction": 0.0,
+        "mae": 0.0,
+        "std_luminance_a": 17.06746271942829,
+        "std_luminance_b": 17.06746271942829,
+        "bright_a": 0.023523523523523524,
+        "bright_b": 0.023523523523523524
+      }
+    },
+    {
+      "name": "historical play/pause independent from frozen water time",
+      "pass": true,
+      "detail": {
+        "start": "2018-01-01",
+        "date": "2018-01-02",
+        "time": 79.59687600000001
+      }
+    },
+    {
+      "name": "manual resume with historical date stationary",
+      "pass": true,
+      "detail": {
+        "t0": 79.59687600000001,
+        "t1": 80.163576
+      }
+    },
+    {
+      "name": "2D fallback suspends WebGL time and disables controls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "return 3D resumes independent visual time",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "root layout no horizontal overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "root errors/network absent",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "net": [],
+        "console": []
+      }
+    },
+    {
+      "name": "dashboard mobile reduced-motion default freezes actual water pixels",
+      "pass": true,
+      "detail": {
+        "pixels": 4662,
+        "changed_ge3_fraction": 0.0,
+        "mae": 0.0,
+        "std_luminance_a": 18.759059963609303,
+        "std_luminance_b": 18.759059963609303,
+        "bright_a": 0.027456027456027456,
+        "bright_b": 0.027456027456027456
+      }
+    },
+    {
+      "name": "dashboard mobile no horizontal overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile touch opt-in re-enables water motion",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile touch pause works",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "dashboard mobile errors/network absent",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "net": [],
+        "console": []
+      }
+    }
+  ],
+  "roi": {
+    "upstream": [
+      0.52,
+      0.18,
+      0.7,
+      0.36
+    ],
+    "cascade": [
+      0.39,
+      0.49,
+      0.54,
+      0.64
+    ],
+    "downstream": [
+      0.39,
+      0.75,
+      0.5,
+      0.89
+    ]
+  },
+  "note": "Visual-only shader pixel statistics of actual WebGL canvas, not physical hydraulic measurements. Software rasterization requested."
+}

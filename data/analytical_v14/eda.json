@@ -1,0 +1,3383 @@
+{
+  "status": "observed_sar_only",
+  "source": "ANA/SAR — Sistema Cantareira, frozen Gold, 2018–2026",
+  "source_sha256": "01ee4547a25247482d9259b2aa8aa002bc4b01b01f726efef9b9357a2ca435d3",
+  "start": "2018-01-01",
+  "end": "2026-11-30",
+  "observations_rows": 16280,
+  "notes": [
+    "Estatísticas retrospectivas da série inteira; médias diárias, nunca soma temporal de estoque.",
+    "DJF/MAM/JJA/SON são estações meteorológicas de calendário do hemisfério Sul, não precipitação medida.",
+    "P10 por série é referência descritiva de menor disponibilidade, não autorização/alerta oficial.",
+    "Correlações locais entre vazões e variação de volume são descritivas, sem inferir causalidade nem balanço hídrico.",
+    "Meteorologia não admitida; sem correlação chuva-volume nem período seco/chuvoso baseado em chuva medido."
+  ],
+  "reservoirs": {
+    "Jaguari-Jacareí": {
+      "reservoir_id": "29001",
+      "capacity_hm3": 808.04,
+      "data_kind": "observed",
+      "summary": {
+        "n": 3256,
+        "mean_pct": 51.9417628992629,
+        "median_pct": 48.47,
+        "mean_hm3": 419.7128286240786,
+        "min_pct": 16.79,
+        "max_pct": 94.11,
+        "min_pct_date": "2025-12-09",
+        "max_pct_date": "2023-06-17",
+        "change_daily_mean_pp": 0.005649769585253457,
+        "change_n": 3255
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "n": 279,
+          "mean_pct": 45.747455197132616,
+          "median_pct": 45.24,
+          "mean_hm3": 369.6609318996416,
+          "min_pct": 16.89,
+          "max_pct": 82.42,
+          "min_pct_date": "2026-01-16",
+          "max_pct_date": "2024-01-31",
+          "change_daily_mean_pp": 0.19874100719424465,
+          "change_n": 278
+        },
+        {
+          "month": 2,
+          "n": 254,
+          "mean_pct": 53.92129921259843,
+          "median_pct": 52.675,
+          "mean_hm3": 435.70649606299213,
+          "min_pct": 20.97,
+          "max_pct": 85.52,
+          "min_pct_date": "2026-02-01",
+          "max_pct_date": "2024-02-29",
+          "change_daily_mean_pp": 0.3053937007874015,
+          "change_n": 254
+        },
+        {
+          "month": 3,
+          "n": 279,
+          "mean_pct": 61.18720430107527,
+          "median_pct": 56.33,
+          "mean_hm3": 494.42039426523297,
+          "min_pct": 33.11,
+          "max_pct": 92.38,
+          "min_pct_date": "2026-03-01",
+          "max_pct_date": "2023-03-31",
+          "change_daily_mean_pp": 0.19107526881720427,
+          "change_n": 279
+        },
+        {
+          "month": 4,
+          "n": 270,
+          "mean_pct": 63.789,
+          "median_pct": 61.29,
+          "mean_hm3": 515.4421851851852,
+          "min_pct": 42.62,
+          "max_pct": 93.51,
+          "min_pct_date": "2026-04-01",
+          "max_pct_date": "2023-04-29",
+          "change_daily_mean_pp": -0.00881481481481472,
+          "change_n": 270
+        },
+        {
+          "month": 5,
+          "n": 279,
+          "mean_pct": 61.335089605734765,
+          "median_pct": 60.39,
+          "mean_hm3": 495.61663082437275,
+          "min_pct": 42.12,
+          "max_pct": 93.87,
+          "min_pct_date": "2026-05-31",
+          "max_pct_date": "2023-05-09",
+          "change_daily_mean_pp": -0.11100358422939077,
+          "change_n": 279
+        },
+        {
+          "month": 6,
+          "n": 270,
+          "mean_pct": 58.3497037037037,
+          "median_pct": 54.32,
+          "mean_hm3": 471.48974074074073,
+          "min_pct": 40.28,
+          "max_pct": 94.11,
+          "min_pct_date": "2026-06-23",
+          "max_pct_date": "2023-06-17",
+          "change_daily_mean_pp": -0.08977777777777773,
+          "change_n": 270
+        },
+        {
+          "month": 7,
+          "n": 279,
+          "mean_pct": 55.33985663082437,
+          "median_pct": 47.69,
+          "mean_hm3": 447.17129032258066,
+          "min_pct": 37.6,
+          "max_pct": 93.75,
+          "min_pct_date": "2026-07-31",
+          "max_pct_date": "2023-07-01",
+          "change_daily_mean_pp": -0.122258064516129,
+          "change_n": 279
+        },
+        {
+          "month": 8,
+          "n": 279,
+          "mean_pct": 50.69161290322581,
+          "median_pct": 43.24,
+          "mean_hm3": 409.60992831541216,
+          "min_pct": 33.11,
+          "max_pct": 91.19,
+          "min_pct_date": "2026-08-31",
+          "max_pct_date": "2023-08-01",
+          "change_daily_mean_pp": -0.1702150537634409,
+          "change_n": 279
+        },
+        {
+          "month": 9,
+          "n": 270,
+          "mean_pct": 45.586925925925925,
+          "median_pct": 38.995,
+          "mean_hm3": 368.36544444444445,
+          "min_pct": 27.2,
+          "max_pct": 83.22,
+          "min_pct_date": "2025-09-30",
+          "max_pct_date": "2023-09-01",
+          "change_daily_mean_pp": -0.14403703703703702,
+          "change_n": 270
+        },
+        {
+          "month": 10,
+          "n": 279,
+          "mean_pct": 42.92802867383512,
+          "median_pct": 38.99,
+          "mean_hm3": 346.87824372759854,
+          "min_pct": 22.9,
+          "max_pct": 82.82,
+          "min_pct_date": "2025-10-31",
+          "max_pct_date": "2023-10-27",
+          "change_daily_mean_pp": -0.03487455197132614,
+          "change_n": 279
+        },
+        {
+          "month": 11,
+          "n": 270,
+          "mean_pct": 42.32951851851852,
+          "median_pct": 36.03,
+          "mean_hm3": 342.04251851851853,
+          "min_pct": 18.94,
+          "max_pct": 83.45,
+          "min_pct_date": "2025-11-30",
+          "max_pct_date": "2023-11-30",
+          "change_daily_mean_pp": -0.007370370370370365,
+          "change_n": 270
+        },
+        {
+          "month": 12,
+          "n": 248,
+          "mean_pct": 41.14725806451613,
+          "median_pct": 39.38,
+          "mean_hm3": 332.48802419354837,
+          "min_pct": 16.79,
+          "max_pct": 83.85,
+          "min_pct_date": "2025-12-09",
+          "max_pct_date": "2023-12-08",
+          "change_daily_mean_pp": 0.08895161290322577,
+          "change_n": 248
+        }
+      ],
+      "seasons": [
+        {
+          "season": "DJF",
+          "n": 781,
+          "mean_pct": 46.94503201024328,
+          "median_pct": 45.47,
+          "mean_hm3": 379.33659411011524,
+          "min_pct": 16.79,
+          "max_pct": 85.52,
+          "min_pct_date": "2025-12-09",
+          "max_pct_date": "2024-02-29",
+          "change_daily_mean_pp": 0.19856410256410256,
+          "change_n": 780
+        },
+        {
+          "season": "MAM",
+          "n": 828,
+          "mean_pct": 62.085446859903385,
+          "median_pct": 59.565,
+          "mean_hm3": 501.67840579710145,
+          "min_pct": 33.11,
+          "max_pct": 93.87,
+          "min_pct_date": "2026-03-01",
+          "max_pct_date": "2023-05-09",
+          "change_daily_mean_pp": 0.024106280193236698,
+          "change_n": 828
+        },
+        {
+          "season": "JJA",
+          "n": 828,
+          "mean_pct": 54.755072463768116,
+          "median_pct": 49.9,
+          "mean_hm3": 442.44467391304346,
+          "min_pct": 33.11,
+          "max_pct": 94.11,
+          "min_pct_date": "2026-08-31",
+          "max_pct_date": "2023-06-17",
+          "change_daily_mean_pp": -0.12782608695652173,
+          "change_n": 828
+        },
+        {
+          "season": "SON",
+          "n": 819,
+          "mean_pct": 43.60727716727717,
+          "median_pct": 37.81,
+          "mean_hm3": 352.3677411477411,
+          "min_pct": 18.94,
+          "max_pct": 83.45,
+          "min_pct_date": "2025-11-30",
+          "max_pct_date": "2023-11-30",
+          "change_daily_mean_pp": -0.061794871794871774,
+          "change_n": 819
+        }
+      ],
+      "latest": {
+        "date": "2026-11-30",
+        "pct": 61.9,
+        "hm3": 500.15,
+        "changes": [
+          {
+            "span": "7",
+            "reference_date": "2026-11-23",
+            "reference_pct": 58.84,
+            "reference_hm3": 475.46,
+            "pp": 3.059999999999995,
+            "hm3": 24.689999999999998,
+            "relative_pct": 5.20054384772263
+          },
+          {
+            "span": "15",
+            "reference_date": "2026-11-15",
+            "reference_pct": 55.7,
+            "reference_hm3": 450.09,
+            "pp": 6.199999999999996,
+            "hm3": 50.06,
+            "relative_pct": 11.131059245960493
+          },
+          {
+            "span": "30",
+            "reference_date": "2026-10-31",
+            "reference_pct": 51.07,
+            "reference_hm3": 412.68,
+            "pp": 10.829999999999998,
+            "hm3": 87.46999999999997,
+            "relative_pct": 21.206187585666726
+          },
+          {
+            "span": "12m",
+            "reference_date": "2025-11-30",
+            "reference_pct": 18.94,
+            "reference_hm3": 153.03,
+            "pp": 42.959999999999994,
+            "hm3": 347.12,
+            "relative_pct": 226.8215417106652
+          }
+        ]
+      },
+      "low_reference": {
+        "method": "p10 descritivo da série histórica inteira (inclusive linear interpolation); não é faixa de risco oficial e não é atributo preditivo",
+        "threshold_pct": 32.37,
+        "n_reference_days": 3256,
+        "n_days": 326,
+        "episode_count": 5,
+        "episodes": [
+          {
+            "start": "2020-11-14",
+            "end": "2020-11-20",
+            "n_days": 7,
+            "min_pct": 31.39,
+            "min_pct_date": "2020-11-18",
+            "mean_pct": 31.824285714285715
+          },
+          {
+            "start": "2020-11-28",
+            "end": "2020-12-10",
+            "n_days": 13,
+            "min_pct": 31.2,
+            "min_pct_date": "2020-12-06",
+            "mean_pct": 31.693076923076923
+          },
+          {
+            "start": "2021-09-25",
+            "end": "2022-01-28",
+            "n_days": 126,
+            "min_pct": 24.51,
+            "min_pct_date": "2021-12-31",
+            "mean_pct": 27.665634920634922
+          },
+          {
+            "start": "2022-09-19",
+            "end": "2022-09-28",
+            "n_days": 10,
+            "min_pct": 31.71,
+            "min_pct_date": "2022-09-26",
+            "mean_pct": 32.048
+          },
+          {
+            "start": "2025-09-10",
+            "end": "2026-02-26",
+            "n_days": 170,
+            "min_pct": 16.79,
+            "min_pct_date": "2025-12-09",
+            "mean_pct": 22.723470588235294
+          }
+        ]
+      },
+      "flow_associations": [
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.8850650696263411,
+          "spearman_rho": 0.8161295990680115
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.7856002437337468,
+          "spearman_rho": 0.7504345935803046
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": 0.5860643475306685,
+          "spearman_rho": 0.6427444052054899
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": 0.478818930712452,
+          "spearman_rho": 0.5282470193312079
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": 0.4061829414215593,
+          "spearman_rho": 0.41797603353058776
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.4573109578809791,
+          "spearman_rho": -0.483196273118299
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.44567828714542324,
+          "spearman_rho": -0.4694795689313241
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": -0.3913382745943494,
+          "spearman_rho": -0.3969878817391841
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": -0.3302171344814189,
+          "spearman_rho": -0.35145677700319494
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": -0.25618322332015225,
+          "spearman_rho": -0.2691600320627631
+        }
+      ]
+    },
+    "Cachoeira": {
+      "reservoir_id": "29002",
+      "capacity_hm3": 69.65,
+      "data_kind": "observed",
+      "summary": {
+        "n": 3256,
+        "mean_pct": 37.52889434889435,
+        "median_pct": 36.12,
+        "mean_hm3": 26.138654791154792,
+        "min_pct": 7.44,
+        "max_pct": 73.57,
+        "min_pct_date": "2018-08-01",
+        "max_pct_date": "2026-11-27",
+        "change_daily_mean_pp": 0.012857142857142857,
+        "change_n": 3255
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "n": 279,
+          "mean_pct": 36.15462365591398,
+          "median_pct": 37.06,
+          "mean_hm3": 25.18168458781362,
+          "min_pct": 13.24,
+          "max_pct": 57.1,
+          "min_pct_date": "2019-01-03",
+          "max_pct_date": "2025-01-02",
+          "change_daily_mean_pp": 0.09384892086330937,
+          "change_n": 278
+        },
+        {
+          "month": 2,
+          "n": 254,
+          "mean_pct": 45.61956692913386,
+          "median_pct": 48.2,
+          "mean_hm3": 31.773858267716534,
+          "min_pct": 15.93,
+          "max_pct": 70.85,
+          "min_pct_date": "2019-02-06",
+          "max_pct_date": "2022-02-15",
+          "change_daily_mean_pp": 0.38137795275590547,
+          "change_n": 254
+        },
+        {
+          "month": 3,
+          "n": 279,
+          "mean_pct": 45.789964157706095,
+          "median_pct": 44.08,
+          "mean_hm3": 31.892437275985664,
+          "min_pct": 21.47,
+          "max_pct": 72.54,
+          "min_pct_date": "2022-03-12",
+          "max_pct_date": "2026-03-29",
+          "change_daily_mean_pp": -0.08620071684587816,
+          "change_n": 279
+        },
+        {
+          "month": 4,
+          "n": 270,
+          "mean_pct": 41.730666666666664,
+          "median_pct": 38.435,
+          "mean_hm3": 29.065407407407406,
+          "min_pct": 26.59,
+          "max_pct": 68.16,
+          "min_pct_date": "2022-04-30",
+          "max_pct_date": "2026-04-04",
+          "change_daily_mean_pp": -0.16955555555555554,
+          "change_n": 270
+        },
+        {
+          "month": 5,
+          "n": 279,
+          "mean_pct": 40.24093189964157,
+          "median_pct": 36.5,
+          "mean_hm3": 28.027598566308242,
+          "min_pct": 22.15,
+          "max_pct": 67.38,
+          "min_pct_date": "2022-05-30",
+          "max_pct_date": "2023-05-02",
+          "change_daily_mean_pp": -0.006487455197132599,
+          "change_n": 279
+        },
+        {
+          "month": 6,
+          "n": 270,
+          "mean_pct": 39.46311111111111,
+          "median_pct": 38.2,
+          "mean_hm3": 27.486,
+          "min_pct": 22.24,
+          "max_pct": 60.51,
+          "min_pct_date": "2022-06-01",
+          "max_pct_date": "2023-06-02",
+          "change_daily_mean_pp": -0.0074814814814814935,
+          "change_n": 270
+        },
+        {
+          "month": 7,
+          "n": 279,
+          "mean_pct": 34.64100358422939,
+          "median_pct": 36.12,
+          "mean_hm3": 24.12731182795699,
+          "min_pct": 8.14,
+          "max_pct": 54.38,
+          "min_pct_date": "2018-07-31",
+          "max_pct_date": "2023-07-01",
+          "change_daily_mean_pp": -0.23727598566308244,
+          "change_n": 279
+        },
+        {
+          "month": 8,
+          "n": 279,
+          "mean_pct": 32.05566308243728,
+          "median_pct": 32.15,
+          "mean_hm3": 22.3263082437276,
+          "min_pct": 7.44,
+          "max_pct": 52.21,
+          "min_pct_date": "2018-08-01",
+          "max_pct_date": "2026-08-02",
+          "change_daily_mean_pp": -0.004516129032258045,
+          "change_n": 279
+        },
+        {
+          "month": 9,
+          "n": 270,
+          "mean_pct": 33.236814814814814,
+          "median_pct": 29.119999999999997,
+          "mean_hm3": 23.149,
+          "min_pct": 11.95,
+          "max_pct": 70.4,
+          "min_pct_date": "2018-09-30",
+          "max_pct_date": "2026-09-17",
+          "change_daily_mean_pp": 0.020037037037037037,
+          "change_n": 270
+        },
+        {
+          "month": 10,
+          "n": 279,
+          "mean_pct": 33.839999999999996,
+          "median_pct": 29.88,
+          "mean_hm3": 23.569283154121862,
+          "min_pct": 11.39,
+          "max_pct": 71.52,
+          "min_pct_date": "2018-10-05",
+          "max_pct_date": "2026-10-27",
+          "change_daily_mean_pp": 0.0054838709677419144,
+          "change_n": 279
+        },
+        {
+          "month": 11,
+          "n": 270,
+          "mean_pct": 35.23566666666667,
+          "median_pct": 33.07,
+          "mean_hm3": 24.541333333333334,
+          "min_pct": 14.62,
+          "max_pct": 73.57,
+          "min_pct_date": "2018-11-01",
+          "max_pct_date": "2026-11-27",
+          "change_daily_mean_pp": 0.08007407407407409,
+          "change_n": 270
+        },
+        {
+          "month": 12,
+          "n": 248,
+          "mean_pct": 32.489233870967745,
+          "median_pct": 33.25,
+          "mean_hm3": 22.628467741935484,
+          "min_pct": 13.56,
+          "max_pct": 56.37,
+          "min_pct_date": "2018-12-17",
+          "max_pct_date": "2024-12-31",
+          "change_daily_mean_pp": 0.12681451612903227,
+          "change_n": 248
+        }
+      ],
+      "seasons": [
+        {
+          "season": "DJF",
+          "n": 781,
+          "mean_pct": 38.068937259923175,
+          "median_pct": 37.44,
+          "mean_hm3": 26.514865556978233,
+          "min_pct": 13.24,
+          "max_pct": 70.85,
+          "min_pct_date": "2019-01-03",
+          "max_pct_date": "2022-02-15",
+          "change_daily_mean_pp": 0.19796153846153844,
+          "change_n": 780
+        },
+        {
+          "season": "MAM",
+          "n": 828,
+          "mean_pct": 42.59649758454106,
+          "median_pct": 39.81,
+          "mean_hm3": 29.668297101449276,
+          "min_pct": 21.47,
+          "max_pct": 72.54,
+          "min_pct_date": "2022-03-12",
+          "max_pct_date": "2026-03-29",
+          "change_daily_mean_pp": -0.08652173913043477,
+          "change_n": 828
+        },
+        {
+          "season": "JJA",
+          "n": 828,
+          "mean_pct": 35.342282608695655,
+          "median_pct": 36.265,
+          "mean_hm3": 24.615676328502417,
+          "min_pct": 7.44,
+          "max_pct": 60.51,
+          "min_pct_date": "2018-08-01",
+          "max_pct_date": "2023-06-02",
+          "change_daily_mean_pp": -0.08391304347826087,
+          "change_n": 828
+        },
+        {
+          "season": "SON",
+          "n": 819,
+          "mean_pct": 34.10125763125763,
+          "median_pct": 30.7,
+          "mean_hm3": 23.751184371184372,
+          "min_pct": 11.39,
+          "max_pct": 73.57,
+          "min_pct_date": "2018-10-05",
+          "max_pct_date": "2026-11-27",
+          "change_daily_mean_pp": 0.03487179487179487,
+          "change_n": 819
+        }
+      ],
+      "latest": {
+        "date": "2026-11-30",
+        "pct": 73.45,
+        "hm3": 51.16,
+        "changes": [
+          {
+            "span": "7",
+            "reference_date": "2026-11-23",
+            "reference_pct": 71.98,
+            "reference_hm3": 50.13,
+            "pp": 1.4699999999999989,
+            "hm3": 1.029999999999994,
+            "relative_pct": 2.042233953876075
+          },
+          {
+            "span": "15",
+            "reference_date": "2026-11-15",
+            "reference_pct": 71.3,
+            "reference_hm3": 49.66,
+            "pp": 2.1500000000000057,
+            "hm3": 1.5,
+            "relative_pct": 3.015427769985983
+          },
+          {
+            "span": "30",
+            "reference_date": "2026-10-31",
+            "reference_pct": 71.07,
+            "reference_hm3": 49.5,
+            "pp": 2.3800000000000097,
+            "hm3": 1.6599999999999966,
+            "relative_pct": 3.348811031377529
+          },
+          {
+            "span": "12m",
+            "reference_date": "2025-11-30",
+            "reference_pct": 39.72,
+            "reference_hm3": 27.66,
+            "pp": 33.730000000000004,
+            "hm3": 23.499999999999996,
+            "relative_pct": 84.91943605236658
+          }
+        ]
+      },
+      "low_reference": {
+        "method": "p10 descritivo da série histórica inteira (inclusive linear interpolation); não é faixa de risco oficial e não é atributo preditivo",
+        "threshold_pct": 23.01,
+        "n_reference_days": 3256,
+        "n_days": 328,
+        "episode_count": 9,
+        "episodes": [
+          {
+            "start": "2018-07-22",
+            "end": "2019-02-23",
+            "n_days": 217,
+            "min_pct": 7.44,
+            "min_pct_date": "2018-08-01",
+            "mean_pct": 15.602304147465437
+          },
+          {
+            "start": "2021-12-06",
+            "end": "2021-12-18",
+            "n_days": 13,
+            "min_pct": 18.68,
+            "min_pct_date": "2021-12-15",
+            "mean_pct": 20.896923076923077
+          },
+          {
+            "start": "2022-03-11",
+            "end": "2022-03-14",
+            "n_days": 4,
+            "min_pct": 21.47,
+            "min_pct_date": "2022-03-12",
+            "mean_pct": 22.0675
+          },
+          {
+            "start": "2022-05-25",
+            "end": "2022-06-10",
+            "n_days": 17,
+            "min_pct": 22.15,
+            "min_pct_date": "2022-05-30",
+            "mean_pct": 22.57176470588235
+          },
+          {
+            "start": "2022-07-13",
+            "end": "2022-07-28",
+            "n_days": 16,
+            "min_pct": 20.7,
+            "min_pct_date": "2022-07-18",
+            "mean_pct": 21.75125
+          },
+          {
+            "start": "2022-09-01",
+            "end": "2022-09-25",
+            "n_days": 25,
+            "min_pct": 18.68,
+            "min_pct_date": "2022-09-16",
+            "mean_pct": 20.6868
+          },
+          {
+            "start": "2022-11-13",
+            "end": "2022-11-24",
+            "n_days": 12,
+            "min_pct": 15.44,
+            "min_pct_date": "2022-11-17",
+            "mean_pct": 18.283333333333335
+          },
+          {
+            "start": "2023-07-28",
+            "end": "2023-08-17",
+            "n_days": 21,
+            "min_pct": 19.17,
+            "min_pct_date": "2023-07-31",
+            "mean_pct": 20.84857142857143
+          },
+          {
+            "start": "2023-12-26",
+            "end": "2023-12-28",
+            "n_days": 3,
+            "min_pct": 22.75,
+            "min_pct_date": "2023-12-26",
+            "mean_pct": 22.78
+          }
+        ]
+      },
+      "flow_associations": [
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.44888231303736204,
+          "spearman_rho": 0.21065177731862003
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.3358643155744421,
+          "spearman_rho": 0.1660881944710884
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": 0.0001870370555102549,
+          "spearman_rho": -0.025132251897149252
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": -0.0684500913374942,
+          "spearman_rho": -0.04409541000315202
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": -0.021640408271414734,
+          "spearman_rho": -0.01620471366856524
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.2290454810277181,
+          "spearman_rho": -0.19998443393274717
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.17743943375569957,
+          "spearman_rho": -0.15652240170661083
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": 0.010663304986254379,
+          "spearman_rho": 0.023982744378643037
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": 0.023127360117047836,
+          "spearman_rho": 0.029631179050397888
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": -0.01104837164033116,
+          "spearman_rho": 0.004311110084240448
+        }
+      ]
+    },
+    "Atibainha": {
+      "reservoir_id": "29003",
+      "capacity_hm3": 96.26,
+      "data_kind": "observed",
+      "summary": {
+        "n": 3256,
+        "mean_pct": 31.38559275184275,
+        "median_pct": 29.34,
+        "mean_hm3": 30.208811425061423,
+        "min_pct": 15.57,
+        "max_pct": 75.44,
+        "min_pct_date": "2026-06-29",
+        "max_pct_date": "2018-03-28",
+        "change_daily_mean_pp": 0.0036159754224270365,
+        "change_n": 3255
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "n": 279,
+          "mean_pct": 29.43878136200717,
+          "median_pct": 29.34,
+          "mean_hm3": 28.334802867383512,
+          "min_pct": 16.66,
+          "max_pct": 47.8,
+          "min_pct_date": "2023-01-23",
+          "max_pct_date": "2018-01-31",
+          "change_daily_mean_pp": 0.03478417266187051,
+          "change_n": 278
+        },
+        {
+          "month": 2,
+          "n": 254,
+          "mean_pct": 33.87220472440945,
+          "median_pct": 31.03,
+          "mean_hm3": 32.60220472440945,
+          "min_pct": 18.9,
+          "max_pct": 58.45,
+          "min_pct_date": "2023-02-16",
+          "max_pct_date": "2018-02-27",
+          "change_daily_mean_pp": 0.21673228346456694,
+          "change_n": 254
+        },
+        {
+          "month": 3,
+          "n": 279,
+          "mean_pct": 38.30691756272402,
+          "median_pct": 33.54,
+          "mean_hm3": 36.87064516129032,
+          "min_pct": 17.92,
+          "max_pct": 75.44,
+          "min_pct_date": "2023-03-29",
+          "max_pct_date": "2018-03-28",
+          "change_daily_mean_pp": -0.010788530465949827,
+          "change_n": 279
+        },
+        {
+          "month": 4,
+          "n": 270,
+          "mean_pct": 34.90481481481481,
+          "median_pct": 31.13,
+          "mean_hm3": 33.59674074074074,
+          "min_pct": 16.95,
+          "max_pct": 75.35,
+          "min_pct_date": "2026-04-17",
+          "max_pct_date": "2018-04-19",
+          "change_daily_mean_pp": -0.028407407407407347,
+          "change_n": 270
+        },
+        {
+          "month": 5,
+          "n": 279,
+          "mean_pct": 34.48924731182796,
+          "median_pct": 32.54,
+          "mean_hm3": 33.19702508960574,
+          "min_pct": 15.79,
+          "max_pct": 73.4,
+          "min_pct_date": "2026-05-07",
+          "max_pct_date": "2018-05-05",
+          "change_daily_mean_pp": -0.08243727598566314,
+          "change_n": 279
+        },
+        {
+          "month": 6,
+          "n": 270,
+          "mean_pct": 33.20455555555556,
+          "median_pct": 29.34,
+          "mean_hm3": 31.959629629629628,
+          "min_pct": 15.57,
+          "max_pct": 75.14,
+          "min_pct_date": "2026-06-29",
+          "max_pct_date": "2018-06-06",
+          "change_daily_mean_pp": -0.07962962962962962,
+          "change_n": 270
+        },
+        {
+          "month": 7,
+          "n": 279,
+          "mean_pct": 29.02068100358423,
+          "median_pct": 25.77,
+          "mean_hm3": 27.93204301075269,
+          "min_pct": 16.76,
+          "max_pct": 53.41,
+          "min_pct_date": "2026-07-01",
+          "max_pct_date": "2019-07-07",
+          "change_daily_mean_pp": -0.06383512544802868,
+          "change_n": 279
+        },
+        {
+          "month": 8,
+          "n": 279,
+          "mean_pct": 28.270250896057348,
+          "median_pct": 24.98,
+          "mean_hm3": 27.209175627240143,
+          "min_pct": 16.58,
+          "max_pct": 51.53,
+          "min_pct_date": "2026-08-15",
+          "max_pct_date": "2019-08-01",
+          "change_daily_mean_pp": -0.007060931899641573,
+          "change_n": 279
+        },
+        {
+          "month": 9,
+          "n": 270,
+          "mean_pct": 29.10785185185185,
+          "median_pct": 28.105,
+          "mean_hm3": 28.01651851851852,
+          "min_pct": 18.12,
+          "max_pct": 48.63,
+          "min_pct_date": "2026-09-10",
+          "max_pct_date": "2019-09-08",
+          "change_daily_mean_pp": 0.02351851851851847,
+          "change_n": 270
+        },
+        {
+          "month": 10,
+          "n": 279,
+          "mean_pct": 28.28347670250896,
+          "median_pct": 26.56,
+          "mean_hm3": 27.223118279569892,
+          "min_pct": 16.95,
+          "max_pct": 44.61,
+          "min_pct_date": "2022-10-10",
+          "max_pct_date": "2019-10-01",
+          "change_daily_mean_pp": 0.012724014336917578,
+          "change_n": 279
+        },
+        {
+          "month": 11,
+          "n": 270,
+          "mean_pct": 29.681407407407406,
+          "median_pct": 27.63,
+          "mean_hm3": 28.56859259259259,
+          "min_pct": 16.37,
+          "max_pct": 45.95,
+          "min_pct_date": "2022-11-23",
+          "max_pct_date": "2019-11-16",
+          "change_daily_mean_pp": 0.05729629629629629,
+          "change_n": 270
+        },
+        {
+          "month": 12,
+          "n": 248,
+          "mean_pct": 27.929475806451613,
+          "median_pct": 25.57,
+          "mean_hm3": 26.882217741935484,
+          "min_pct": 16.95,
+          "max_pct": 43.28,
+          "min_pct_date": "2022-12-28",
+          "max_pct_date": "2018-12-03",
+          "change_daily_mean_pp": -0.013548387096774177,
+          "change_n": 248
+        }
+      ],
+      "seasons": [
+        {
+          "season": "DJF",
+          "n": 781,
+          "mean_pct": 30.401370038412292,
+          "median_pct": 29.54,
+          "mean_hm3": 29.261408450704224,
+          "min_pct": 16.66,
+          "max_pct": 58.45,
+          "min_pct_date": "2023-01-23",
+          "max_pct_date": "2018-02-27",
+          "change_daily_mean_pp": 0.07866666666666668,
+          "change_n": 780
+        },
+        {
+          "season": "MAM",
+          "n": 828,
+          "mean_pct": 35.91114734299517,
+          "median_pct": 32.54,
+          "mean_hm3": 34.56521739130435,
+          "min_pct": 15.79,
+          "max_pct": 75.44,
+          "min_pct_date": "2026-05-07",
+          "max_pct_date": "2018-03-28",
+          "change_daily_mean_pp": -0.04067632850241546,
+          "change_n": 828
+        },
+        {
+          "season": "JJA",
+          "n": 828,
+          "mean_pct": 30.132125603864733,
+          "median_pct": 27.15,
+          "mean_hm3": 29.0018115942029,
+          "min_pct": 15.57,
+          "max_pct": 75.14,
+          "min_pct_date": "2026-06-29",
+          "max_pct_date": "2018-06-06",
+          "change_daily_mean_pp": -0.049855072463768114,
+          "change_n": 828
+        },
+        {
+          "season": "SON",
+          "n": 819,
+          "mean_pct": 29.016105006105008,
+          "median_pct": 27.35,
+          "mean_hm3": 27.928241758241757,
+          "min_pct": 16.37,
+          "max_pct": 48.63,
+          "min_pct_date": "2022-11-23",
+          "max_pct_date": "2019-09-08",
+          "change_daily_mean_pp": 0.030976800976800965,
+          "change_n": 819
+        }
+      ],
+      "latest": {
+        "date": "2026-11-30",
+        "pct": 44.71,
+        "hm3": 43.04,
+        "changes": [
+          {
+            "span": "7",
+            "reference_date": "2026-11-23",
+            "reference_pct": 40.83,
+            "reference_hm3": 39.3,
+            "pp": 3.8800000000000026,
+            "hm3": 3.740000000000002,
+            "relative_pct": 9.502816556453594
+          },
+          {
+            "span": "15",
+            "reference_date": "2026-11-15",
+            "reference_pct": 41.44,
+            "reference_hm3": 39.88,
+            "pp": 3.270000000000003,
+            "hm3": 3.1599999999999966,
+            "relative_pct": 7.89092664092665
+          },
+          {
+            "span": "30",
+            "reference_date": "2026-10-31",
+            "reference_pct": 38.59,
+            "reference_hm3": 37.14,
+            "pp": 6.119999999999997,
+            "hm3": 5.899999999999999,
+            "relative_pct": 15.859030837004399
+          },
+          {
+            "span": "12m",
+            "reference_date": "2025-11-30",
+            "reference_pct": 24.58,
+            "reference_hm3": 23.66,
+            "pp": 20.130000000000003,
+            "hm3": 19.38,
+            "relative_pct": 81.89585028478439
+          }
+        ]
+      },
+      "low_reference": {
+        "method": "p10 descritivo da série histórica inteira (inclusive linear interpolation); não é faixa de risco oficial e não é atributo preditivo",
+        "threshold_pct": 20.65,
+        "n_reference_days": 3256,
+        "n_days": 328,
+        "episode_count": 26,
+        "episodes": [
+          {
+            "start": "2021-12-09",
+            "end": "2021-12-09",
+            "n_days": 1,
+            "min_pct": 20.65,
+            "min_pct_date": "2021-12-09",
+            "mean_pct": 20.65
+          },
+          {
+            "start": "2021-12-11",
+            "end": "2021-12-15",
+            "n_days": 5,
+            "min_pct": 19.58,
+            "min_pct_date": "2021-12-13",
+            "mean_pct": 19.986
+          },
+          {
+            "start": "2022-01-18",
+            "end": "2022-01-27",
+            "n_days": 10,
+            "min_pct": 19.29,
+            "min_pct_date": "2022-01-24",
+            "mean_pct": 19.744
+          },
+          {
+            "start": "2022-08-29",
+            "end": "2022-09-04",
+            "n_days": 7,
+            "min_pct": 19.48,
+            "min_pct_date": "2022-09-01",
+            "mean_pct": 19.982857142857142
+          },
+          {
+            "start": "2022-10-05",
+            "end": "2022-10-21",
+            "n_days": 17,
+            "min_pct": 16.95,
+            "min_pct_date": "2022-10-10",
+            "mean_pct": 19.17529411764706
+          },
+          {
+            "start": "2022-10-25",
+            "end": "2022-10-26",
+            "n_days": 2,
+            "min_pct": 20.54,
+            "min_pct_date": "2022-10-26",
+            "mean_pct": 20.575
+          },
+          {
+            "start": "2022-10-29",
+            "end": "2022-10-29",
+            "n_days": 1,
+            "min_pct": 20.65,
+            "min_pct_date": "2022-10-29",
+            "mean_pct": 20.65
+          },
+          {
+            "start": "2022-11-07",
+            "end": "2022-11-28",
+            "n_days": 22,
+            "min_pct": 16.37,
+            "min_pct_date": "2022-11-23",
+            "mean_pct": 18.19590909090909
+          },
+          {
+            "start": "2022-12-17",
+            "end": "2022-12-29",
+            "n_days": 13,
+            "min_pct": 16.95,
+            "min_pct_date": "2022-12-28",
+            "mean_pct": 17.950769230769232
+          },
+          {
+            "start": "2023-01-12",
+            "end": "2023-01-29",
+            "n_days": 18,
+            "min_pct": 16.66,
+            "min_pct_date": "2023-01-23",
+            "mean_pct": 18.578333333333333
+          },
+          {
+            "start": "2023-02-10",
+            "end": "2023-02-10",
+            "n_days": 1,
+            "min_pct": 20.65,
+            "min_pct_date": "2023-02-10",
+            "mean_pct": 20.65
+          },
+          {
+            "start": "2023-02-12",
+            "end": "2023-02-17",
+            "n_days": 6,
+            "min_pct": 18.9,
+            "min_pct_date": "2023-02-16",
+            "mean_pct": 19.483333333333334
+          },
+          {
+            "start": "2023-03-26",
+            "end": "2023-04-01",
+            "n_days": 7,
+            "min_pct": 17.92,
+            "min_pct_date": "2023-03-29",
+            "mean_pct": 18.98
+          },
+          {
+            "start": "2023-06-28",
+            "end": "2023-07-08",
+            "n_days": 11,
+            "min_pct": 19.09,
+            "min_pct_date": "2023-07-03",
+            "mean_pct": 19.89
+          },
+          {
+            "start": "2023-07-24",
+            "end": "2023-07-31",
+            "n_days": 8,
+            "min_pct": 20.26,
+            "min_pct_date": "2023-07-26",
+            "mean_pct": 20.39375
+          },
+          {
+            "start": "2023-09-24",
+            "end": "2023-09-30",
+            "n_days": 7,
+            "min_pct": 19.09,
+            "min_pct_date": "2023-09-27",
+            "mean_pct": 19.927142857142858
+          },
+          {
+            "start": "2023-10-20",
+            "end": "2023-10-27",
+            "n_days": 8,
+            "min_pct": 19.29,
+            "min_pct_date": "2023-10-25",
+            "mean_pct": 19.82375
+          },
+          {
+            "start": "2025-09-17",
+            "end": "2025-09-17",
+            "n_days": 1,
+            "min_pct": 20.65,
+            "min_pct_date": "2025-09-17",
+            "mean_pct": 20.65
+          },
+          {
+            "start": "2025-10-25",
+            "end": "2025-10-29",
+            "n_days": 5,
+            "min_pct": 19.58,
+            "min_pct_date": "2025-10-27",
+            "mean_pct": 19.894
+          },
+          {
+            "start": "2025-11-05",
+            "end": "2025-11-19",
+            "n_days": 15,
+            "min_pct": 19.29,
+            "min_pct_date": "2025-11-12",
+            "mean_pct": 20.012666666666668
+          },
+          {
+            "start": "2025-12-20",
+            "end": "2025-12-29",
+            "n_days": 10,
+            "min_pct": 17.73,
+            "min_pct_date": "2025-12-22",
+            "mean_pct": 18.585
+          },
+          {
+            "start": "2026-01-22",
+            "end": "2026-01-26",
+            "n_days": 5,
+            "min_pct": 19.48,
+            "min_pct_date": "2026-01-23",
+            "mean_pct": 19.990000000000002
+          },
+          {
+            "start": "2026-04-14",
+            "end": "2026-07-12",
+            "n_days": 90,
+            "min_pct": 15.57,
+            "min_pct_date": "2026-06-29",
+            "mean_pct": 17.77577777777778
+          },
+          {
+            "start": "2026-07-18",
+            "end": "2026-08-31",
+            "n_days": 45,
+            "min_pct": 16.58,
+            "min_pct_date": "2026-08-15",
+            "mean_pct": 18.420222222222222
+          },
+          {
+            "start": "2026-09-05",
+            "end": "2026-09-11",
+            "n_days": 7,
+            "min_pct": 18.12,
+            "min_pct_date": "2026-09-10",
+            "mean_pct": 19.304285714285715
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-10",
+            "n_days": 6,
+            "min_pct": 19.09,
+            "min_pct_date": "2026-10-09",
+            "mean_pct": 19.546666666666667
+          }
+        ]
+      },
+      "flow_associations": [
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.5932833624429974,
+          "spearman_rho": 0.3616704649726018
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.30968927694427995,
+          "spearman_rho": 0.1699003397615277
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": -0.02435003496238083,
+          "spearman_rho": -0.02972208550784479
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": -0.003027531371441456,
+          "spearman_rho": -0.012097636715503476
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": 0.020441424684872374,
+          "spearman_rho": 0.028587724097764125
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.07989010150681358,
+          "spearman_rho": -0.0328511891970158
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.03389349976729908,
+          "spearman_rho": 0.011412667098306064
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": 0.0009640440279335143,
+          "spearman_rho": 0.04456546745702906
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": -0.014725634101157173,
+          "spearman_rho": 0.004118630851223716
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": -0.05700058337504016,
+          "spearman_rho": -0.036963609095232865
+        }
+      ]
+    },
+    "Paiva Castro": {
+      "reservoir_id": "29004",
+      "capacity_hm3": 7.61,
+      "data_kind": "observed",
+      "summary": {
+        "n": 3256,
+        "mean_pct": 28.934665233415235,
+        "median_pct": 29.33,
+        "mean_hm3": 2.2019318181818184,
+        "min_pct": 8.67,
+        "max_pct": 81.62,
+        "min_pct_date": "2023-02-09",
+        "max_pct_date": "2022-01-31",
+        "change_daily_mean_pp": -0.0009861751152073729,
+        "change_n": 3255
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "n": 279,
+          "mean_pct": 27.556129032258063,
+          "median_pct": 28.05,
+          "mean_hm3": 2.096774193548387,
+          "min_pct": 11.25,
+          "max_pct": 81.62,
+          "min_pct_date": "2023-01-18",
+          "max_pct_date": "2022-01-31",
+          "change_daily_mean_pp": 0.20089928057553957,
+          "change_n": 278
+        },
+        {
+          "month": 2,
+          "n": 254,
+          "mean_pct": 27.752401574803148,
+          "median_pct": 25.39,
+          "mean_hm3": 2.111771653543307,
+          "min_pct": 8.67,
+          "max_pct": 77.55,
+          "min_pct_date": "2023-02-09",
+          "max_pct_date": "2020-02-11",
+          "change_daily_mean_pp": -0.25996062992125984,
+          "change_n": 254
+        },
+        {
+          "month": 3,
+          "n": 279,
+          "mean_pct": 28.05390681003584,
+          "median_pct": 27.51,
+          "mean_hm3": 2.1346953405017923,
+          "min_pct": 11.25,
+          "max_pct": 48.67,
+          "min_pct_date": "2023-03-22",
+          "max_pct_date": "2019-03-18",
+          "change_daily_mean_pp": 0.02121863799283152,
+          "change_n": 279
+        },
+        {
+          "month": 4,
+          "n": 270,
+          "mean_pct": 28.863222222222223,
+          "median_pct": 29.299999999999997,
+          "mean_hm3": 2.1966296296296295,
+          "min_pct": 12.29,
+          "max_pct": 45.36,
+          "min_pct_date": "2023-04-09",
+          "max_pct_date": "2026-04-06",
+          "change_daily_mean_pp": 0.09014814814814817,
+          "change_n": 270
+        },
+        {
+          "month": 5,
+          "n": 279,
+          "mean_pct": 28.92293906810036,
+          "median_pct": 29.11,
+          "mean_hm3": 2.2010752688172044,
+          "min_pct": 13.32,
+          "max_pct": 44.81,
+          "min_pct_date": "2024-05-18",
+          "max_pct_date": "2021-05-31",
+          "change_daily_mean_pp": 0.037204301075268786,
+          "change_n": 279
+        },
+        {
+          "month": 6,
+          "n": 270,
+          "mean_pct": 30.065037037037037,
+          "median_pct": 29.78,
+          "mean_hm3": 2.2881851851851853,
+          "min_pct": 15.4,
+          "max_pct": 51.99,
+          "min_pct_date": "2024-06-15",
+          "max_pct_date": "2021-06-02",
+          "change_daily_mean_pp": -0.057185185185185144,
+          "change_n": 270
+        },
+        {
+          "month": 7,
+          "n": 279,
+          "mean_pct": 30.385985663082437,
+          "median_pct": 30.07,
+          "mean_hm3": 2.3125448028673836,
+          "min_pct": 14.36,
+          "max_pct": 63.78,
+          "min_pct_date": "2024-07-11",
+          "max_pct_date": "2019-07-05",
+          "change_daily_mean_pp": 0.0793548387096774,
+          "change_n": 279
+        },
+        {
+          "month": 8,
+          "n": 279,
+          "mean_pct": 29.899569892473117,
+          "median_pct": 30.18,
+          "mean_hm3": 2.275268817204301,
+          "min_pct": 14.88,
+          "max_pct": 43.17,
+          "min_pct_date": "2024-08-04",
+          "max_pct_date": "2019-08-21",
+          "change_daily_mean_pp": -0.028888888888888898,
+          "change_n": 279
+        },
+        {
+          "month": 9,
+          "n": 270,
+          "mean_pct": 30.330666666666666,
+          "median_pct": 31.79,
+          "mean_hm3": 2.308148148148148,
+          "min_pct": 13.32,
+          "max_pct": 43.72,
+          "min_pct_date": "2024-09-20",
+          "max_pct_date": "2020-09-28",
+          "change_daily_mean_pp": -0.05596296296296296,
+          "change_n": 270
+        },
+        {
+          "month": 10,
+          "n": 279,
+          "mean_pct": 29.191397849462366,
+          "median_pct": 29.65,
+          "mean_hm3": 2.2214336917562725,
+          "min_pct": 10.22,
+          "max_pct": 55.34,
+          "min_pct_date": "2024-10-27",
+          "max_pct_date": "2026-10-26",
+          "change_daily_mean_pp": -0.0020071684587813572,
+          "change_n": 279
+        },
+        {
+          "month": 11,
+          "n": 270,
+          "mean_pct": 28.29451851851852,
+          "median_pct": 29.11,
+          "mean_hm3": 2.153259259259259,
+          "min_pct": 12.29,
+          "max_pct": 45.8,
+          "min_pct_date": "2024-11-29",
+          "max_pct_date": "2026-11-16",
+          "change_daily_mean_pp": -0.05248148148148151,
+          "change_n": 270
+        },
+        {
+          "month": 12,
+          "n": 248,
+          "mean_pct": 27.71758064516129,
+          "median_pct": 27.51,
+          "mean_hm3": 2.109516129032258,
+          "min_pct": 14.36,
+          "max_pct": 58.7,
+          "min_pct_date": "2022-12-27",
+          "max_pct_date": "2018-12-02",
+          "change_daily_mean_pp": -0.009959677419354813,
+          "change_n": 248
+        }
+      ],
+      "seasons": [
+        {
+          "season": "DJF",
+          "n": 781,
+          "mean_pct": 27.67122919334187,
+          "median_pct": 27.51,
+          "mean_hm3": 2.105697823303457,
+          "min_pct": 8.67,
+          "max_pct": 81.62,
+          "min_pct_date": "2023-02-09",
+          "max_pct_date": "2022-01-31",
+          "change_daily_mean_pp": -0.016217948717948703,
+          "change_n": 780
+        },
+        {
+          "season": "MAM",
+          "n": 828,
+          "mean_pct": 28.610640096618358,
+          "median_pct": 29.11,
+          "mean_hm3": 2.1772584541062803,
+          "min_pct": 11.25,
+          "max_pct": 48.67,
+          "min_pct_date": "2023-03-22",
+          "max_pct_date": "2019-03-18",
+          "change_daily_mean_pp": 0.049082125603864726,
+          "change_n": 828
+        },
+        {
+          "season": "JJA",
+          "n": 828,
+          "mean_pct": 30.117427536231883,
+          "median_pct": 30.18,
+          "mean_hm3": 2.2920410628019323,
+          "min_pct": 14.36,
+          "max_pct": 63.78,
+          "min_pct_date": "2024-07-11",
+          "max_pct_date": "2019-07-05",
+          "change_daily_mean_pp": -0.001642512077294681,
+          "change_n": 828
+        },
+        {
+          "season": "SON",
+          "n": 819,
+          "mean_pct": 29.27130647130647,
+          "median_pct": 29.65,
+          "mean_hm3": 2.2275457875457874,
+          "min_pct": 10.22,
+          "max_pct": 55.34,
+          "min_pct_date": "2024-10-27",
+          "max_pct_date": "2026-10-26",
+          "change_daily_mean_pp": -0.03643467643467644,
+          "change_n": 819
+        }
+      ],
+      "latest": {
+        "date": "2026-11-30",
+        "pct": 29.65,
+        "hm3": 2.26,
+        "changes": [
+          {
+            "span": "7",
+            "reference_date": "2026-11-23",
+            "reference_pct": 32.33,
+            "reference_hm3": 2.46,
+            "pp": -2.6799999999999997,
+            "hm3": -0.20000000000000018,
+            "relative_pct": -8.289514382926075
+          },
+          {
+            "span": "15",
+            "reference_date": "2026-11-15",
+            "reference_pct": 36.64,
+            "reference_hm3": 2.79,
+            "pp": -6.990000000000002,
+            "hm3": -0.5300000000000002,
+            "relative_pct": -19.077510917030573
+          },
+          {
+            "span": "30",
+            "reference_date": "2026-10-31",
+            "reference_pct": 43.17,
+            "reference_hm3": 3.29,
+            "pp": -13.520000000000003,
+            "hm3": -1.0300000000000002,
+            "relative_pct": -31.318044938614783
+          },
+          {
+            "span": "12m",
+            "reference_date": "2025-11-30",
+            "reference_pct": 21.69,
+            "reference_hm3": 1.65,
+            "pp": 7.959999999999997,
+            "hm3": 0.6099999999999999,
+            "relative_pct": 36.69893960350391
+          }
+        ]
+      },
+      "low_reference": {
+        "method": "p10 descritivo da série histórica inteira (inclusive linear interpolation); não é faixa de risco oficial e não é atributo preditivo",
+        "threshold_pct": 17.49,
+        "n_reference_days": 3256,
+        "n_days": 353,
+        "episode_count": 158,
+        "episodes": [
+          {
+            "start": "2022-12-05",
+            "end": "2022-12-05",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2022-12-05",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2022-12-17",
+            "end": "2022-12-17",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2022-12-17",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2022-12-21",
+            "end": "2022-12-24",
+            "n_days": 4,
+            "min_pct": 14.88,
+            "min_pct_date": "2022-12-22",
+            "mean_pct": 16.052500000000002
+          },
+          {
+            "start": "2022-12-27",
+            "end": "2022-12-27",
+            "n_days": 1,
+            "min_pct": 14.36,
+            "min_pct_date": "2022-12-27",
+            "mean_pct": 14.36
+          },
+          {
+            "start": "2022-12-31",
+            "end": "2022-12-31",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2022-12-31",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2023-01-03",
+            "end": "2023-01-04",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-01-03",
+            "mean_pct": 15.66
+          },
+          {
+            "start": "2023-01-07",
+            "end": "2023-01-13",
+            "n_days": 7,
+            "min_pct": 12.29,
+            "min_pct_date": "2023-01-10",
+            "mean_pct": 15.48
+          },
+          {
+            "start": "2023-01-15",
+            "end": "2023-01-31",
+            "n_days": 17,
+            "min_pct": 11.25,
+            "min_pct_date": "2023-01-18",
+            "mean_pct": 13.76764705882353
+          },
+          {
+            "start": "2023-02-03",
+            "end": "2023-02-06",
+            "n_days": 4,
+            "min_pct": 12.8,
+            "min_pct_date": "2023-02-04",
+            "mean_pct": 13.58
+          },
+          {
+            "start": "2023-02-09",
+            "end": "2023-02-16",
+            "n_days": 8,
+            "min_pct": 8.67,
+            "min_pct_date": "2023-02-09",
+            "mean_pct": 14.3
+          },
+          {
+            "start": "2023-02-19",
+            "end": "2023-02-27",
+            "n_days": 9,
+            "min_pct": 11.25,
+            "min_pct_date": "2023-02-25",
+            "mean_pct": 14.131111111111112
+          },
+          {
+            "start": "2023-03-04",
+            "end": "2023-03-05",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-03-05",
+            "mean_pct": 16.185
+          },
+          {
+            "start": "2023-03-07",
+            "end": "2023-03-08",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-03-08",
+            "mean_pct": 15.925
+          },
+          {
+            "start": "2023-03-10",
+            "end": "2023-03-16",
+            "n_days": 7,
+            "min_pct": 12.29,
+            "min_pct_date": "2023-03-15",
+            "mean_pct": 15.627142857142857
+          },
+          {
+            "start": "2023-03-18",
+            "end": "2023-03-24",
+            "n_days": 7,
+            "min_pct": 11.25,
+            "min_pct_date": "2023-03-22",
+            "mean_pct": 14.141428571428571
+          },
+          {
+            "start": "2023-03-27",
+            "end": "2023-03-29",
+            "n_days": 3,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-03-27",
+            "mean_pct": 15.746666666666668
+          },
+          {
+            "start": "2023-03-31",
+            "end": "2023-04-06",
+            "n_days": 7,
+            "min_pct": 12.8,
+            "min_pct_date": "2023-04-05",
+            "mean_pct": 15.401428571428571
+          },
+          {
+            "start": "2023-04-08",
+            "end": "2023-04-10",
+            "n_days": 3,
+            "min_pct": 12.29,
+            "min_pct_date": "2023-04-09",
+            "mean_pct": 13.843333333333334
+          },
+          {
+            "start": "2023-04-14",
+            "end": "2023-04-14",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2023-04-14",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2023-04-17",
+            "end": "2023-04-18",
+            "n_days": 2,
+            "min_pct": 15.4,
+            "min_pct_date": "2023-04-18",
+            "mean_pct": 16.185
+          },
+          {
+            "start": "2023-05-08",
+            "end": "2023-05-10",
+            "n_days": 3,
+            "min_pct": 16.44,
+            "min_pct_date": "2023-05-10",
+            "mean_pct": 16.966666666666665
+          },
+          {
+            "start": "2023-05-19",
+            "end": "2023-05-22",
+            "n_days": 4,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-05-21",
+            "mean_pct": 16.1825
+          },
+          {
+            "start": "2023-10-07",
+            "end": "2023-10-07",
+            "n_days": 1,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-10-07",
+            "mean_pct": 14.88
+          },
+          {
+            "start": "2023-10-10",
+            "end": "2023-10-10",
+            "n_days": 1,
+            "min_pct": 13.84,
+            "min_pct_date": "2023-10-10",
+            "mean_pct": 13.84
+          },
+          {
+            "start": "2023-10-18",
+            "end": "2023-10-19",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2023-10-18",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2023-10-29",
+            "end": "2023-10-29",
+            "n_days": 1,
+            "min_pct": 13.84,
+            "min_pct_date": "2023-10-29",
+            "mean_pct": 13.84
+          },
+          {
+            "start": "2023-10-31",
+            "end": "2023-11-01",
+            "n_days": 2,
+            "min_pct": 13.32,
+            "min_pct_date": "2023-10-31",
+            "mean_pct": 15.145
+          },
+          {
+            "start": "2023-11-05",
+            "end": "2023-11-06",
+            "n_days": 2,
+            "min_pct": 13.84,
+            "min_pct_date": "2023-11-06",
+            "mean_pct": 15.665
+          },
+          {
+            "start": "2023-11-08",
+            "end": "2023-11-08",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2023-11-08",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2023-11-12",
+            "end": "2023-11-13",
+            "n_days": 2,
+            "min_pct": 14.36,
+            "min_pct_date": "2023-11-12",
+            "mean_pct": 15.14
+          },
+          {
+            "start": "2023-11-18",
+            "end": "2023-11-23",
+            "n_days": 6,
+            "min_pct": 13.84,
+            "min_pct_date": "2023-11-18",
+            "mean_pct": 15.055
+          },
+          {
+            "start": "2023-11-27",
+            "end": "2023-11-27",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2023-11-27",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2023-11-30",
+            "end": "2023-11-30",
+            "n_days": 1,
+            "min_pct": 13.32,
+            "min_pct_date": "2023-11-30",
+            "mean_pct": 13.32
+          },
+          {
+            "start": "2023-12-06",
+            "end": "2023-12-06",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2023-12-06",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2023-12-08",
+            "end": "2023-12-09",
+            "n_days": 2,
+            "min_pct": 16.97,
+            "min_pct_date": "2023-12-08",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2023-12-14",
+            "end": "2023-12-15",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2023-12-14",
+            "mean_pct": 16.965
+          },
+          {
+            "start": "2023-12-21",
+            "end": "2023-12-21",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2023-12-21",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2023-12-25",
+            "end": "2023-12-25",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2023-12-25",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2023-12-30",
+            "end": "2023-12-30",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2023-12-30",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-01-04",
+            "end": "2024-01-06",
+            "n_days": 3,
+            "min_pct": 14.36,
+            "min_pct_date": "2024-01-06",
+            "mean_pct": 16.096666666666668
+          },
+          {
+            "start": "2024-01-12",
+            "end": "2024-01-12",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-01-12",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2024-01-14",
+            "end": "2024-01-15",
+            "n_days": 2,
+            "min_pct": 14.36,
+            "min_pct_date": "2024-01-14",
+            "mean_pct": 14.620000000000001
+          },
+          {
+            "start": "2024-01-20",
+            "end": "2024-01-23",
+            "n_days": 4,
+            "min_pct": 13.32,
+            "min_pct_date": "2024-01-23",
+            "mean_pct": 15.6625
+          },
+          {
+            "start": "2024-01-25",
+            "end": "2024-01-31",
+            "n_days": 7,
+            "min_pct": 13.32,
+            "min_pct_date": "2024-01-30",
+            "mean_pct": 16.074285714285715
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-02-02",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2024-02-02",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2024-02-04",
+            "end": "2024-02-10",
+            "n_days": 7,
+            "min_pct": 13.84,
+            "min_pct_date": "2024-02-04",
+            "mean_pct": 15.475714285714286
+          },
+          {
+            "start": "2024-02-15",
+            "end": "2024-02-24",
+            "n_days": 10,
+            "min_pct": 13.84,
+            "min_pct_date": "2024-02-15",
+            "mean_pct": 15.662
+          },
+          {
+            "start": "2024-02-26",
+            "end": "2024-03-04",
+            "n_days": 8,
+            "min_pct": 14.88,
+            "min_pct_date": "2024-03-01",
+            "mean_pct": 15.66
+          },
+          {
+            "start": "2024-03-07",
+            "end": "2024-03-10",
+            "n_days": 4,
+            "min_pct": 15.4,
+            "min_pct_date": "2024-03-07",
+            "mean_pct": 16.445
+          },
+          {
+            "start": "2024-03-12",
+            "end": "2024-03-19",
+            "n_days": 8,
+            "min_pct": 14.36,
+            "min_pct_date": "2024-03-17",
+            "mean_pct": 15.9875
+          },
+          {
+            "start": "2024-03-22",
+            "end": "2024-03-23",
+            "n_days": 2,
+            "min_pct": 13.84,
+            "min_pct_date": "2024-03-22",
+            "mean_pct": 13.84
+          },
+          {
+            "start": "2024-03-26",
+            "end": "2024-03-27",
+            "n_days": 2,
+            "min_pct": 12.29,
+            "min_pct_date": "2024-03-26",
+            "mean_pct": 14.105
+          },
+          {
+            "start": "2024-03-30",
+            "end": "2024-04-03",
+            "n_days": 5,
+            "min_pct": 11.25,
+            "min_pct_date": "2024-03-30",
+            "mean_pct": 15.196
+          },
+          {
+            "start": "2024-04-06",
+            "end": "2024-04-08",
+            "n_days": 3,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-04-07",
+            "mean_pct": 16.616666666666667
+          },
+          {
+            "start": "2024-04-10",
+            "end": "2024-04-13",
+            "n_days": 4,
+            "min_pct": 13.32,
+            "min_pct_date": "2024-04-13",
+            "mean_pct": 15.6625
+          },
+          {
+            "start": "2024-04-15",
+            "end": "2024-04-18",
+            "n_days": 4,
+            "min_pct": 13.84,
+            "min_pct_date": "2024-04-16",
+            "mean_pct": 15.7925
+          },
+          {
+            "start": "2024-04-20",
+            "end": "2024-04-22",
+            "n_days": 3,
+            "min_pct": 14.88,
+            "min_pct_date": "2024-04-20",
+            "mean_pct": 15.746666666666668
+          },
+          {
+            "start": "2024-05-02",
+            "end": "2024-05-04",
+            "n_days": 3,
+            "min_pct": 14.36,
+            "min_pct_date": "2024-05-03",
+            "mean_pct": 15.403333333333332
+          },
+          {
+            "start": "2024-05-07",
+            "end": "2024-05-07",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-05-07",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-05-13",
+            "end": "2024-05-14",
+            "n_days": 2,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-05-13",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-05-17",
+            "end": "2024-05-18",
+            "n_days": 2,
+            "min_pct": 13.32,
+            "min_pct_date": "2024-05-18",
+            "mean_pct": 14.620000000000001
+          },
+          {
+            "start": "2024-05-24",
+            "end": "2024-05-24",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-05-24",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2024-05-28",
+            "end": "2024-05-29",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-05-28",
+            "mean_pct": 16.705
+          },
+          {
+            "start": "2024-06-07",
+            "end": "2024-06-07",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-06-07",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-06-09",
+            "end": "2024-06-10",
+            "n_days": 2,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-06-10",
+            "mean_pct": 16.445
+          },
+          {
+            "start": "2024-06-14",
+            "end": "2024-06-15",
+            "n_days": 2,
+            "min_pct": 15.4,
+            "min_pct_date": "2024-06-15",
+            "mean_pct": 15.66
+          },
+          {
+            "start": "2024-06-18",
+            "end": "2024-06-18",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-06-18",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2024-06-27",
+            "end": "2024-06-28",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-06-28",
+            "mean_pct": 16.705
+          },
+          {
+            "start": "2024-07-06",
+            "end": "2024-07-06",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-07-06",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2024-07-08",
+            "end": "2024-07-08",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-07-08",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-07-11",
+            "end": "2024-07-12",
+            "n_days": 2,
+            "min_pct": 14.36,
+            "min_pct_date": "2024-07-11",
+            "mean_pct": 15.924999999999999
+          },
+          {
+            "start": "2024-07-15",
+            "end": "2024-07-15",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-07-15",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-07-18",
+            "end": "2024-07-18",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-07-18",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-07-25",
+            "end": "2024-07-26",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2024-07-25",
+            "mean_pct": 15.14
+          },
+          {
+            "start": "2024-07-29",
+            "end": "2024-07-30",
+            "n_days": 2,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-07-29",
+            "mean_pct": 17.229999999999997
+          },
+          {
+            "start": "2024-08-03",
+            "end": "2024-08-05",
+            "n_days": 3,
+            "min_pct": 14.88,
+            "min_pct_date": "2024-08-04",
+            "mean_pct": 15.75
+          },
+          {
+            "start": "2024-08-09",
+            "end": "2024-08-09",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-08-09",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-08-16",
+            "end": "2024-08-16",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-08-16",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2024-08-22",
+            "end": "2024-08-22",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-08-22",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-08-25",
+            "end": "2024-08-26",
+            "n_days": 2,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-08-25",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-09-03",
+            "end": "2024-09-03",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-09-03",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-09-18",
+            "end": "2024-09-20",
+            "n_days": 3,
+            "min_pct": 13.32,
+            "min_pct_date": "2024-09-20",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2024-09-22",
+            "end": "2024-09-23",
+            "n_days": 2,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-09-23",
+            "mean_pct": 16.445
+          },
+          {
+            "start": "2024-09-26",
+            "end": "2024-09-26",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2024-09-26",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2024-10-06",
+            "end": "2024-10-06",
+            "n_days": 1,
+            "min_pct": 14.88,
+            "min_pct_date": "2024-10-06",
+            "mean_pct": 14.88
+          },
+          {
+            "start": "2024-10-09",
+            "end": "2024-10-09",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-10-09",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-10-16",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-10-16",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-10-18",
+            "end": "2024-10-18",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-10-18",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2024-10-21",
+            "end": "2024-10-22",
+            "n_days": 2,
+            "min_pct": 13.84,
+            "min_pct_date": "2024-10-21",
+            "mean_pct": 14.620000000000001
+          },
+          {
+            "start": "2024-10-26",
+            "end": "2024-10-27",
+            "n_days": 2,
+            "min_pct": 10.22,
+            "min_pct_date": "2024-10-27",
+            "mean_pct": 13.855
+          },
+          {
+            "start": "2024-11-04",
+            "end": "2024-11-06",
+            "n_days": 3,
+            "min_pct": 13.32,
+            "min_pct_date": "2024-11-04",
+            "mean_pct": 15.576666666666666
+          },
+          {
+            "start": "2024-11-08",
+            "end": "2024-11-08",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2024-11-08",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2024-11-10",
+            "end": "2024-11-10",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2024-11-10",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2024-11-13",
+            "end": "2024-11-13",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-11-13",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2024-11-16",
+            "end": "2024-11-19",
+            "n_days": 4,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-11-16",
+            "mean_pct": 16.05
+          },
+          {
+            "start": "2024-11-24",
+            "end": "2024-11-25",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-11-24",
+            "mean_pct": 16.705
+          },
+          {
+            "start": "2024-11-29",
+            "end": "2024-11-29",
+            "n_days": 1,
+            "min_pct": 12.29,
+            "min_pct_date": "2024-11-29",
+            "mean_pct": 12.29
+          },
+          {
+            "start": "2024-12-06",
+            "end": "2024-12-06",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2024-12-06",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2024-12-10",
+            "end": "2024-12-10",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2024-12-10",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2024-12-13",
+            "end": "2024-12-13",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2024-12-13",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2024-12-16",
+            "end": "2024-12-17",
+            "n_days": 2,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-12-16",
+            "mean_pct": 16.705
+          },
+          {
+            "start": "2024-12-23",
+            "end": "2024-12-23",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2024-12-23",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2025-01-01",
+            "end": "2025-01-01",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-01-01",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-01-03",
+            "end": "2025-01-03",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-01-03",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-01-05",
+            "end": "2025-01-05",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2025-01-05",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2025-01-09",
+            "end": "2025-01-10",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2025-01-09",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2025-01-12",
+            "end": "2025-01-13",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2025-01-12",
+            "mean_pct": 15.14
+          },
+          {
+            "start": "2025-01-15",
+            "end": "2025-01-15",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-01-15",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-01-23",
+            "end": "2025-01-23",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-01-23",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-01-25",
+            "end": "2025-01-26",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2025-01-26",
+            "mean_pct": 16.965
+          },
+          {
+            "start": "2025-01-31",
+            "end": "2025-01-31",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-01-31",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-02-03",
+            "end": "2025-02-04",
+            "n_days": 2,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-02-03",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-02-07",
+            "end": "2025-02-07",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-02-07",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-02-09",
+            "end": "2025-02-09",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2025-02-09",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2025-02-15",
+            "end": "2025-02-15",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2025-02-15",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2025-03-02",
+            "end": "2025-03-02",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-03-02",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-03-08",
+            "end": "2025-03-08",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-03-08",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-03-29",
+            "end": "2025-03-29",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-03-29",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-04-06",
+            "end": "2025-04-06",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2025-04-06",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2025-06-06",
+            "end": "2025-06-06",
+            "n_days": 1,
+            "min_pct": 15.4,
+            "min_pct_date": "2025-06-06",
+            "mean_pct": 15.4
+          },
+          {
+            "start": "2025-06-16",
+            "end": "2025-06-16",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-06-16",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-06-24",
+            "end": "2025-07-01",
+            "n_days": 8,
+            "min_pct": 15.4,
+            "min_pct_date": "2025-06-29",
+            "mean_pct": 16.9025
+          },
+          {
+            "start": "2025-07-10",
+            "end": "2025-07-15",
+            "n_days": 6,
+            "min_pct": 15.4,
+            "min_pct_date": "2025-07-13",
+            "mean_pct": 16.793333333333333
+          },
+          {
+            "start": "2025-07-24",
+            "end": "2025-07-24",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-07-24",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-08-03",
+            "end": "2025-08-03",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-08-03",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-09-26",
+            "end": "2025-09-26",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-09-26",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-09-28",
+            "end": "2025-09-29",
+            "n_days": 2,
+            "min_pct": 14.88,
+            "min_pct_date": "2025-09-28",
+            "mean_pct": 15.66
+          },
+          {
+            "start": "2025-10-07",
+            "end": "2025-10-07",
+            "n_days": 1,
+            "min_pct": 14.88,
+            "min_pct_date": "2025-10-07",
+            "mean_pct": 14.88
+          },
+          {
+            "start": "2025-10-12",
+            "end": "2025-10-13",
+            "n_days": 2,
+            "min_pct": 14.36,
+            "min_pct_date": "2025-10-12",
+            "mean_pct": 15.665
+          },
+          {
+            "start": "2025-10-15",
+            "end": "2025-10-15",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-10-15",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-10-19",
+            "end": "2025-10-19",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2025-10-19",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2025-10-23",
+            "end": "2025-10-23",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2025-10-23",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2025-10-31",
+            "end": "2025-10-31",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-10-31",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-11-03",
+            "end": "2025-11-03",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-11-03",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-11-14",
+            "end": "2025-11-14",
+            "n_days": 1,
+            "min_pct": 14.36,
+            "min_pct_date": "2025-11-14",
+            "mean_pct": 14.36
+          },
+          {
+            "start": "2025-11-16",
+            "end": "2025-11-16",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2025-11-16",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2025-11-23",
+            "end": "2025-11-25",
+            "n_days": 3,
+            "min_pct": 15.92,
+            "min_pct_date": "2025-11-23",
+            "mean_pct": 16.266666666666666
+          },
+          {
+            "start": "2025-11-29",
+            "end": "2025-11-29",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-11-29",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2025-12-08",
+            "end": "2025-12-08",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2025-12-08",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-16",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2025-12-16",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2025-12-20",
+            "end": "2025-12-20",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-12-20",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-12-25",
+            "end": "2025-12-25",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2025-12-25",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2025-12-27",
+            "end": "2025-12-27",
+            "n_days": 1,
+            "min_pct": 16.97,
+            "min_pct_date": "2025-12-27",
+            "mean_pct": 16.97
+          },
+          {
+            "start": "2026-01-05",
+            "end": "2026-01-05",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2026-01-05",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2026-01-08",
+            "end": "2026-01-08",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2026-01-08",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2026-01-11",
+            "end": "2026-01-11",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2026-01-11",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2026-01-13",
+            "end": "2026-01-13",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2026-01-13",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2026-01-16",
+            "end": "2026-01-17",
+            "n_days": 2,
+            "min_pct": 17.49,
+            "min_pct_date": "2026-01-16",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2026-01-22",
+            "end": "2026-01-23",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2026-01-23",
+            "mean_pct": 16.965
+          },
+          {
+            "start": "2026-02-17",
+            "end": "2026-02-17",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2026-02-17",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2026-03-01",
+            "end": "2026-03-01",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2026-03-01",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2026-04-16",
+            "end": "2026-04-17",
+            "n_days": 2,
+            "min_pct": 12.86,
+            "min_pct_date": "2026-04-16",
+            "mean_pct": 14.08
+          },
+          {
+            "start": "2026-05-01",
+            "end": "2026-05-01",
+            "n_days": 1,
+            "min_pct": 17.28,
+            "min_pct_date": "2026-05-01",
+            "mean_pct": 17.28
+          },
+          {
+            "start": "2026-06-22",
+            "end": "2026-06-22",
+            "n_days": 1,
+            "min_pct": 17.49,
+            "min_pct_date": "2026-06-22",
+            "mean_pct": 17.49
+          },
+          {
+            "start": "2026-07-10",
+            "end": "2026-07-10",
+            "n_days": 1,
+            "min_pct": 16.44,
+            "min_pct_date": "2026-07-10",
+            "mean_pct": 16.44
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-03",
+            "n_days": 1,
+            "min_pct": 14.88,
+            "min_pct_date": "2026-08-03",
+            "mean_pct": 14.88
+          },
+          {
+            "start": "2026-08-21",
+            "end": "2026-08-21",
+            "n_days": 1,
+            "min_pct": 15.92,
+            "min_pct_date": "2026-08-21",
+            "mean_pct": 15.92
+          },
+          {
+            "start": "2026-09-08",
+            "end": "2026-09-09",
+            "n_days": 2,
+            "min_pct": 16.44,
+            "min_pct_date": "2026-09-08",
+            "mean_pct": 16.965
+          }
+        ]
+      },
+      "flow_associations": [
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.307778400453799,
+          "spearman_rho": 0.12108484372714812
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.30995785079006294,
+          "spearman_rho": -0.2873531187541073
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": -0.007911192011407343,
+          "spearman_rho": 0.0035196561827593336
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": -0.012776454402460601,
+          "spearman_rho": 0.014320542573750327
+        },
+        {
+          "variable": "afluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": -0.013231132855381769,
+          "spearman_rho": -0.012543174479565152
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 0,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": 0.003167272694474421,
+          "spearman_rho": 0.008083711445633189
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 1,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3255,
+          "pearson_r": -0.010789308294468553,
+          "spearman_rho": -0.018127676244133546
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 7,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3249,
+          "pearson_r": 0.010779029660017068,
+          "spearman_rho": 0.018823779693218683
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 15,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3241,
+          "pearson_r": -0.010848469337879824,
+          "spearman_rho": -0.018188983494509692
+        },
+        {
+          "variable": "defluencia_m3s",
+          "lag_days": 30,
+          "response": "delta_volume_hm3_day_D_minus_D1",
+          "n": 3226,
+          "pearson_r": 0.01596045512673633,
+          "spearman_rho": 0.022904253223548818
+        }
+      ]
+    },
+    "Sistema Cantareira": {
+      "reservoir_id": "sys",
+      "capacity_hm3": 981.56,
+      "data_kind": "derived_observed",
+      "summary": {
+        "n": 3256,
+        "mean_pct": 48.72470624902027,
+        "median_pct": 45.927401274999994,
+        "mean_hm3": 478.26222665847666,
+        "min_pct": 19.25811973,
+        "max_pct": 85.89795835,
+        "min_pct_date": "2026-01-13",
+        "max_pct_date": "2023-05-05",
+        "change_daily_mean_pp": 0.005910839192012288,
+        "change_n": 3255
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "n": 279,
+          "mean_pct": 43.32635738512545,
+          "median_pct": 43.25053996,
+          "mean_hm3": 425.2741935483871,
+          "min_pct": 19.25811973,
+          "max_pct": 73.49015852,
+          "min_pct_date": "2026-01-13",
+          "max_pct_date": "2024-01-31",
+          "change_daily_mean_pp": 0.17522027043165458,
+          "change_n": 278
+        },
+        {
+          "month": 2,
+          "n": 254,
+          "mean_pct": 51.16287651377953,
+          "median_pct": 50.871571785,
+          "mean_hm3": 502.1943307086614,
+          "min_pct": 22.96955866,
+          "max_pct": 76.08704511,
+          "min_pct_date": "2026-02-01",
+          "max_pct_date": "2024-02-28",
+          "change_daily_mean_pp": 0.2977222823622047,
+          "change_n": 254
+        },
+        {
+          "month": 3,
+          "n": 279,
+          "mean_pct": 57.593847756810035,
+          "median_pct": 54.27380904,
+          "mean_hm3": 565.3181720430108,
+          "min_pct": 36.00594971,
+          "max_pct": 81.5497779,
+          "min_pct_date": "2026-03-01",
+          "max_pct_date": "2023-03-31",
+          "change_daily_mean_pp": 0.15029838383512542,
+          "change_n": 279
+        },
+        {
+          "month": 4,
+          "n": 270,
+          "mean_pct": 59.12027415137037,
+          "median_pct": 57.24866539,
+          "mean_hm3": 580.300962962963,
+          "min_pct": 42.5119198,
+          "max_pct": 85.71559558,
+          "min_pct_date": "2026-04-30",
+          "max_pct_date": "2023-04-29",
+          "change_daily_mean_pp": -0.02136432855555552,
+          "change_n": 270
+        },
+        {
+          "month": 5,
+          "n": 279,
+          "mean_pct": 56.954473465663085,
+          "median_pct": 55.61555076,
+          "mean_hm3": 559.0423297491039,
+          "min_pct": 40.30930356,
+          "max_pct": 85.89795835,
+          "min_pct_date": "2026-05-31",
+          "max_pct_date": "2023-05-05",
+          "change_daily_mean_pp": -0.0995927629390681,
+          "change_n": 279
+        },
+        {
+          "month": 6,
+          "n": 270,
+          "mean_pct": 54.324091808333336,
+          "median_pct": 50.265903255,
+          "mean_hm3": 533.2235555555555,
+          "min_pct": 38.83104446,
+          "max_pct": 84.75895513,
+          "min_pct_date": "2026-06-23",
+          "max_pct_date": "2023-06-02",
+          "change_daily_mean_pp": -0.08274432381481477,
+          "change_n": 270
+        },
+        {
+          "month": 7,
+          "n": 279,
+          "mean_pct": 51.0965391790681,
+          "median_pct": 44.58718774,
+          "mean_hm3": 501.5431899641577,
+          "min_pct": 36.24128938,
+          "max_pct": 83.17168589,
+          "min_pct_date": "2022-07-31",
+          "max_pct_date": "2023-07-01",
+          "change_daily_mean_pp": -0.12314170068100364,
+          "change_n": 279
+        },
+        {
+          "month": 8,
+          "n": 279,
+          "mean_pct": 47.00891244584229,
+          "median_pct": 39.95578467,
+          "mean_hm3": 461.4206810035842,
+          "min_pct": 32.98422919,
+          "max_pct": 78.69411956,
+          "min_pct_date": "2026-08-30",
+          "max_pct_date": "2023-08-01",
+          "change_daily_mean_pp": -0.1413483999641577,
+          "change_n": 279
+        },
+        {
+          "month": 9,
+          "n": 270,
+          "mean_pct": 42.97639585044445,
+          "median_pct": 39.287460775,
+          "mean_hm3": 421.8391111111111,
+          "min_pct": 28.31207466,
+          "max_pct": 72.69754269,
+          "min_pct_date": "2025-09-30",
+          "max_pct_date": "2023-09-01",
+          "change_daily_mean_pp": -0.11520587792592593,
+          "change_n": 270
+        },
+        {
+          "month": 10,
+          "n": 279,
+          "mean_pct": 40.74046200455197,
+          "median_pct": 37.93654998,
+          "mean_hm3": 399.8920788530466,
+          "min_pct": 23.27621337,
+          "max_pct": 72.96548352,
+          "min_pct_date": "2025-10-29",
+          "max_pct_date": "2023-10-22",
+          "change_daily_mean_pp": -0.027138425412186314,
+          "change_n": 279
+        },
+        {
+          "month": 11,
+          "n": 270,
+          "mean_pct": 40.47696561611111,
+          "median_pct": 34.419699255,
+          "mean_hm3": 397.3057037037037,
+          "min_pct": 20.98700029,
+          "max_pct": 74.52320795,
+          "min_pct_date": "2025-11-30",
+          "max_pct_date": "2023-11-06",
+          "change_daily_mean_pp": 0.0047732030740740535,
+          "change_n": 270
+        },
+        {
+          "month": 12,
+          "n": 248,
+          "mean_pct": 39.13242448822581,
+          "median_pct": 38.031806515,
+          "mean_hm3": 384.1082258064516,
+          "min_pct": 19.65340886,
+          "max_pct": 74.22877868,
+          "min_pct_date": "2025-12-09",
+          "max_pct_date": "2023-12-02",
+          "change_daily_mean_pp": 0.08084974016129033,
+          "change_n": 248
+        }
+      ],
+      "seasons": [
+        {
+          "season": "DJF",
+          "n": 781,
+          "mean_pct": 44.54323382590269,
+          "median_pct": 43.24035209,
+          "mean_hm3": 437.21856594110113,
+          "min_pct": 19.25811973,
+          "max_pct": 76.08704511,
+          "min_pct_date": "2026-01-13",
+          "max_pct_date": "2024-02-28",
+          "change_daily_mean_pp": 0.1851069621282051,
+          "change_n": 780
+        },
+        {
+          "season": "MAM",
+          "n": 828,
+          "mean_pct": 57.876154156932365,
+          "median_pct": 55.21516769,
+          "mean_hm3": 568.0891787439614,
+          "min_pct": 36.00594971,
+          "max_pct": 85.89795835,
+          "min_pct_date": "2026-03-01",
+          "max_pct_date": "2023-05-05",
+          "change_daily_mean_pp": 0.010118960772946857,
+          "change_n": 828
+        },
+        {
+          "season": "JJA",
+          "n": 828,
+          "mean_pct": 50.77164950676328,
+          "median_pct": 46.5259383,
+          "mean_hm3": 498.35420289855074,
+          "min_pct": 32.98422919,
+          "max_pct": 84.75895513,
+          "min_pct_date": "2026-08-30",
+          "max_pct_date": "2023-06-02",
+          "change_daily_mean_pp": -0.11610350907004831,
+          "change_n": 828
+        },
+        {
+          "season": "SON",
+          "n": 819,
+          "mean_pct": 41.39071611140415,
+          "median_pct": 36.57850768,
+          "mean_hm3": 406.27471306471307,
+          "min_pct": 20.98700029,
+          "max_pct": 74.52320795,
+          "min_pct_date": "2025-11-30",
+          "max_pct_date": "2023-11-06",
+          "change_daily_mean_pp": -0.04565133443223442,
+          "change_n": 819
+        }
+      ],
+      "latest": {
+        "date": "2026-11-30",
+        "pct": 60.7818167,
+        "hm3": 596.61,
+        "changes": [
+          {
+            "span": "7",
+            "reference_date": "2026-11-23",
+            "reference_pct": 57.80084763,
+            "reference_hm3": 567.35,
+            "pp": 2.9809690700000004,
+            "hm3": 29.25999999999999,
+            "relative_pct": 5.157310302925051
+          },
+          {
+            "span": "15",
+            "reference_date": "2026-11-15",
+            "reference_pct": 55.26101308,
+            "reference_hm3": 542.42,
+            "pp": 5.520803620000002,
+            "hm3": 54.190000000000055,
+            "relative_pct": 9.990413335361174
+          },
+          {
+            "span": "30",
+            "reference_date": "2026-10-31",
+            "reference_pct": 51.20522434,
+            "reference_hm3": 502.61,
+            "pp": 9.57659236,
+            "hm3": 94.0,
+            "relative_pct": 18.702373602372933
+          },
+          {
+            "span": "12m",
+            "reference_date": "2025-11-30",
+            "reference_pct": 20.98700029,
+            "reference_hm3": 206.0,
+            "pp": 39.794816409999996,
+            "hm3": 390.61,
+            "relative_pct": 189.61650478921297
+          }
+        ]
+      },
+      "low_reference": {
+        "method": "p10 descritivo da série histórica inteira (inclusive linear interpolation); não é faixa de risco oficial e não é atributo preditivo",
+        "threshold_pct": 31.903296790000002,
+        "n_reference_days": 3256,
+        "n_days": 326,
+        "episode_count": 6,
+        "episodes": [
+          {
+            "start": "2020-12-02",
+            "end": "2020-12-08",
+            "n_days": 7,
+            "min_pct": 31.27674314,
+            "min_pct_date": "2020-12-06",
+            "mean_pct": 31.56782497857143
+          },
+          {
+            "start": "2021-09-25",
+            "end": "2022-01-29",
+            "n_days": 127,
+            "min_pct": 24.30009373,
+            "min_pct_date": "2021-12-16",
+            "mean_pct": 27.45572450488189
+          },
+          {
+            "start": "2022-09-09",
+            "end": "2022-09-29",
+            "n_days": 21,
+            "min_pct": 30.12245813,
+            "min_pct_date": "2022-09-26",
+            "mean_pct": 30.909931518095238
+          },
+          {
+            "start": "2022-10-28",
+            "end": "2022-10-31",
+            "n_days": 4,
+            "min_pct": 31.67610742,
+            "min_pct_date": "2022-10-29",
+            "mean_pct": 31.72500917
+          },
+          {
+            "start": "2022-11-11",
+            "end": "2022-11-23",
+            "n_days": 13,
+            "min_pct": 31.36945271,
+            "min_pct_date": "2022-11-23",
+            "mean_pct": 31.683709134615384
+          },
+          {
+            "start": "2025-09-12",
+            "end": "2026-02-12",
+            "n_days": 154,
+            "min_pct": 19.25811973,
+            "min_pct_date": "2026-01-13",
+            "mean_pct": 23.43558729512987
+          }
+        ]
+      },
+      "flow_associations": []
+    }
+  }
+}

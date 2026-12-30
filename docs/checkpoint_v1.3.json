@@ -1,0 +1,11 @@
+{
+  "base_commit": "8b9190bc1ff63e9330a1917b8a40d2b129909664",
+  "html_sha256": "c2c5202ad01332e63a0a2035344c85b32edd9a43514c8101dd5a7e0b3e516800",
+  "source_manifest": "docs/checkpoints/publication_manifest_v1.3.json",
+  "scene_sha256": "94758c99aec11a6ccc00c3192b2dafe57ca5085806305109a1790e3e95d7d493",
+  "archived_build": "docs/checkpoints/dashboard_build_v1.3.py.txt",
+  "archived_ci": "docs/checkpoints/validate_v1.3.yml",
+  "note": "A v1.4 somente acrescenta payload experimental, preserva o payload original, e mant\u00e9m fonte cient\u00edfica v1.3 intacta. Build e CI anteriores arquivados integralmente.",
+  "v14_build_sha256": "228ca84657317c0d05cec0f0bb82a20184f5da380ac707047cea9a4b546a35c6",
+  "v14_ci_sha256": "6efefe95578230082794e24090edbfdeabf222ce8d88f9f7c50084232794c8c6"
+}

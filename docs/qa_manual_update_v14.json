@@ -1,0 +1,22 @@
+{
+  "status": "passed_local_manual_candidate_workflow",
+  "exit_code": 0,
+  "output_equal_to_frozen_candidate_json": true,
+  "update_manifest": {
+    "status": "experimental_candidate_only",
+    "source_sha256": {
+      "observations.csv": "01ee4547a25247482d9259b2aa8aa002bc4b01b01f726efef9b9357a2ca435d3",
+      "water.sqlite": "4988e9fbfca50961d49090b80eaab50dc5685c08af55cc93194ec7b438c058aa",
+      "mlops.json": "c10a645b89c489e265e918bd3e0dc06e9ed64c21274a79b4f68227cae8bb17fc"
+    },
+    "predictive_sha256": "282871b2e2c42a138b96d174b88b7350f978d96d3889ad91c0c920adab148034",
+    "weather_gate": "blocked",
+    "promotion_authorized": false,
+    "pages_published": false
+  },
+  "separate_registry_runs": 15,
+  "selected_registered_loaded": 5,
+  "registry_audit_sha256": "7fa93b53a8da9810c2453f1a9a8d6b7270b2ec7505f6475a2aabed73b720a18c",
+  "no_operational_alias": true,
+  "github_workflow_dispatch_not_executed_before_merge": true
+}

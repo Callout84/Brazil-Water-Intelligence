@@ -1,0 +1,31 @@
+reservoir,scope,model,phase,mae,rmse,bias,n,out_of_bounds_n
+Jaguari-Jacareí,reservoir_individual,persistencia,development,1.23871508,1.38877302,0.66653631,358,0
+Jaguari-Jacareí,reservoir_individual,ridge,development,0.70852679,0.94482683,0.11969331,358,0
+Jaguari-Jacareí,reservoir_individual,random_forest,development,1.64560827,2.10984308,0.84604296,358,0
+Jaguari-Jacareí,reservoir_individual,ridge,calibration,0.63460781,0.93696037,0.16491494,358,0
+Jaguari-Jacareí,reservoir_individual,ridge,holdout,0.77989852,1.12358272,-0.20498003,358,0
+Jaguari-Jacareí,reservoir_individual,persistencia,holdout,1.50826816,1.83994702,-0.83659218,358,0
+Cachoeira,reservoir_individual,persistencia,development,4.86558659,6.59606875,-0.04793296,358,0
+Cachoeira,reservoir_individual,ridge,development,4.67137714,6.34250156,-0.39102446,358,0
+Cachoeira,reservoir_individual,random_forest,development,5.24193075,6.79818193,0.19374534,358,0
+Cachoeira,reservoir_individual,ridge,calibration,4.38406786,5.91994404,-0.8272755,358,0
+Cachoeira,reservoir_individual,ridge,holdout,4.87541903,6.35691559,-2.95663212,358,0
+Cachoeira,reservoir_individual,persistencia,holdout,4.22256983,6.02877629,-0.61094972,358,0
+Atibainha,reservoir_individual,persistencia,development,1.64768156,2.1913797,0.10153631,358,0
+Atibainha,reservoir_individual,ridge,development,1.63481735,2.19620878,0.43951813,358,0
+Atibainha,reservoir_individual,random_forest,development,1.9253113,2.44729849,-0.38122637,358,0
+Atibainha,reservoir_individual,ridge,calibration,1.88144763,2.41289833,0.45371995,358,0
+Atibainha,reservoir_individual,ridge,holdout,3.20646753,4.48777519,0.03347282,358,0
+Atibainha,reservoir_individual,persistencia,holdout,3.25424581,4.59148276,-0.35793296,358,0
+Paiva Castro,reservoir_individual,persistencia,development,3.18145251,4.09706817,-0.02687151,358,0
+Paiva Castro,reservoir_individual,ridge,development,2.61596213,3.28388764,0.74752402,358,0
+Paiva Castro,reservoir_individual,random_forest,development,3.13216016,3.95324591,1.18036915,358,0
+Paiva Castro,reservoir_individual,ridge,calibration,2.97522302,3.8251585,0.76603508,358,0
+Paiva Castro,reservoir_individual,ridge,holdout,4.85287103,6.763582,-0.32446116,358,0
+Paiva Castro,reservoir_individual,persistencia,holdout,5.46776536,7.42455834,-0.24603352,358,0
+Sistema Cantareira,aggregate_separate,persistencia,development,0.97059896,1.0833059,0.55502517,358,0
+Sistema Cantareira,aggregate_separate,ridge,development,0.58074106,0.74892428,0.13631499,358,0
+Sistema Cantareira,aggregate_separate,random_forest,development,1.24071604,1.64214076,0.64081443,358,0
+Sistema Cantareira,aggregate_separate,ridge,calibration,0.64689354,0.91789814,0.19593602,358,0
+Sistema Cantareira,aggregate_separate,ridge,holdout,0.91090731,1.41521517,-0.24490333,358,0
+Sistema Cantareira,aggregate_separate,persistencia,holdout,1.31103014,1.88685257,-0.76906423,358,0

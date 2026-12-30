@@ -1,0 +1,41 @@
+reservoir,scope,method,season,coverage,width_mean,n,covered_n
+Jaguari-Jacareí,reservoir_individual,residual_quantile,Verão (DJF),0.77108434,3.11568485,83,64
+Jaguari-Jacareí,reservoir_individual,residual_quantile,Outono (MAM),1.0,3.11568485,92,92
+Jaguari-Jacareí,reservoir_individual,residual_quantile,Inverno (JJA),0.9673913,3.11568485,92,89
+Jaguari-Jacareí,reservoir_individual,residual_quantile,Primavera (SON),0.76923077,3.11568485,91,70
+Jaguari-Jacareí,reservoir_individual,temporal_split_conformal,Verão (DJF),0.78313253,3.29992111,83,65
+Jaguari-Jacareí,reservoir_individual,temporal_split_conformal,Outono (MAM),1.0,3.29992111,92,92
+Jaguari-Jacareí,reservoir_individual,temporal_split_conformal,Inverno (JJA),0.9673913,3.29992111,92,89
+Jaguari-Jacareí,reservoir_individual,temporal_split_conformal,Primavera (SON),0.8021978,3.29992111,91,73
+Cachoeira,reservoir_individual,residual_quantile,Verão (DJF),0.89156627,19.918907,83,74
+Cachoeira,reservoir_individual,residual_quantile,Outono (MAM),0.92391304,19.918907,92,85
+Cachoeira,reservoir_individual,residual_quantile,Inverno (JJA),0.92391304,19.918907,92,85
+Cachoeira,reservoir_individual,residual_quantile,Primavera (SON),0.9010989,19.918907,91,82
+Cachoeira,reservoir_individual,temporal_split_conformal,Verão (DJF),0.89156627,20.12625506,83,74
+Cachoeira,reservoir_individual,temporal_split_conformal,Outono (MAM),0.92391304,20.12625506,92,85
+Cachoeira,reservoir_individual,temporal_split_conformal,Inverno (JJA),0.93478261,20.12625506,92,86
+Cachoeira,reservoir_individual,temporal_split_conformal,Primavera (SON),0.89010989,20.12625506,91,81
+Atibainha,reservoir_individual,residual_quantile,Verão (DJF),0.71084337,8.04951488,83,59
+Atibainha,reservoir_individual,residual_quantile,Outono (MAM),0.61956522,8.04951488,92,57
+Atibainha,reservoir_individual,residual_quantile,Inverno (JJA),1.0,8.04951488,92,92
+Atibainha,reservoir_individual,residual_quantile,Primavera (SON),0.6043956,8.04951488,91,55
+Atibainha,reservoir_individual,temporal_split_conformal,Verão (DJF),0.71084337,8.33448402,83,59
+Atibainha,reservoir_individual,temporal_split_conformal,Outono (MAM),0.63043478,8.33448402,92,58
+Atibainha,reservoir_individual,temporal_split_conformal,Inverno (JJA),1.0,8.33448402,92,92
+Atibainha,reservoir_individual,temporal_split_conformal,Primavera (SON),0.61538462,8.33448402,91,56
+Paiva Castro,reservoir_individual,residual_quantile,Verão (DJF),0.90361446,11.62357146,83,75
+Paiva Castro,reservoir_individual,residual_quantile,Outono (MAM),0.56521739,11.62357146,92,52
+Paiva Castro,reservoir_individual,residual_quantile,Inverno (JJA),0.79347826,11.62357146,92,73
+Paiva Castro,reservoir_individual,residual_quantile,Primavera (SON),0.57142857,11.62357146,91,52
+Paiva Castro,reservoir_individual,temporal_split_conformal,Verão (DJF),0.90361446,11.69035001,83,75
+Paiva Castro,reservoir_individual,temporal_split_conformal,Outono (MAM),0.56521739,11.69035001,92,52
+Paiva Castro,reservoir_individual,temporal_split_conformal,Inverno (JJA),0.79347826,11.69035001,92,73
+Paiva Castro,reservoir_individual,temporal_split_conformal,Primavera (SON),0.57142857,11.69035001,91,52
+Sistema Cantareira,aggregate_separate,residual_quantile,Verão (DJF),0.68674699,2.63037164,83,57
+Sistema Cantareira,aggregate_separate,residual_quantile,Outono (MAM),0.79347826,2.63037164,92,73
+Sistema Cantareira,aggregate_separate,residual_quantile,Inverno (JJA),0.9673913,2.63037164,92,89
+Sistema Cantareira,aggregate_separate,residual_quantile,Primavera (SON),0.71428571,2.63037164,91,65
+Sistema Cantareira,aggregate_separate,temporal_split_conformal,Verão (DJF),0.63855422,2.59087902,83,53
+Sistema Cantareira,aggregate_separate,temporal_split_conformal,Outono (MAM),0.80434783,2.59087902,92,74
+Sistema Cantareira,aggregate_separate,temporal_split_conformal,Inverno (JJA),0.95652174,2.59087902,92,88
+Sistema Cantareira,aggregate_separate,temporal_split_conformal,Primavera (SON),0.69230769,2.59087902,91,63
