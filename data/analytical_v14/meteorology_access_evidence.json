@@ -1,0 +1,201 @@
+{
+  "review_date": "2026-12-30",
+  "scope": "Public read-only bounded HTTP probes and documentation. No raw meteorological observations retained or admitted.",
+  "probes": {
+    "ANA_HIDROWEB": {
+      "url": "https://www.snirh.gov.br/hidroweb/serieshistoricas",
+      "resolved_url": "https://www.snirh.gov.br/hidroweb/serieshistoricas",
+      "http": 200,
+      "content_type": "text/html",
+      "content_length_header": "3122",
+      "content_range": null,
+      "bytes_sampled": 3122,
+      "sample_sha256": "ec9a2510a3b238295ac5d86bbec9341405602c5224163a3301813ed1f9d54a56",
+      "zip_magic": null
+    },
+    "ANA_HIDROWEB_API_ACCESS": {
+      "url": "https://www.snirh.gov.br/hidroweb/acesso-api",
+      "resolved_url": "https://www.snirh.gov.br/hidroweb/acesso-api",
+      "http": 200,
+      "content_type": "text/html",
+      "content_length_header": "3122",
+      "content_range": null,
+      "bytes_sampled": 3122,
+      "sample_sha256": "ec9a2510a3b238295ac5d86bbec9341405602c5224163a3301813ed1f9d54a56",
+      "zip_magic": null
+    },
+    "ANA_CONVENTIONAL_REPO": {
+      "url": "https://api.github.com/repos/anagovbr/hidro-dados-estacoes-convencionais/contents",
+      "resolved_url": "https://api.github.com/repos/anagovbr/hidro-dados-estacoes-convencionais/contents",
+      "http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "content_length_header": "2",
+      "content_range": null,
+      "bytes_sampled": 2,
+      "sample_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "zip_magic": null,
+      "entries": []
+    },
+    "ANA_BHO_MAP": {
+      "url": "https://portal1.snirh.gov.br/server/rest/services/dados_abertos/Hidrografia/MapServer?f=json",
+      "resolved_url": "https://portal1.snirh.gov.br/server/rest/services/dados_abertos/Hidrografia/MapServer?f=json",
+      "http": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_length_header": "3899",
+      "content_range": null,
+      "bytes_sampled": 3899,
+      "sample_sha256": "9dd240fa371c9d6068e888d15d00b86e8129dc24b8adb1959e3f4bdc71eb2f84",
+      "zip_magic": null,
+      "service_layers": [
+        {
+          "id": 0,
+          "name": "Hidrografia"
+        }
+      ]
+    },
+    "INMET_AUTOMATIC_CATALOG": {
+      "url": "https://portal.inmet.gov.br/paginas/catalogoaut",
+      "resolved_url": "https://portal.inmet.gov.br/paginas/catalogoaut",
+      "http": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length_header": null,
+      "content_range": null,
+      "bytes_sampled": 59868,
+      "sample_sha256": "332bfa1360d11d0b7a4e525a9f09286e59cd93b436e43626367ce7f460be2d56",
+      "zip_magic": null
+    },
+    "INMET_ANNUAL_INDEX": {
+      "url": "https://portal.inmet.gov.br/dadoshistoricos",
+      "resolved_url": "https://portal.inmet.gov.br/dadoshistoricos",
+      "http": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length_header": null,
+      "content_range": null,
+      "bytes_sampled": 64328,
+      "sample_sha256": "ff5ffae7801ebb16622c012b423fc49e69c8a7c14015bba40987b9a04c646823",
+      "zip_magic": null,
+      "annual_zip_links": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "INMET_ZIP_2026": {
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip",
+      "resolved_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip",
+      "http": 206,
+      "content_type": "application/zip",
+      "content_length_header": "1024",
+      "content_range": "bytes 0-1023/90261887",
+      "bytes_sampled": 1024,
+      "sample_sha256": "1b388e7ef6368469627242a979c3b4c5e87bef5ec244329b08326e4241094225",
+      "zip_magic": "504b0304"
+    },
+    "CEMADEN_DOWNLOAD_FORM": {
+      "url": "https://www2.cemaden.gov.br/mapainterativo/download/downhidro.php",
+      "resolved_url": "http://www2.cemaden.gov.br/mapainterativo/download/downhidro.php",
+      "http": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length_header": null,
+      "content_range": null,
+      "bytes_sampled": 11644,
+      "sample_sha256": "c7fbdd5cc758cc99f6473c59fd6e7ae6fc27a8f82ce130114741c869322fe6b7",
+      "zip_magic": null,
+      "form_captcha_detected": true,
+      "email_field_detected": true
+    }
+  },
+  "inmet_zip_sample_quality": {
+    "total_zip_bytes": 90261887,
+    "central_directory_records": 630,
+    "central_directory_bytes": 79518,
+    "central_directory_sha256": "7f21ffae255c4a54f5f58b4230aab8989c7cfc1447b491eaaec61498b25a7f09",
+    "candidate_filename_matches_no_basin_admission": [
+      "INMET_N_PA_A226_BRAGANCA_01-01-2026_A_30-11-2026.CSV",
+      "INMET_SE_MG_A509_MONTE VERDE_01-01-2026_A_30-11-2026.CSV",
+      "INMET_SE_SP_A701_SAO PAULO - MIRANTE_01-01-2026_A_30-11-2026.CSV",
+      "INMET_SE_SP_A706_CAMPOS DO JORDAO_01-01-2026_A_30-11-2026.CSV",
+      "INMET_SE_SP_A728_TAUBATE_01-01-2026_A_30-11-2026.CSV",
+      "INMET_SE_SP_A744_BRAGANCA PAULISTA_01-01-2026_A_30-11-2026.CSV",
+      "INMET_SE_SP_A771_SAO PAULO - INTERLAGOS_01-01-2026_A_30-11-2026.CSV"
+    ],
+    "station_samples": [
+      {
+        "filename": "INMET_SE_MG_A509_MONTE VERDE_01-01-2026_A_30-11-2026.CSV",
+        "sha256": "14dafecd3a1c754c1f0d5f8f03a78f258e5f955b7b586a8404ae73df68936507",
+        "header_metadata": [
+          "REGIAO:;SE",
+          "UF:;MG",
+          "ESTACAO:;MONTE VERDE",
+          "CODIGO (WMO):;A509",
+          "LATITUDE:;-22,86166666",
+          "LONGITUDE:;-46,04333333",
+          "ALTITUDE:;1544,89",
+          "DATA DE FUNDACAO:;19/12/04"
+        ],
+        "header_fields_rain": "PRECIPITAÇÃO TOTAL, HORÁRIO (mm)",
+        "records": 8016,
+        "valid_numeric_nonnegative_nonsentinel_rain_fields": 8014,
+        "sample_rejection_reasons": {
+          "missing_blank_or_null": 2
+        },
+        "missing_or_rejected_rain_fields": 2,
+        "duplicate_date_hour_keys": 0,
+        "expected_UTC_date_hour_keys": 8016,
+        "absent_UTC_date_hour_keys": 0,
+        "unexpected_UTC_date_hour_keys": 0,
+        "complete_UTC_days_24_valid_hours": 332,
+        "first_date_hour": [
+          "2026/01/01",
+          "0000 UTC"
+        ],
+        "last_date_hour": [
+          "2026/11/30",
+          "2300 UTC"
+        ],
+        "license_and_basin_unverified": true
+      },
+      {
+        "filename": "INMET_SE_SP_A744_BRAGANCA PAULISTA_01-01-2026_A_30-11-2026.CSV",
+        "sha256": "504266cd8389f0aafae42ed9081ebdae70c2a7d58dfd5bbf5a65a1b319522d66",
+        "header_metadata": [
+          "REGIAO:;SE",
+          "UF:;SP",
+          "ESTACAO:;BRAGANCA PAULISTA",
+          "CODIGO (WMO):;A744",
+          "LATITUDE:;-22,94916666",
+          "LONGITUDE:;-46,5261111",
+          "ALTITUDE:;891",
+          "DATA DE FUNDACAO:;20/12/17"
+        ],
+        "header_fields_rain": "PRECIPITAÇÃO TOTAL, HORÁRIO (mm)",
+        "records": 8016,
+        "valid_numeric_nonnegative_nonsentinel_rain_fields": 7901,
+        "sample_rejection_reasons": {
+          "missing_blank_or_null": 115
+        },
+        "missing_or_rejected_rain_fields": 115,
+        "duplicate_date_hour_keys": 0,
+        "expected_UTC_date_hour_keys": 8016,
+        "absent_UTC_date_hour_keys": 0,
+        "unexpected_UTC_date_hour_keys": 0,
+        "complete_UTC_days_24_valid_hours": 265,
+        "first_date_hour": [
+          "2026/01/01",
+          "0000 UTC"
+        ],
+        "last_date_hour": [
+          "2026/11/30",
+          "2300 UTC"
+        ],
+        "license_and_basin_unverified": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+reservoir,scope,phase,origin_start,origin_end,target_start,target_end,n
+Jaguari-Jacareí,reservoir_individual,train,2018-01-29,2023-11-24,2018-02-05,2023-12-01,2126
+Jaguari-Jacareí,reservoir_individual,development,2023-12-02,2024-11-23,2023-12-09,2024-11-30,358
+Jaguari-Jacareí,reservoir_individual,calibration,2024-12-01,2025-11-23,2024-12-08,2025-11-30,358
+Jaguari-Jacareí,reservoir_individual,holdout,2025-12-01,2026-11-23,2025-12-08,2026-11-30,358
+Cachoeira,reservoir_individual,train,2018-01-29,2023-11-24,2018-02-05,2023-12-01,2126
+Cachoeira,reservoir_individual,development,2023-12-02,2024-11-23,2023-12-09,2024-11-30,358
+Cachoeira,reservoir_individual,calibration,2024-12-01,2025-11-23,2024-12-08,2025-11-30,358
+Cachoeira,reservoir_individual,holdout,2025-12-01,2026-11-23,2025-12-08,2026-11-30,358
+Atibainha,reservoir_individual,train,2018-01-29,2023-11-24,2018-02-05,2023-12-01,2126
+Atibainha,reservoir_individual,development,2023-12-02,2024-11-23,2023-12-09,2024-11-30,358
+Atibainha,reservoir_individual,calibration,2024-12-01,2025-11-23,2024-12-08,2025-11-30,358
+Atibainha,reservoir_individual,holdout,2025-12-01,2026-11-23,2025-12-08,2026-11-30,358
+Paiva Castro,reservoir_individual,train,2018-01-29,2023-11-24,2018-02-05,2023-12-01,2126
+Paiva Castro,reservoir_individual,development,2023-12-02,2024-11-23,2023-12-09,2024-11-30,358
+Paiva Castro,reservoir_individual,calibration,2024-12-01,2025-11-23,2024-12-08,2025-11-30,358
+Paiva Castro,reservoir_individual,holdout,2025-12-01,2026-11-23,2025-12-08,2026-11-30,358
+Sistema Cantareira,aggregate_separate,train,2018-01-29,2023-11-24,2018-02-05,2023-12-01,2126
+Sistema Cantareira,aggregate_separate,development,2023-12-02,2024-11-23,2023-12-09,2024-11-30,358
+Sistema Cantareira,aggregate_separate,calibration,2024-12-01,2025-11-23,2024-12-08,2025-11-30,358
+Sistema Cantareira,aggregate_separate,holdout,2025-12-01,2026-11-23,2025-12-08,2026-11-30,358

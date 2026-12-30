@@ -1,0 +1,36 @@
+Regressão das verificações MLOps v1.3 executada sobre HTML v1.4
+SHA-256: efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1
+PASS HTMLs identical
+PASS Champion identity and real active version
+PASS Four separately visible eligibility criteria
+PASS Dataset criterion from snapshot
+PASS Minimum days criterion from monitor
+PASS Drift criterion from consecutive real windows
+PASS Technical/operational decision separated
+PASS Detailed real reasons instead of only drift alert
+PASS No action control in eligibility panel
+PASS Four independent metric/partition comparisons
+PASS Actual MAE/RMSE comparison 1
+PASS Actual MAE/RMSE comparison 2
+PASS Actual MAE/RMSE comparison 3
+PASS Actual MAE/RMSE comparison 4
+PASS Candidate metrics preserved
+PASS Candidate details expand and remain legible
+PASS Real monthly drift observations and thresholds
+PASS Actual experiments (runs and partition status)
+PASS Actual model versions retained
+PASS Exact event count and no invented rollback
+PASS Registered rejection reason retained
+PASS Audit helper present in compiled entrypoint
+PASS Exact three-gate conjunction
+PASS Missing snapshot never asserts permission or metrics
+PASS Threshold pass is technical eligibility only
+PASS Nonconsecutive PSI months fail gate
+PASS Inconsistent exported decision cannot authorize
+PASS Unmatched active version prevents metric attribution
+PASS Zero baseline denominator returns unavailable
+PASS MLOps audit scope not silently changed by filter
+PASS Responsive page without viewport overflow
+PASS Four eligibility cards fit mobile width
+PASS No uncaught JS or external requests during QA
+33 verificações MLOps v1.3 aprovadas.

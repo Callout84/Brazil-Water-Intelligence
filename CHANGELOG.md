@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.4 — Predictive Water Intelligence (30/12/2026)
+- Localização pt-BR, gráficos preservados e novas abas reservatórios e meteorologia.
+- EDA descritiva SAR e gate meteorológico explícito, sem séries meteorológicas não homologadas.
+- Candidatos D+7 para 5 séries, avaliação temporal e diagnóstico de incerteza, sem promoção do champion.
+- Workflow manual isolado, testes de falha/recuperação, novas exportações e notebook.
+- Maquete Living Water, fontes históricas, SQLite, Ridge v2 e documentação original preservados.
+- PR e CI, aguardando autorização do autor para integrar.
+
 ## v1.3 — Analytical Intelligence (30/12/2026)
 - Comparações 7/30 dias e 12 meses por data efetivamente observada, diferenças em p.p., hm³ e variação relativa segura.
 - Pontos de atenção históricos, tendência de 30 dias e média sazonal descritiva de anos anteriores.

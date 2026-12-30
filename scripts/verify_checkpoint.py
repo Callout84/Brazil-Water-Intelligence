@@ -13,6 +13,8 @@ for entry in doc['protected_files']:
     # The original v1.2 SQLite cross-runtime test is archived byte-for-byte.
     if entry['path']=='tests/test_water_data.py' and (ROOT/'docs/checkpoints/water_data_test_v1.2.py.txt').exists():
         file=ROOT/'docs/checkpoints/water_data_test_v1.2.py.txt'
+    if entry['path']=='dashboard/build.py' and (ROOT/'docs/checkpoints/dashboard_build_v1.3.py.txt').exists():
+        file=ROOT/'docs/checkpoints/dashboard_build_v1.3.py.txt'
     if not file.exists() and entry['path'].startswith('data/bronze/') and entry['path'].endswith('.html.gz'):
         private_absent.append(entry['path'])
         continue
@@ -28,8 +30,21 @@ if checkpoint.exists():
     app=(ROOT/'dashboard/app.js').read_text()
     scene=app[app.index('function setupScene(){'):app.index('function switchView(')]
     assert hashlib.sha256(scene.encode()).hexdigest()==v12['scene_sha256'], 'Maquete Living Water alterada'
-    assert hashlib.sha256((ROOT/'.github/workflows/validate.yml').read_bytes()).hexdigest()==v12['v13_ci_sha256'], 'CI v1.3 diferente da configuração homologada'
+    assert hashlib.sha256((ROOT/('docs/checkpoints/validate_v1.3.yml' if (ROOT/'docs/checkpoints/validate_v1.3.yml').exists() else '.github/workflows/validate.yml')).read_bytes()).hexdigest()==v12['v13_ci_sha256'], 'CI v1.3 diferente da configuração homologada'
     if 'v13_sqlite_test_sha256' in v12:
         assert hashlib.sha256((ROOT/'tests/test_water_data.py').read_bytes()).hexdigest()==v12['v13_sqlite_test_sha256'], 'Teste SQLite v1.3 diferente do teste homologado'
     print('Maquete Living Water v1.2: SHA-256 preservado; CI original arquivado e CI v1.3 verificável.')
 
+
+checkpoint=ROOT/'docs/checkpoint_v1.3.json'
+if checkpoint.exists():
+    v13=json.loads(checkpoint.read_text())
+    manifest=json.loads((ROOT/v13['source_manifest']).read_text())
+    # Exact original analytic assets, including notebook, SQLite, original metrics, core scripts, SQL and dependencies.
+    protected_prefixes=('data/bronze/','data/silver/','data/gold/','src/','sql/','notebooks/','dashboard/vendor/')
+    for entry in manifest['files']:
+        if entry['path'].startswith(protected_prefixes) or entry['path'] in ('requirements.txt','Dockerfile','compose.yaml','scripts/build_project.py','tests/test_water_data.py','tests/test_mlops.py','tests/test_independent_reconciliation.py'):
+            assert hashlib.sha256((ROOT/entry['path']).read_bytes()).hexdigest()==entry['sha256'], f'Arquivo original alterado: {entry["path"]}'
+    assert hashlib.sha256((ROOT/'dashboard/build.py').read_bytes()).hexdigest()==v13['v14_build_sha256']
+    assert hashlib.sha256((ROOT/'.github/workflows/validate.yml').read_bytes()).hexdigest()==v13['v14_ci_sha256']
+    print('Checkpoint v1.3: todos os ativos analíticos originais presentes e idênticos; build/CI v1.4 verificados.')

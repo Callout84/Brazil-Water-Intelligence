@@ -1,0 +1,47 @@
+PASS notebook cell 1
+{
+  "verified": 43,
+  "excluded_private_source_markup": [
+    "data/bronze/29001_2018-01-01_2026-11-30.html.gz",
+    "data/bronze/29002_2018-01-01_2026-11-30.html.gz",
+    "data/bronze/29003_2018-01-01_2025-12-31.html.gz",
+    "data/bronze/29003_2026-01-01_2026-11-30.html.gz",
+    "data/bronze/29004_2018-01-01_2026-11-30.html.gz"
+  ],
+  "errors": []
+}
+Maquete Living Water v1.2: SHA-256 preservado; CI original arquivado e CI v1.3 verificável.
+Checkpoint v1.3: todos os ativos analíticos originais presentes e idênticos; build/CI v1.4 verificados.
+PASS notebook cell 3
+PASS notebook cell 5
+PASS notebook cell 6
+PASS notebook cell 8
+PASS notebook cell 10
+PASS notebook cell 12
+{
+  "verified": 43,
+  "excluded_private_source_markup": [
+    "data/bronze/29001_2018-01-01_2026-11-30.html.gz",
+    "data/bronze/29002_2018-01-01_2026-11-30.html.gz",
+    "data/bronze/29003_2018-01-01_2025-12-31.html.gz",
+    "data/bronze/29003_2026-01-01_2026-11-30.html.gz",
+    "data/bronze/29004_2018-01-01_2026-11-30.html.gz"
+  ],
+  "errors": []
+}
+Maquete Living Water v1.2: SHA-256 preservado; CI original arquivado e CI v1.3 verificável.
+Checkpoint v1.3: todos os ativos analíticos originais presentes e idênticos; build/CI v1.4 verificados.
+{
+  "status": "verified_frozen_snapshot",
+  "weather_gate": "blocked",
+  "data_sha256": {
+    "observations.csv": "01ee4547a25247482d9259b2aa8aa002bc4b01b01f726efef9b9357a2ca435d3",
+    "water.sqlite": "4988e9fbfca50961d49090b80eaab50dc5685c08af55cc93194ec7b438c058aa",
+    "mlops.json": "c10a645b89c489e265e918bd3e0dc06e9ed64c21274a79b4f68227cae8bb17fc"
+  },
+  "candidate_snapshot_present": true,
+  "champion": "preserved (Ridge v2)",
+  "automatic_promotion": false
+}
+PASS notebook cell 14
+TOTAL 8

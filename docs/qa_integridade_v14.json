@@ -1,0 +1,50 @@
+{
+  "base_commit": "8b9190bc1ff63e9330a1917b8a40d2b129909664",
+  "html_sha256": "efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1",
+  "identical_html": true,
+  "original_payload_and_vendors_byte_identical": true,
+  "scene_byte_identical": true,
+  "immutable_files_checked": 38,
+  "original_sqlite_integrity": "ok",
+  "independent_gold_holdout_comparisons": 1790,
+  "independent_metric_comparisons": 15,
+  "metrics": [
+    {
+      "reservoir": "Jaguari-Jacareí",
+      "n": 358,
+      "mae": 0.77989852,
+      "rmse": 1.12358272,
+      "bias": -0.20498003
+    },
+    {
+      "reservoir": "Cachoeira",
+      "n": 358,
+      "mae": 4.87541903,
+      "rmse": 6.35691559,
+      "bias": -2.95663212
+    },
+    {
+      "reservoir": "Atibainha",
+      "n": 358,
+      "mae": 3.20646753,
+      "rmse": 4.48777519,
+      "bias": 0.03347282
+    },
+    {
+      "reservoir": "Paiva Castro",
+      "n": 358,
+      "mae": 4.85287103,
+      "rmse": 6.763582,
+      "bias": -0.32446116
+    },
+    {
+      "reservoir": "Sistema Cantareira",
+      "n": 358,
+      "mae": 0.91090731,
+      "rmse": 1.41521517,
+      "bias": -0.24490333
+    }
+  ],
+  "all_promotion_blocked": true,
+  "weather_gate_blocked": true
+}

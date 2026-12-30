@@ -1,0 +1,295 @@
+{
+  "html_sha256": "efe7bcd74262304489a38b8d82f0fc88e1a26b1a1c29d5ff5f90bd24dc7cb6c1",
+  "chromium": "131.0.6778.0",
+  "total": 40,
+  "passed": 40,
+  "scope": "Chromium headless; WebGL disabled for focused analytics; full Living Water/WebGL QA separate. Fixture optional payload empty in temp file only.",
+  "checks": [
+    {
+      "name": "Título v1.4 e seis módulos",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Datas nativas ISO e espelho brasileiro",
+      "pass": true,
+      "detail": "01/01/2018 a 30/11/2026"
+    },
+    {
+      "name": "Eixo histórico localizado sem meses ingleses/horários",
+      "pass": true,
+      "detail": [
+        "01/01/2018",
+        "01/01/2020",
+        "01/01/2022",
+        "01/01/2024",
+        "01/01/2026"
+      ]
+    },
+    {
+      "name": "Plotly numérico e modo barra em português",
+      "pass": true,
+      "detail": [
+        "Baixar gráfico como PNG",
+        "Zoom",
+        "Deslocar",
+        "Aproximar",
+        "Afastar",
+        "Ajustar escala",
+        "Restaurar eixos"
+      ]
+    },
+    {
+      "name": "Datas de tabela histórica em DD/MM/AAAA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Vazões com unidade e datas localizadas",
+      "pass": true,
+      "detail": {
+        "type": "date",
+        "tickformat": "%d/%m/%Y",
+        "ticktext": null
+      }
+    },
+    {
+      "name": "Meses do gráfico em português",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Análise individual respeita reservatório e filtro",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Médias históricas individualizadas, nunca zero imputado",
+      "pass": true,
+      "detail": {
+        "UI": [
+          "42,11%",
+          "40,53 hm³",
+          "40,01% a 44,92%"
+        ],
+        "n": 30
+      }
+    },
+    {
+      "name": "Série absoluta em hm³ reconciliada no recorte",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sazonalidade selecionada e ausências preservadas",
+      "pass": true,
+      "detail": {
+        "name": "Volume útil médio observado",
+        "type": "bar",
+        "mode": null,
+        "x": [
+          "Verão (DJF)",
+          "Outono (MAM)",
+          "Inverno (JJA)",
+          "Primavera (SON)"
+        ],
+        "y": [
+          null,
+          null,
+          null,
+          42.11033333333333
+        ],
+        "customdata": [
+          [
+            "—",
+            "0"
+          ],
+          [
+            "—",
+            "0"
+          ],
+          [
+            "—",
+            "0"
+          ],
+          [
+            "42,11%",
+            "30"
+          ]
+        ],
+        "hovertemplate": "%{x}<br>Média: %{customdata[0]}<br>n = %{customdata[1]} dias válidos<extra>Observado</extra>"
+      }
+    },
+    {
+      "name": "Tooltip real em português com percentual e amostra",
+      "pass": true,
+      "detail": "Primavera (SON)Observado : Primavera (SON)Média: 42,11%n = 30 dias válidos"
+    },
+    {
+      "name": "Percentil P10 descreve referência e não limiar operacional",
+      "pass": true,
+      "detail": "Referência descritiva P10: 20,65%\n\nNo período integral do estudo, 328 dias de 3.256 ficaram no percentil 10 inclusivo (volume ≤ referência), em 26 episódios. No recorte selecionado: 0 de 30 dias observados. P10 não é limiar operacional, nem atributo do modelo."
+    },
+    {
+      "name": "Associações hídricas reais e amostra reconciliadas",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Exportação PNG da análise individual",
+      "pass": true,
+      "detail": {
+        "bytes": 36907,
+        "name": "aqua-nexus-individualVolumePlot.png"
+      }
+    },
+    {
+      "name": "Candidato individual não promovido; Ridge v2 preservado",
+      "pass": true,
+      "detail": "Somente experimento · Ridge\n\nHorizonte registrado D+7 · corte 30/11/2026 · promoção bloqueada. Ridge v2 preservado no registro original.\n\nO teste temporal já consultado não é nova evidência independente. Resultados e intervalos abaixo são auditorias retrospectivas, não previsão operacional.\n\nSHA dos dados inalterado em relação ao champion.\nHoldout não é posterior à última observação conhecida; evidência não independente.\nRedução do MAE em desenvolvimento inferior a 5% ou não verificável.\nNão há evidência de superioridade ao incumbent em holdout novo.\nNão há autorização humana explícita para promoção.\nMenos de 365 dias adicionais desde a versão ativa.\nPremissas do experimento"
+    },
+    {
+      "name": "Partições e métricas reais do candidato",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Viés, MAE, RMSE e n da execução experimental",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Reprodução histórica do candidato: alvos e observado separados",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sem projeção futura ou bandas experimentais operacionais",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Cobertura empírica e largura em p.p. corretas",
+      "pass": true,
+      "detail": [
+        "Quantis dos resíduos\t90,0%\t73,5%\t8,050\t358",
+        "Conformal temporal (split)\t90,0%\t74,0%\t8,334\t358"
+      ]
+    },
+    {
+      "name": "Auditoria de incerteza por estação e distribuição",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Exportação PNG da reprodução experimental",
+      "pass": true,
+      "detail": {
+        "bytes": 54901,
+        "name": "aqua-nexus-candidateBacktestPlot.png"
+      }
+    },
+    {
+      "name": "Sistema agregado não inventa associação de vazões",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Filtro fora do teste exclui previsões do gráfico",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Meteorologia bloqueada sem simular chuva",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fontes oficiais e decisões de qualidade renderizadas",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sem inferências ou correlações de precipitação indevidas",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "UTC explicitamente localizado no registro MLOps",
+      "pass": true,
+      "detail": "CHAMPION · VERSÃO ATIVA\nRidge · v2\nAlias champion confirmado no snapshot\nÚLTIMA EXECUÇÃO REGISTRADA\n30/12/2026, 10:36:45 UTC\nSnapshot local · não é atualização ao vivo\nMODELOS REGISTRADOS\n3\nSistema Cantareira · modelos locais"
+    },
+    {
+      "name": "Datas de execução e de promoção formatadas UTC",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "D+7 único e checagem original preservados",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Governança separa hashes, meteorologia e candidatos",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Limitação explícita dos calendários nativos",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Novo painel responsivo 390px: meteorology",
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "doc": 390
+      }
+    },
+    {
+      "name": "Novo painel responsivo 390px: reservoirs",
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "doc": 390
+      }
+    },
+    {
+      "name": "Novo painel responsivo 390px: governance",
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "doc": 390
+      }
+    },
+    {
+      "name": "Sem erros inesperados de JS/console nem rede externa",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "network": [],
+        "unexpected": []
+      }
+    },
+    {
+      "name": "Sem exportação opcional, observado mantido e candidato ausente",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sem exportação meteorológica, indisponibilidade explícita",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sem erros inesperados de JS/console nem rede externa",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "network": [],
+        "unexpected": []
+      }
+    }
+  ]
+}
