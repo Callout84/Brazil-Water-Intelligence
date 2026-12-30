@@ -1,0 +1,5 @@
+PASS Fallback 2D sem WebGL real 
+PASS Fallback mantém KPIs 
+PASS Seleção funcional mesmo sem WebGL 
+PASS Fallback sem exceções/rede; falha WebGL esperada tratada {'errors': [], 'remote': [], 'console': ['THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch', 'THREE.WebGLRenderer: A WebGL contex
+FALLBACK TOTAL 4 / 4

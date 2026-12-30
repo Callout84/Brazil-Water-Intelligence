@@ -1,0 +1,26 @@
+services:
+  trainer:
+    build: .
+    profiles: ["tools"]
+    volumes:
+      - .:/app
+      - aqua_runtime:/app/.runtime
+    command: ["python", "scripts/build_project.py"]
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - .:/app
+      - aqua_runtime:/app/.runtime
+    command: ["uvicorn", "src.api:app", "--host", "0.0.0.0", "--port", "8000"]
+  tracking:
+    build: .
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - .:/app
+      - aqua_runtime:/app/.runtime
+    command: ["mlflow", "server", "--host", "0.0.0.0", "--port", "5000", "--backend-store-uri", "sqlite:////app/.runtime/mlops/tracking.sqlite", "--default-artifact-root", "/app/.runtime/mlops/artifacts"]
+volumes:
+  aqua_runtime:

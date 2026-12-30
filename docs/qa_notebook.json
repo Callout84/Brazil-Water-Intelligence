@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "executed_at_utc": "2026-12-30T10:45:04.268653+00:00",
+  "environment": "Fresh public-style source copy, in-process IPython cell execution; Jupyter ZMQ/IPC unavailable in sandbox; not remote Colab",
+  "cells": [
+    {
+      "cell": 1,
+      "execution_count": 1,
+      "text_tail": "Projeto localizado: project\n\n"
+    },
+    {
+      "cell": 3,
+      "execution_count": 2,
+      "text_tail": "Ambiente local: dependências instaladas previamente.\n\n"
+    },
+    {
+      "cell": 5,
+      "execution_count": 3,
+      "text_tail": "Out[3]: CompletedProcess(args=['<virtualenv>/bin/python', 'scripts/build_project.py'], returncode=0)\n\n"
+    },
+    {
+      "cell": 7,
+      "execution_count": 4,
+      "text_tail": "                       inicio        fim  registros  volume_nulo\nreservoir                                                       \nAtibainha          2018-01-01 2026-11-30       3256            0\nCachoeira          2018-01-01 2026-11-30       3256            0\nJaguari-Jacareí    2018-01-01 2026-11-30       3256            0\nPaiva Castro       2018-01-01 2026-11-30       3256            0\nSistema Cantareira 2018-01-01 2026-11-30       3256            0\n                     count    mean     std     min     25%     50%     75%     max\nreservoir                                                                         \nAtibainha           3256.0  31.386  11.078  15.570  23.790  29.340  35.865  75.440\nCachoeira           3256.0  37.529  12.869   7.440  29.140  36.120  44.370  73.570\nJaguari-Jacareí     3256.0  51.942  18.031  16.790  39.460  48.470  61.912  94.110\nPaiva Castro        3256.0  28.935   8.807   8.670  21.160  29.330  36.100  81.620\nSistema Cantareira  3256.0  48.725  15.089  19.258  38.299  45.927  57.720  85.898\n\n"
+    },
+    {
+      "cell": 8,
+      "execution_count": 5,
+      "text_tail": "\n"
+    },
+    {
+      "cell": 10,
+      "execution_count": 6,
+      "text_tail": " type                name\ntable        dim_calendar\ntable       dim_reservoir\ntable   fact_observations\ntable    source_snapshots\n view      v_daily_change\n view v_gold_observations\n view           v_monthly\n view     v_system_volume\n\n"
+    },
+    {
+      "cell": 12,
+      "execution_count": 7,
+      "text_tail": "Status: executed_local\nModelo ativo: ridge\n        model       phase      mae     rmse   n\n persistencia development 1.116914 1.375542 358\n        ridge development 0.648349 0.919130 358\nrandom_forest development 0.957339 1.486546 358\n persistencia     holdout 1.311030 1.886853 358\n        ridge     holdout 0.916357 1.415480 358\nVersões: 3\n\n"
+    },
+    {
+      "cell": 14,
+      "execution_count": 8,
+      "text_tail": "Dashboard estático: True\n\n"
+    }
+  ],
+  "analytical_files": {
+    "data/gold/observations.csv": {
+      "match": true,
+      "sha256": "01ee4547a25247482d9259b2aa8aa002bc4b01b01f726efef9b9357a2ca435d3"
+    },
+    "data/gold/monthly.csv": {
+      "match": true,
+      "sha256": "fd63f741a2e6af0d54709f36d6f33b0f94cbd9296b34ac8d613200e301afdbee"
+    },
+    "data/gold/water.sqlite": {
+      "match": true,
+      "sha256": "4988e9fbfca50961d49090b80eaab50dc5685c08af55cc93194ec7b438c058aa"
+    }
+  },
+  "model_metrics_and_forecast_reconciled": true,
+  "dashboard_generated": true
+}

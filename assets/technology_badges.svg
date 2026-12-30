@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="86" viewBox="0 0 780 86" role="img" aria-label="Tecnologias utilizadas">
+<g font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#fff">
+<rect x="5" y="4" width="146" height="33" rx="6" fill="#3673a9"/><text text-anchor="middle" x="78" y="25">Python 3.12</text>
+<rect x="161" y="4" width="146" height="33" rx="6" fill="#156f8f"/><text text-anchor="middle" x="234" y="25">SQLite</text>
+<rect x="317" y="4" width="146" height="33" rx="6" fill="#5751a4"/><text text-anchor="middle" x="390" y="25">Pandas</text>
+<rect x="473" y="4" width="146" height="33" rx="6" fill="#bf701e"/><text text-anchor="middle" x="546" y="25">Scikit-learn</text>
+<rect x="629" y="4" width="146" height="33" rx="6" fill="#22678f"/><text text-anchor="middle" x="702" y="25">MLflow</text>
+<rect x="5" y="46" width="146" height="33" rx="6" fill="#087e74"/><text text-anchor="middle" x="78" y="67">FastAPI</text>
+<rect x="161" y="46" width="146" height="33" rx="6" fill="#334155"/><text text-anchor="middle" x="234" y="67">Three.js</text>
+<rect x="317" y="46" width="146" height="33" rx="6" fill="#8156a8"/><text text-anchor="middle" x="390" y="67">Plotly</text>
+<rect x="473" y="46" width="146" height="33" rx="6" fill="#2578ac"/><text text-anchor="middle" x="546" y="67">Docker</text>
+<rect x="629" y="46" width="146" height="33" rx="6" fill="#447c58"/><text text-anchor="middle" x="702" y="67">Pytest</text>
+</g></svg>

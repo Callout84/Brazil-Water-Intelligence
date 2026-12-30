@@ -1,0 +1,1868 @@
+{
+  "capacity_reconciliation_flag_count": 226,
+  "capacity_reconciliation_flags": [
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2018-01-12",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.010380220236861248,
+      "capacity_hm3": 96.26,
+      "date": "2018-01-30",
+      "reservoir_id": "29003",
+      "volume_hm3": 43.23,
+      "volume_pct": 44.92
+    },
+    {
+      "absolute_pct_diff": 0.011915645127785979,
+      "capacity_hm3": 96.26,
+      "date": "2018-02-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 44.22,
+      "volume_pct": 45.95
+    },
+    {
+      "absolute_pct_diff": 0.010380220236861248,
+      "capacity_hm3": 96.26,
+      "date": "2018-02-05",
+      "reservoir_id": "29003",
+      "volume_hm3": 43.23,
+      "volume_pct": 44.92
+    },
+    {
+      "absolute_pct_diff": 0.0117390400997337,
+      "capacity_hm3": 96.26,
+      "date": "2018-02-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 48.6,
+      "volume_pct": 50.5
+    },
+    {
+      "absolute_pct_diff": 0.013708705589031922,
+      "capacity_hm3": 96.26,
+      "date": "2018-02-23",
+      "reservoir_id": "29003",
+      "volume_hm3": 52.41,
+      "volume_pct": 54.46
+    },
+    {
+      "absolute_pct_diff": 0.013708705589031922,
+      "capacity_hm3": 96.26,
+      "date": "2018-02-24",
+      "reservoir_id": "29003",
+      "volume_hm3": 52.41,
+      "volume_pct": 54.46
+    },
+    {
+      "absolute_pct_diff": 0.013411593600672234,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 58.08,
+      "volume_pct": 60.35
+    },
+    {
+      "absolute_pct_diff": 0.010812383129028547,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-07",
+      "reservoir_id": "29003",
+      "volume_hm3": 56.86,
+      "volume_pct": 59.08
+    },
+    {
+      "absolute_pct_diff": 0.010812383129028547,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-10",
+      "reservoir_id": "29003",
+      "volume_hm3": 56.86,
+      "volume_pct": 59.08
+    },
+    {
+      "absolute_pct_diff": 0.013411593600672234,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-11",
+      "reservoir_id": "29003",
+      "volume_hm3": 58.08,
+      "volume_pct": 60.35
+    },
+    {
+      "absolute_pct_diff": 0.010338666112616579,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 66.91,
+      "volume_pct": 69.52
+    },
+    {
+      "absolute_pct_diff": 0.014620818616251086,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-23",
+      "reservoir_id": "29003",
+      "volume_hm3": 71.69,
+      "volume_pct": 74.49
+    },
+    {
+      "absolute_pct_diff": 0.011346353625597771,
+      "capacity_hm3": 96.26,
+      "date": "2018-03-31",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.23,
+      "volume_pct": 72.97
+    },
+    {
+      "absolute_pct_diff": 0.013473924787035685,
+      "capacity_hm3": 96.26,
+      "date": "2018-04-12",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.69,
+      "volume_pct": 73.45
+    },
+    {
+      "absolute_pct_diff": 0.014620818616251086,
+      "capacity_hm3": 96.26,
+      "date": "2018-04-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 71.69,
+      "volume_pct": 74.49
+    },
+    {
+      "absolute_pct_diff": 0.013187201329728282,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-01",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.44,
+      "volume_pct": 73.19
+    },
+    {
+      "absolute_pct_diff": 0.013187201329728282,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-02",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.44,
+      "volume_pct": 73.19
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-05-13",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.011346353625597771,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.23,
+      "volume_pct": 72.97
+    },
+    {
+      "absolute_pct_diff": 0.013187201329728282,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-17",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.44,
+      "volume_pct": 73.19
+    },
+    {
+      "absolute_pct_diff": 0.013187201329728282,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 70.44,
+      "volume_pct": 73.19
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-05-20",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-05-21",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01175358404321969,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-22",
+      "reservoir_id": "29003",
+      "volume_hm3": 69.19,
+      "volume_pct": 71.89
+    },
+    {
+      "absolute_pct_diff": 0.013714938707664714,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-29",
+      "reservoir_id": "29003",
+      "volume_hm3": 68.11,
+      "volume_pct": 70.77
+    },
+    {
+      "absolute_pct_diff": 0.013511323498860861,
+      "capacity_hm3": 96.26,
+      "date": "2018-05-31",
+      "reservoir_id": "29003",
+      "volume_hm3": 68.63,
+      "volume_pct": 71.31
+    },
+    {
+      "absolute_pct_diff": 0.014620818616251086,
+      "capacity_hm3": 96.26,
+      "date": "2018-06-05",
+      "reservoir_id": "29003",
+      "volume_hm3": 71.69,
+      "volume_pct": 74.49
+    },
+    {
+      "absolute_pct_diff": 0.012154581342201709,
+      "capacity_hm3": 96.26,
+      "date": "2018-06-24",
+      "reservoir_id": "29003",
+      "volume_hm3": 52.45,
+      "volume_pct": 54.5
+    },
+    {
+      "absolute_pct_diff": 0.012784126324540068,
+      "capacity_hm3": 96.26,
+      "date": "2018-06-26",
+      "reservoir_id": "29003",
+      "volume_hm3": 49.86,
+      "volume_pct": 51.81
+    },
+    {
+      "absolute_pct_diff": 0.012146270517355617,
+      "capacity_hm3": 96.26,
+      "date": "2018-06-28",
+      "reservoir_id": "29003",
+      "volume_hm3": 47.56,
+      "volume_pct": 49.42
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-07-29",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-08-02",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2018-08-03",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2018-08-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2018-08-08",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2018-08-09",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2018-08-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2018-08-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-08-28",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07260183968462286,
+      "capacity_hm3": 7.61,
+      "date": "2018-09-13",
+      "reservoir_id": "29004",
+      "volume_hm3": 2.65,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.012158736754621202,
+      "capacity_hm3": 96.26,
+      "date": "2018-09-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 30.83,
+      "volume_pct": 32.04
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2018-09-22",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.011992520257638972,
+      "capacity_hm3": 96.26,
+      "date": "2018-09-23",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.29,
+      "volume_pct": 30.44
+    },
+    {
+      "absolute_pct_diff": 0.011992520257638972,
+      "capacity_hm3": 96.26,
+      "date": "2018-09-25",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.29,
+      "volume_pct": 30.44
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-10-05",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2018-10-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-10-22",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-11-17",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2018-11-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.011768127986705679,
+      "capacity_hm3": 96.26,
+      "date": "2018-12-03",
+      "reservoir_id": "29003",
+      "volume_hm3": 41.65,
+      "volume_pct": 43.28
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2018-12-03",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2018-12-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2019-01-02",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2019-02-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2019-02-28",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-03-14",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2019-03-19",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-04-14",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-04-30",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-05-07",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-05-08",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-05-24",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2019-06-03",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.011074174111783464,
+      "capacity_hm3": 96.26,
+      "date": "2019-06-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 42.44,
+      "volume_pct": 44.1
+    },
+    {
+      "absolute_pct_diff": 0.010380220236861248,
+      "capacity_hm3": 96.26,
+      "date": "2019-06-06",
+      "reservoir_id": "29003",
+      "volume_hm3": 43.23,
+      "volume_pct": 44.92
+    },
+    {
+      "absolute_pct_diff": 0.011915645127785979,
+      "capacity_hm3": 96.26,
+      "date": "2019-06-10",
+      "reservoir_id": "29003",
+      "volume_hm3": 44.22,
+      "volume_pct": 45.95
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-07-03",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.08333771353482433,
+      "capacity_hm3": 7.61,
+      "date": "2019-07-05",
+      "reservoir_id": "29004",
+      "volume_hm3": 4.86,
+      "volume_pct": 63.78
+    },
+    {
+      "absolute_pct_diff": 0.0117390400997337,
+      "capacity_hm3": 96.26,
+      "date": "2019-07-09",
+      "reservoir_id": "29003",
+      "volume_hm3": 48.6,
+      "volume_pct": 50.5
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-07-12",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.011915645127785979,
+      "capacity_hm3": 96.26,
+      "date": "2019-07-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 44.22,
+      "volume_pct": 45.95
+    },
+    {
+      "absolute_pct_diff": 0.010259713276539628,
+      "capacity_hm3": 96.26,
+      "date": "2019-07-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 44.52,
+      "volume_pct": 46.26
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-07-22",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07116951379763492,
+      "capacity_hm3": 7.61,
+      "date": "2019-07-29",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.92,
+      "volume_pct": 51.44
+    },
+    {
+      "absolute_pct_diff": 0.010656555163102155,
+      "capacity_hm3": 96.26,
+      "date": "2019-08-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 49.4,
+      "volume_pct": 51.33
+    },
+    {
+      "absolute_pct_diff": 0.010656555163102155,
+      "capacity_hm3": 96.26,
+      "date": "2019-08-05",
+      "reservoir_id": "29003",
+      "volume_hm3": 49.4,
+      "volume_pct": 51.33
+    },
+    {
+      "absolute_pct_diff": 0.011165593185126,
+      "capacity_hm3": 96.26,
+      "date": "2019-08-12",
+      "reservoir_id": "29003",
+      "volume_hm3": 48.1,
+      "volume_pct": 49.98
+    },
+    {
+      "absolute_pct_diff": 0.012821525036365244,
+      "capacity_hm3": 96.26,
+      "date": "2019-08-14",
+      "reservoir_id": "29003",
+      "volume_hm3": 47.8,
+      "volume_pct": 49.67
+    },
+    {
+      "absolute_pct_diff": 0.012821525036365244,
+      "capacity_hm3": 96.26,
+      "date": "2019-08-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 47.8,
+      "volume_pct": 49.67
+    },
+    {
+      "absolute_pct_diff": 0.010592146270518299,
+      "capacity_hm3": 96.26,
+      "date": "2019-08-17",
+      "reservoir_id": "29003",
+      "volume_hm3": 47.6,
+      "volume_pct": 49.46
+    },
+    {
+      "absolute_pct_diff": 0.07274638633376895,
+      "capacity_hm3": 7.61,
+      "date": "2019-08-20",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.22,
+      "volume_pct": 42.24
+    },
+    {
+      "absolute_pct_diff": 0.010916268439643773,
+      "capacity_hm3": 96.26,
+      "date": "2019-09-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 45.79,
+      "volume_pct": 47.58
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-10-10",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01072304176189931,
+      "capacity_hm3": 96.26,
+      "date": "2019-10-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 40.39,
+      "volume_pct": 41.97
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-11-08",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010806150010395754,
+      "capacity_hm3": 96.26,
+      "date": "2019-11-09",
+      "reservoir_id": "29003",
+      "volume_hm3": 41.16,
+      "volume_pct": 42.77
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-11-15",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.011915645127785979,
+      "capacity_hm3": 96.26,
+      "date": "2019-11-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 44.22,
+      "volume_pct": 45.95
+    },
+    {
+      "absolute_pct_diff": 0.011074174111783464,
+      "capacity_hm3": 96.26,
+      "date": "2019-11-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 42.44,
+      "volume_pct": 44.1
+    },
+    {
+      "absolute_pct_diff": 0.01072304176189931,
+      "capacity_hm3": 96.26,
+      "date": "2019-11-21",
+      "reservoir_id": "29003",
+      "volume_hm3": 40.39,
+      "volume_pct": 41.97
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-11-21",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2019-12-07",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-12-18",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2019-12-24",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07287779237844916,
+      "capacity_hm3": 7.61,
+      "date": "2020-01-03",
+      "reservoir_id": "29004",
+      "volume_hm3": 4.43,
+      "volume_pct": 58.14
+    },
+    {
+      "absolute_pct_diff": 0.011130272179514122,
+      "capacity_hm3": 96.26,
+      "date": "2020-01-14",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.35,
+      "volume_pct": 40.89
+    },
+    {
+      "absolute_pct_diff": 0.01151049241636315,
+      "capacity_hm3": 96.26,
+      "date": "2020-01-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 34.45,
+      "volume_pct": 35.8
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-02-03",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2020-02-05",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.07645203679368251,
+      "capacity_hm3": 7.61,
+      "date": "2020-02-12",
+      "reservoir_id": "29004",
+      "volume_hm3": 5.38,
+      "volume_pct": 70.62
+    },
+    {
+      "absolute_pct_diff": 0.011074174111783464,
+      "capacity_hm3": 96.26,
+      "date": "2020-02-21",
+      "reservoir_id": "29003",
+      "volume_hm3": 42.44,
+      "volume_pct": 44.1
+    },
+    {
+      "absolute_pct_diff": 0.01180344899231045,
+      "capacity_hm3": 96.26,
+      "date": "2020-03-01",
+      "reservoir_id": "29003",
+      "volume_hm3": 50.4,
+      "volume_pct": 52.37
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-03-03",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.011479326823192082,
+      "capacity_hm3": 96.26,
+      "date": "2020-03-20",
+      "reservoir_id": "29003",
+      "volume_hm3": 52.21,
+      "volume_pct": 54.25
+    },
+    {
+      "absolute_pct_diff": 0.010916268439643773,
+      "capacity_hm3": 96.26,
+      "date": "2020-03-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 45.79,
+      "volume_pct": 47.58
+    },
+    {
+      "absolute_pct_diff": 0.011074174111783464,
+      "capacity_hm3": 96.26,
+      "date": "2020-03-30",
+      "reservoir_id": "29003",
+      "volume_hm3": 42.44,
+      "volume_pct": 44.1
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-04-12",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-04-13",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2020-04-14",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.012268855183883431,
+      "capacity_hm3": 96.26,
+      "date": "2020-05-06",
+      "reservoir_id": "29003",
+      "volume_hm3": 35.46,
+      "volume_pct": 36.85
+    },
+    {
+      "absolute_pct_diff": 0.010733430292958701,
+      "capacity_hm3": 96.26,
+      "date": "2020-05-12",
+      "reservoir_id": "29003",
+      "volume_hm3": 34.47,
+      "volume_pct": 35.82
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2020-05-26",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2020-05-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2020-06-06",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-06-15",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-06-23",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2020-06-24",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2020-07-20",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-07-29",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-08-01",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-08-28",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-09-07",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-09-15",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2020-09-19",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2020-09-20",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2020-09-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2020-10-26",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01040099729898003,
+      "capacity_hm3": 96.26,
+      "date": "2020-10-28",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.39,
+      "volume_pct": 32.62
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2020-11-02",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2020-11-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.012158736754621202,
+      "capacity_hm3": 96.26,
+      "date": "2020-11-23",
+      "reservoir_id": "29003",
+      "volume_hm3": 30.83,
+      "volume_pct": 32.04
+    },
+    {
+      "absolute_pct_diff": 0.005679421810803831,
+      "capacity_hm3": 808.04,
+      "date": "2020-12-07",
+      "reservoir_id": "29001",
+      "volume_hm3": 252.72,
+      "volume_pct": 31.27
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2020-12-10",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2020-12-21",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2021-01-09",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2021-01-11",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-01-25",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2021-02-14",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-02-19",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-02-20",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2021-02-24",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-03-01",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.01151049241636315,
+      "capacity_hm3": 96.26,
+      "date": "2021-03-11",
+      "reservoir_id": "29003",
+      "volume_hm3": 34.45,
+      "volume_pct": 35.8
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2021-04-01",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-04-03",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-04-13",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-04-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-04-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.07509855453350411,
+      "capacity_hm3": 7.61,
+      "date": "2021-04-26",
+      "reservoir_id": "29004",
+      "volume_hm3": 2.81,
+      "volume_pct": 36.85
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-05-24",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2021-06-01",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2021-06-06",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-06-29",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-06-30",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2021-07-12",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-07-21",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.012158736754621202,
+      "capacity_hm3": 96.26,
+      "date": "2021-07-25",
+      "reservoir_id": "29003",
+      "volume_hm3": 30.83,
+      "volume_pct": 32.04
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2021-07-26",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2021-07-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2021-08-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-08-20",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-08-21",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-08-23",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2021-08-31",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-09-05",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2021-09-06",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-09-11",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2021-09-17",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-09-23",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2021-10-08",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-01-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.07116951379763492,
+      "capacity_hm3": 7.61,
+      "date": "2022-02-02",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.92,
+      "volume_pct": 51.44
+    },
+    {
+      "absolute_pct_diff": 0.005631899410921903,
+      "capacity_hm3": 808.04,
+      "date": "2022-02-08",
+      "reservoir_id": "29001",
+      "volume_hm3": 325.12,
+      "volume_pct": 40.23
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2022-02-20",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2022-02-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-02",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-04",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-05",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-13",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-30",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2022-03-31",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2022-04-06",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-06-08",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-06-10",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2022-06-14",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.005631899410921903,
+      "capacity_hm3": 808.04,
+      "date": "2022-07-22",
+      "reservoir_id": "29001",
+      "volume_hm3": 325.12,
+      "volume_pct": 40.23
+    },
+    {
+      "absolute_pct_diff": 0.005623979010948688,
+      "capacity_hm3": 808.04,
+      "date": "2022-09-30",
+      "reservoir_id": "29001",
+      "volume_hm3": 269.85,
+      "volume_pct": 33.39
+    },
+    {
+      "absolute_pct_diff": 0.010569291502182665,
+      "capacity_hm3": 96.26,
+      "date": "2022-12-11",
+      "reservoir_id": "29003",
+      "volume_hm3": 22.12,
+      "volume_pct": 22.99
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2023-02-27",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2023-03-03",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2023-03-07",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2023-04-12",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2023-04-13",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2023-05-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2023-06-01",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2023-06-03",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010569291502182665,
+      "capacity_hm3": 96.26,
+      "date": "2023-09-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 22.12,
+      "volume_pct": 22.99
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2023-10-10",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2023-12-01",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2023-12-03",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2024-01-22",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010642011219616165,
+      "capacity_hm3": 96.26,
+      "date": "2024-02-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 28.81,
+      "volume_pct": 29.94
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2024-02-16",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010309578225637495,
+      "capacity_hm3": 96.26,
+      "date": "2024-07-17",
+      "reservoir_id": "29003",
+      "volume_hm3": 25.73,
+      "volume_pct": 26.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2024-12-31",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2026-02-11",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.01075212964887129,
+      "capacity_hm3": 96.26,
+      "date": "2026-02-23",
+      "reservoir_id": "29003",
+      "volume_hm3": 33.44,
+      "volume_pct": 34.75
+    },
+    {
+      "absolute_pct_diff": 0.011915645127785979,
+      "capacity_hm3": 96.26,
+      "date": "2026-03-13",
+      "reservoir_id": "29003",
+      "volume_hm3": 44.22,
+      "volume_pct": 45.95
+    },
+    {
+      "absolute_pct_diff": 0.005631899410921903,
+      "capacity_hm3": 808.04,
+      "date": "2026-03-20",
+      "reservoir_id": "29001",
+      "volume_hm3": 325.12,
+      "volume_pct": 40.23
+    },
+    {
+      "absolute_pct_diff": 0.012821525036365244,
+      "capacity_hm3": 96.26,
+      "date": "2026-03-23",
+      "reservoir_id": "29003",
+      "volume_hm3": 47.8,
+      "volume_pct": 49.67
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2026-03-25",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.012304379038056368,
+      "capacity_hm3": 69.65,
+      "date": "2026-04-13",
+      "reservoir_id": "29002",
+      "volume_hm3": 45.25,
+      "volume_pct": 64.98
+    },
+    {
+      "absolute_pct_diff": 0.07183968462549117,
+      "capacity_hm3": 7.61,
+      "date": "2026-07-23",
+      "reservoir_id": "29004",
+      "volume_hm3": 1.72,
+      "volume_pct": 22.53
+    },
+    {
+      "absolute_pct_diff": 0.07165571616293676,
+      "capacity_hm3": 7.61,
+      "date": "2026-09-16",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.07,
+      "volume_pct": 40.27
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2026-09-18",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010725119468105504,
+      "capacity_hm3": 96.26,
+      "date": "2026-09-21",
+      "reservoir_id": "29003",
+      "volume_hm3": 29.58,
+      "volume_pct": 30.74
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2026-09-24",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.010891335965098392,
+      "capacity_hm3": 96.26,
+      "date": "2026-09-25",
+      "reservoir_id": "29003",
+      "volume_hm3": 31.12,
+      "volume_pct": 32.34
+    },
+    {
+      "absolute_pct_diff": 0.07494086727989213,
+      "capacity_hm3": 7.61,
+      "date": "2026-10-19",
+      "reservoir_id": "29004",
+      "volume_hm3": 2.88,
+      "volume_pct": 37.77
+    },
+    {
+      "absolute_pct_diff": 0.07181340341655584,
+      "capacity_hm3": 7.61,
+      "date": "2026-11-10",
+      "reservoir_id": "29004",
+      "volume_hm3": 3.0,
+      "volume_pct": 39.35
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2026-11-15",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.010538125908993834,
+      "capacity_hm3": 96.26,
+      "date": "2026-11-25",
+      "reservoir_id": "29003",
+      "volume_hm3": 39.88,
+      "volume_pct": 41.44
+    },
+    {
+      "absolute_pct_diff": 0.011074174111783464,
+      "capacity_hm3": 96.26,
+      "date": "2026-11-28",
+      "reservoir_id": "29003",
+      "volume_hm3": 42.44,
+      "volume_pct": 44.1
+    },
+    {
+      "absolute_pct_diff": 0.010380220236861248,
+      "capacity_hm3": 96.26,
+      "date": "2026-11-29",
+      "reservoir_id": "29003",
+      "volume_hm3": 43.23,
+      "volume_pct": 44.92
+    }
+  ],
+  "derived_system_rows": 3256,
+  "duplicate_rows_removed": 0,
+  "excluded_out_of_range": 5,
+  "gold_rows": 16280,
+  "max_abs_reported_vs_hm3_pct_diff": 0.08333771353482433,
+  "missing_volume_dates_by_reservoir": {
+    "29001": [],
+    "29002": [],
+    "29003": [],
+    "29004": []
+  },
+  "null_counts": {
+    "afluencia_m3s": 0,
+    "cota_m": 0,
+    "defluencia_m3s": 0,
+    "volume_hm3": 0,
+    "volume_pct": 0
+  },
+  "out_of_range_rows": [
+    {
+      "date": "2026-12-01",
+      "reservoir_id": "29001",
+      "snapshot_id": "29001_2018-01-01_2026-11-30",
+      "source_row": 3257
+    },
+    {
+      "date": "2026-12-01",
+      "reservoir_id": "29002",
+      "snapshot_id": "29002_2018-01-01_2026-11-30",
+      "source_row": 3257
+    },
+    {
+      "date": "2026-12-01",
+      "reservoir_id": "29004",
+      "snapshot_id": "29004_2018-01-01_2026-11-30",
+      "source_row": 3257
+    },
+    {
+      "date": "2026-01-01",
+      "reservoir_id": "29003",
+      "snapshot_id": "29003_2018-01-01_2025-12-31",
+      "source_row": 2923
+    },
+    {
+      "date": "2026-12-01",
+      "reservoir_id": "29003",
+      "snapshot_id": "29003_2026-01-01_2026-11-30",
+      "source_row": 335
+    }
+  ],
+  "silver_rows": 13024,
+  "source_rows": 13029,
+  "system_dates_missing": [],
+  "volume_pct_max": 94.11,
+  "volume_pct_min": 7.44
+}

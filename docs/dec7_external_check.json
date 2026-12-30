@@ -1,0 +1,86 @@
+{
+  "target_date": "2026-12-07",
+  "purpose": "External post-cutoff holdout spot check; never incorporated into training dataset, Gold, or model promotion",
+  "source": "ANA SAR",
+  "capacity_hm3": 981.56,
+  "components": [
+    {
+      "code": "29001",
+      "url": "https://www.ana.gov.br/sar0/MedicaoCantareira?dropDownListReservatorios=29001&dataInicial=07%2F12%2F2026&dataFinal=07%2F12%2F2026",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-30T10:37:57.168234+00:00",
+      "raw_sha256": "2cdfc0b96fcb6ad37a6f8aaff01abd1756fdc2e299220613550dabd5682d1788",
+      "total_returned_rows": 2,
+      "row": {
+        "reservoir_id_raw": "29001",
+        "reservoir_raw": "JAGUARI-JACAREÍ",
+        "cota_raw": "837,91",
+        "volume_hm3_raw": "529,09",
+        "volume_pct_raw": "65,48",
+        "afluencia_raw": "72,68",
+        "defluencia_raw": "0,25",
+        "date_raw": "07/12/2026",
+        "source_row": 1
+      }
+    },
+    {
+      "code": "29002",
+      "url": "https://www.ana.gov.br/sar0/MedicaoCantareira?dropDownListReservatorios=29002&dataInicial=07%2F12%2F2026&dataFinal=07%2F12%2F2026",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-30T10:37:57.243606+00:00",
+      "raw_sha256": "f130286b9bfd1d86de187542f6fa15b2738c34329b229fea07d0e4f9e30342cf",
+      "total_returned_rows": 2,
+      "row": {
+        "reservoir_id_raw": "29002",
+        "reservoir_raw": "CACHOEIRA",
+        "cota_raw": "819,63",
+        "volume_hm3_raw": "50,92",
+        "volume_pct_raw": "73,11",
+        "afluencia_raw": "20,64",
+        "defluencia_raw": "0,13",
+        "date_raw": "07/12/2026",
+        "source_row": 1
+      }
+    },
+    {
+      "code": "29003",
+      "url": "https://www.ana.gov.br/sar0/MedicaoCantareira?dropDownListReservatorios=29003&dataInicial=07%2F12%2F2026&dataFinal=07%2F12%2F2026",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-30T10:37:57.255548+00:00",
+      "raw_sha256": "ed424033fffb9c6ad382051b234a070547d9559758452ec98657a57d380cce49",
+      "total_returned_rows": 2,
+      "row": {
+        "reservoir_id_raw": "29003",
+        "reservoir_raw": "ATIBAINHA",
+        "cota_raw": "784,62",
+        "volume_hm3_raw": "52,21",
+        "volume_pct_raw": "54,25",
+        "afluencia_raw": "22,66",
+        "defluencia_raw": "0,12",
+        "date_raw": "07/12/2026",
+        "source_row": 1
+      }
+    },
+    {
+      "code": "29004",
+      "url": "https://www.ana.gov.br/sar0/MedicaoCantareira?dropDownListReservatorios=29004&dataInicial=07%2F12%2F2026&dataFinal=07%2F12%2F2026",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-30T10:37:55.996364+00:00",
+      "raw_sha256": "9e9e232864b52e821d2d33c3c4076d2de86a963f4dbc9ec252326fa69076efb6",
+      "total_returned_rows": 2,
+      "row": {
+        "reservoir_id_raw": "29004",
+        "reservoir_raw": "PAIVA CASTRO",
+        "cota_raw": "744,37",
+        "volume_hm3_raw": "2,26",
+        "volume_pct_raw": "29,65",
+        "afluencia_raw": "12,50",
+        "defluencia_raw": "0,10",
+        "date_raw": "07/12/2026",
+        "source_row": 1
+      }
+    }
+  ],
+  "system_volume_pct": 64.63996087860141,
+  "system_volume_hm3": 634.48
+}

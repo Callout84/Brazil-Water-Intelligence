@@ -1,0 +1,247 @@
+{
+  "checkpoint": "AQUA NEXUS v1.0",
+  "original_zip_sha256": "42ad849a1264e766c4add06c33d119fbd43810b7b88b8f5fe1e69df5165679e5",
+  "original_index_sha256": "b32b69ac15b2599e929af62d28fabeac2f171c6afa79319224df45b4531279e8",
+  "protected_files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 551,
+      "sha256": "3c1c35cf432d406812b669a52085d94d59f02a67d6ae6a19cc06cfe1b677bf21"
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 287,
+      "sha256": "14176c8481999b3fc35878f8989257460d690352984b4eaac33b0031b1a1d3f7"
+    },
+    {
+      "path": "compose.yaml",
+      "bytes": 735,
+      "sha256": "986a5722b3bea05693f797e44ada3bbed91d64e97373fc2239f688466872ce1d"
+    },
+    {
+      "path": "dashboard/build.py",
+      "bytes": 2246,
+      "sha256": "00c3c7f57520b9c590934192e91fccd5434e30aee53e7b9df0673864805f92f3"
+    },
+    {
+      "path": "dashboard/vendor/PLOTLY-LICENSE.txt",
+      "bytes": 1152,
+      "sha256": "b7ef7e29474b00f7a604a103c599f787fa5a823a85262f179fc930a9fe457641"
+    },
+    {
+      "path": "dashboard/vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+    },
+    {
+      "path": "dashboard/vendor/plotly.min.js",
+      "bytes": 3620780,
+      "sha256": "3baddf12a4f47ac22f006078f95c38b21abd53d1511b80e600a60cf0c52bab6e"
+    },
+    {
+      "path": "dashboard/vendor/three.min.js",
+      "bytes": 669884,
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "path": "data/bronze/29001_2018-01-01_2026-11-30.csv",
+      "bytes": 258068,
+      "sha256": "e61fd143978903710435633cf87ec42ca8e3d5b4754fb27f6c00d7ccf3fb5c1c"
+    },
+    {
+      "path": "data/bronze/29001_2018-01-01_2026-11-30.html.gz",
+      "bytes": 69530,
+      "sha256": "1ca632b115451d7aafa9dd1702d0210ea6167cdde18cea103c51e7c996a85269"
+    },
+    {
+      "path": "data/bronze/29002_2018-01-01_2026-11-30.csv",
+      "bytes": 230449,
+      "sha256": "c8d7e97d4c4198d4f0ff32478a2118ad1e019866ce9def74badf381351af3c78"
+    },
+    {
+      "path": "data/bronze/29002_2018-01-01_2026-11-30.html.gz",
+      "bytes": 67298,
+      "sha256": "a4a2031c72c70b8edda9d711755c71180ff550f23201a525337b4e3bb04a29be"
+    },
+    {
+      "path": "data/bronze/29003_2018-01-01_2025-12-31.csv",
+      "bytes": 206713,
+      "sha256": "a3d16c541fa6501b6861a3a184ad33ad1103e246a7dfd60da72c5e1c5a7cfed5"
+    },
+    {
+      "path": "data/bronze/29003_2018-01-01_2025-12-31.html.gz",
+      "bytes": 60676,
+      "sha256": "e9ad3a488276eb1674c3a75e5a06910086c40a25215351af1a1e1f1d420b8bff"
+    },
+    {
+      "path": "data/bronze/29003_2026-01-01_2026-11-30.csv",
+      "bytes": 23510,
+      "sha256": "29ea94262ce5c392f2c8c3e178e5989b54bb51a25a3e5b5555ae541f79686a5c"
+    },
+    {
+      "path": "data/bronze/29003_2026-01-01_2026-11-30.html.gz",
+      "bytes": 12264,
+      "sha256": "44e36212783603e50c549756454041ac52930d377a717880f81ce93c4e8c143a"
+    },
+    {
+      "path": "data/bronze/29004_2018-01-01_2026-11-30.csv",
+      "bytes": 236929,
+      "sha256": "6b7cfe4e6454ed10b2ec1c21fe6eba47f83b6890fdcc7b358c51c303741cba6c"
+    },
+    {
+      "path": "data/bronze/29004_2018-01-01_2026-11-30.html.gz",
+      "bytes": 54568,
+      "sha256": "cfbab22186785fa607371544788846858a8dc744bdd977d28f3f59637a474a63"
+    },
+    {
+      "path": "data/bronze/manifest.json",
+      "bytes": 4610,
+      "sha256": "aaf487696d63e6d4979fb64110e7297d1f7e252ae01e591819f87a6140c3f6e7"
+    },
+    {
+      "path": "data/gold/audit.json",
+      "bytes": 47033,
+      "sha256": "376fced097c4059bed0beaaf7f734a5d5d76429c9d17e3af07fa32c5ac8bfac0"
+    },
+    {
+      "path": "data/gold/metadata.json",
+      "bytes": 4448,
+      "sha256": "0f243dff109ea33c66b8f41097dcb9ca15bb3bd53ea3ba9f9ece2fa87d174a7b"
+    },
+    {
+      "path": "data/gold/mlops.json",
+      "bytes": 118860,
+      "sha256": "c10a645b89c489e265e918bd3e0dc06e9ed64c21274a79b4f68227cae8bb17fc"
+    },
+    {
+      "path": "data/gold/monthly.csv",
+      "bytes": 37224,
+      "sha256": "fd63f741a2e6af0d54709f36d6f33b0f94cbd9296b34ac8d613200e301afdbee"
+    },
+    {
+      "path": "data/gold/monthly.parquet",
+      "bytes": 17642,
+      "sha256": "65160001729fc20ce361cfb972dd42b456e92495bfacb0160f8bb12b19e3c76f"
+    },
+    {
+      "path": "data/gold/observations.csv",
+      "bytes": 2276775,
+      "sha256": "01ee4547a25247482d9259b2aa8aa002bc4b01b01f726efef9b9357a2ca435d3"
+    },
+    {
+      "path": "data/gold/observations.parquet",
+      "bytes": 253726,
+      "sha256": "f8db0c226516a8584949edf6d794b1b4b28d062ed53afdc6ca695a2987b1b212"
+    },
+    {
+      "path": "data/gold/water.sqlite",
+      "bytes": 2154496,
+      "sha256": "4988e9fbfca50961d49090b80eaab50dc5685c08af55cc93194ec7b438c058aa"
+    },
+    {
+      "path": "data/gold/water_report.xlsx",
+      "bytes": 964300,
+      "sha256": "0c9761b2274e107766a9586e0a0337f358d0ee0da828dbad25a29458161e4ff3"
+    },
+    {
+      "path": "data/silver/observations.csv",
+      "bytes": 1736269,
+      "sha256": "daeec4442249e5fb9d7fe6a6c1ca50eb697dee26d0cb7a5be42bc786cda5e62c"
+    },
+    {
+      "path": "data/silver/observations.parquet",
+      "bytes": 196399,
+      "sha256": "2f56d469eb2076964a9521e1279e3752929e0fffba8853fe193652cf1621c82a"
+    },
+    {
+      "path": "docs/DATA_CARD.md",
+      "bytes": 11229,
+      "sha256": "10398808b37abf3a354bdf135ccc7f4be2b09433acf9c76a2eea68937ecc624c"
+    },
+    {
+      "path": "docs/MLOPS.md",
+      "bytes": 7892,
+      "sha256": "338b135019b5ba2251391fb785bc37bccee723253f4e031f643ed16f4d95ed58"
+    },
+    {
+      "path": "docs/MODEL_CARD.md",
+      "bytes": 4904,
+      "sha256": "4834a5ad313589a51e181684fe91bfffe6821f5bdde9f61519dfecc4ba1a7c9a"
+    },
+    {
+      "path": "docs/dec7_external_check.json",
+      "bytes": 3168,
+      "sha256": "afa2c81e59c0394f7ab471928158975f6457ecb6e00c1caff697dc764ed598b4"
+    },
+    {
+      "path": "notebooks/AQUA_NEXUS_Colab.ipynb",
+      "bytes": 7421,
+      "sha256": "7ec53fb3312a3c5ac10e4c6bc9409b970452a61fd77d4852a6efb3489e24ba85"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 364,
+      "sha256": "2cc2c22107bf56e3733a35e696aec096589776308cc97cedb9b9f99286d4cc6d"
+    },
+    {
+      "path": "scripts/build_project.py",
+      "bytes": 1013,
+      "sha256": "faa9dafd4817c0fe24de24d4d80d6edbc790a581a12efe4fcc34ff7e2bca9966"
+    },
+    {
+      "path": "sql/analytics_examples.sql",
+      "bytes": 1457,
+      "sha256": "e56f8c6002a1bad71711c71a166eb7b6f73340005eedc35797e0374b0c3a3abd"
+    },
+    {
+      "path": "sql/water_schema.sql",
+      "bytes": 2562,
+      "sha256": "00600ac5ee7f45ff43a69607323adcd4bacbb2286d66c9d073ef660b8c3fe350"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/api.py",
+      "bytes": 5355,
+      "sha256": "09b357ee1639eb3ba0478ba18c92a7da7f764f64c06f40d0b6dc60fa6e509ff3"
+    },
+    {
+      "path": "src/ml_models.py",
+      "bytes": 406,
+      "sha256": "fd6dbb0bd0376ed2ab3b323df6f24d6b2d43edfce0b6f45ef69001fb56c4ddcc"
+    },
+    {
+      "path": "src/mlops.py",
+      "bytes": 27864,
+      "sha256": "60364b33922618e8a165ff65ad1b420366acf9c89fbb67943af960650189496f"
+    },
+    {
+      "path": "src/water_data.py",
+      "bytes": 14335,
+      "sha256": "e1242e2f00e84fc8d5bb64a1b1551388926627ba183fa157c9f1b09ee5c846da"
+    },
+    {
+      "path": "src/water_excel.py",
+      "bytes": 4382,
+      "sha256": "1a42ce1c2c51cf0634312a876dc477e1b0701ce73b77ce0719171c803af23fd2"
+    },
+    {
+      "path": "tests/test_independent_reconciliation.py",
+      "bytes": 5098,
+      "sha256": "64e7dbcd5b91a92ec8181231d20a8657858ba8bc49d0d86862a2f871889c23ef"
+    },
+    {
+      "path": "tests/test_mlops.py",
+      "bytes": 9650,
+      "sha256": "acd4fa07fe824b9734c7a228d77daae9583bd658c8f675f2fb6255ac3771fbef"
+    },
+    {
+      "path": "tests/test_water_data.py",
+      "bytes": 7336,
+      "sha256": "9f88fe2365b5419fcbcb8e7c299025ea0ab72cb2e7e267862746b41d9a5d3c77"
+    }
+  ]
+}

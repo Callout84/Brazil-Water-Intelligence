@@ -1,0 +1,56 @@
+{
+  "html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "total": 4,
+  "passed": 4,
+  "checks": [
+    {
+      "name": "Ponto de clique sobre o canvas WebGL",
+      "pass": true,
+      "detail": {
+        "x": 995.675,
+        "y": 503.20171875
+      }
+    },
+    {
+      "name": "Raycasting real seleciona superfície do reservatório",
+      "pass": true,
+      "detail": {
+        "description": "Reservatório • 60,8% de volume útil na data. Altura visual normalizada, sem batimetria.",
+        "camera_before": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "camera_after": {
+          "azimuth": 0.51,
+          "elevation": 0.73,
+          "distance": 62,
+          "target": [
+            0,
+            2.1,
+            -24
+          ]
+        }
+      }
+    },
+    {
+      "name": "Clique na superfície não altera volume/tempo da observação",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Raycasting não gerou exceções/requisições externas",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "network": [],
+        "console": []
+      }
+    }
+  ]
+}

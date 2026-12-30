@@ -1,0 +1,11 @@
+{
+  "v1_0_html_sha256": "b32b69ac15b2599e929af62d28fabeac2f171c6afa79319224df45b4531279e8",
+  "v1_1_html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "source_input_sha256": "3f5c02c689f509d2a6d8f9437ba5523131557fa32994dabcd6101df93f5d41b2",
+  "payload_byte_identical": true,
+  "vendor_three_byte_identical": true,
+  "vendor_plotly_byte_identical": true,
+  "analytical_prefix_identical": true,
+  "analytical_suffix_identical": true,
+  "identical_entrypoints": true
+}

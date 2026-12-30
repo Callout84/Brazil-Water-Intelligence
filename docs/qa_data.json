@@ -1,0 +1,38 @@
+{
+  "command": "python -m unittest discover -s tests -p test_water_data.py -v",
+  "status": "pass",
+  "tests_executed": 12,
+  "tests_passed": 12,
+  "tests": [
+    "test_audit_flags_not_silently_overwritten",
+    "test_clean_offline_rebuild_and_cached_fetch",
+    "test_coverage_and_uniqueness",
+    "test_independent_ana_bulletins",
+    "test_missing_measurement_never_becomes_zero_aggregate",
+    "test_parquet_csv_reconcile",
+    "test_raw_measurements_exact_to_silver",
+    "test_schema_changes_rejected",
+    "test_sha256_snapshot_and_count",
+    "test_source_unavailable_without_cache",
+    "test_sql_integrity_and_views",
+    "test_weighted_system_volume"
+  ],
+  "offline_rebuild_byte_identical": [
+    "observations.csv",
+    "monthly.csv",
+    "water.sqlite",
+    "audit.json",
+    "metadata.json"
+  ],
+  "additional_excel_validation": {
+    "command": "python -m src.water_excel and openpyxl readback",
+    "status": "pass",
+    "sheets": [
+      "Observações",
+      "Mensal",
+      "Dicionário",
+      "Qualidade e fonte"
+    ],
+    "observations_rows": 16280
+  }
+}

@@ -1,0 +1,18 @@
+test_audit_flags_not_silently_overwritten (test_water_data.WaterQualityTests.test_audit_flags_not_silently_overwritten) ... ok
+test_clean_offline_rebuild_and_cached_fetch (test_water_data.WaterQualityTests.test_clean_offline_rebuild_and_cached_fetch) ... ok
+test_coverage_and_uniqueness (test_water_data.WaterQualityTests.test_coverage_and_uniqueness) ... ok
+test_independent_ana_bulletins (test_water_data.WaterQualityTests.test_independent_ana_bulletins) ... ok
+test_missing_measurement_never_becomes_zero_aggregate (test_water_data.WaterQualityTests.test_missing_measurement_never_becomes_zero_aggregate) ... ok
+test_parquet_csv_reconcile (test_water_data.WaterQualityTests.test_parquet_csv_reconcile) ... ok
+test_raw_measurements_exact_to_silver (test_water_data.WaterQualityTests.test_raw_measurements_exact_to_silver) ... ok
+test_schema_changes_rejected (test_water_data.WaterQualityTests.test_schema_changes_rejected) ... ok
+test_sha256_snapshot_and_count (test_water_data.WaterQualityTests.test_sha256_snapshot_and_count) ... ok
+test_source_unavailable_without_cache (test_water_data.WaterQualityTests.test_source_unavailable_without_cache) ... ok
+test_sql_integrity_and_views (test_water_data.WaterQualityTests.test_sql_integrity_and_views) ... ok
+test_weighted_system_volume (test_water_data.WaterQualityTests.test_weighted_system_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 6.016s
+
+OK
+Gold: 16280 lines; observed 13024; system 3256; coverage 2018-01-01–2026-11-30

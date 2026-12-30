@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-30T11:51:46.060112+00:00",
+  "v1.0_checkpoint_verified": 90,
+  "v1.0_checkpoint_mismatches": [],
+  "protected_analytical_files_verified": 48,
+  "protected_mismatches": [],
+  "source_html_sha256": "3f5c02c689f509d2a6d8f9437ba5523131557fa32994dabcd6101df93f5d41b2",
+  "html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "payload_sha256": "d820af5909cd3431bf0b2c5a7c18137a88cca6ab043352d7d0d0914015b8a115",
+  "three_vendor_identical": true,
+  "plotly_vendor_identical": true,
+  "payload_identical_in_all_three_versions": true,
+  "analytic_js_prefix_identical": true,
+  "analytic_js_setup_suffix_identical": true,
+  "root_dashboard_identical": true,
+  "clean_dashboard_only_build_identical": true
+}

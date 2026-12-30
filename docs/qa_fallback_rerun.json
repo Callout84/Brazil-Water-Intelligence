@@ -1,0 +1,42 @@
+{
+  "html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "total": 4,
+  "passed": 4,
+  "checks": [
+    {
+      "name": "Fallback 2D sem WebGL real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fallback mantém KPIs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Seleção funcional mesmo sem WebGL",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fallback sem exceções/rede; falha WebGL esperada tratada",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "remote": [],
+        "console": [
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Failed to create a WebGL2 context.",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Failed to create a WebGL2 context.",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: Error creating WebGL context."
+        ],
+        "unexpected": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "viewport": [
+    1280,
+    720
+  ],
+  "environment": "Chromium SwiftShader software, local; no dedicated GPU",
+  "measurements": [
+    {
+      "quality": "low",
+      "elapsed_ms": 3087.5999999999767,
+      "mean_raf_ms": 311.1111111111111,
+      "rendered_scene_frames": 6,
+      "draw_calls": 27,
+      "triangles": 190128,
+      "shadow": false,
+      "js_heap_bytes": 33100000
+    },
+    {
+      "quality": "medium",
+      "elapsed_ms": 4175.199999999953,
+      "mean_raf_ms": 464.80000000000007,
+      "rendered_scene_frames": 7,
+      "draw_calls": 27,
+      "triangles": 330528,
+      "shadow": true,
+      "js_heap_bytes": 33100000
+    },
+    {
+      "quality": "high",
+      "elapsed_ms": 6020.20000000007,
+      "mean_raf_ms": 666.6555555555556,
+      "rendered_scene_frames": 9,
+      "draw_calls": 27,
+      "triangles": 400728,
+      "shadow": true,
+      "js_heap_bytes": 33100000
+    }
+  ],
+  "errors": [],
+  "remote_requests": [],
+  "console_errors": []
+}

@@ -1,0 +1,139 @@
+{
+  "html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "frames": 176,
+  "fps": 12,
+  "silent_video": true,
+  "mp4": {
+    "bytes": 994744,
+    "width": 1280,
+    "height": 720,
+    "duration_s": 14.666667,
+    "sha256": "ae6203b79ebb5f66625c731b1a9db2a153bb4df67cd7a84ce1974a428926c68b",
+    "decode_all_frames_exit_code": 0
+  },
+  "gif": {
+    "frames": 176,
+    "width": 960,
+    "height": 540,
+    "duration_ms": 14660,
+    "bytes": 2208268,
+    "sha256": "23c2b23f5ea6a555c9cf7a074e77f0807e2b579c4121a231ea9a91a8583d6b6e"
+  },
+  "actual_interactions": [
+    {
+      "segment": "Resumo oficial histórico 30/11",
+      "frame": 0,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Comparação período de menor volume",
+      "frame": 17,
+      "date": "2026-01-13",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Atibainha selecionada + câmera detalhada",
+      "frame": 34,
+      "date": "2026-01-13",
+      "reservoir": "Atibainha",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Fluxo ilustrativo desligado",
+      "frame": 48,
+      "date": "2026-01-13",
+      "reservoir": "Atibainha",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Fluxo ilustrativo ligado",
+      "frame": 55,
+      "date": "2026-01-13",
+      "reservoir": "Atibainha",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Vista aérea",
+      "frame": 62,
+      "date": "2026-01-13",
+      "reservoir": "Atibainha",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Reprodução histórica em velocidade 1x",
+      "frame": 73,
+      "date": "2026-11-01"
+    },
+    {
+      "segment": "Pausa e data histórica atualizada",
+      "frame": 119,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "Alternativa 2D",
+      "frame": 127,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "playing": false
+    },
+    {
+      "segment": "MLOps executado localmente — métricas e versão",
+      "frame": 138,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "mlops",
+      "playing": false
+    },
+    {
+      "segment": "Dashboard e exportação CSV",
+      "frame": 162,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "playing": false
+    }
+  ],
+  "compositor_capture": [
+    {
+      "method": "real sequential Chromium compositor screenshots; retimed for GIF",
+      "captured_frames": 9,
+      "unique_frames": 9,
+      "end_date": "2026-11-30",
+      "observed_dates": [
+        "2026-11-04",
+        "2026-11-07",
+        "2026-11-10",
+        "2026-11-14",
+        "2026-11-18",
+        "2026-11-22",
+        "2026-11-25",
+        "2026-11-28",
+        "2026-11-30"
+      ],
+      "elapsed_capture_seconds": 25.13404177299992
+    }
+  ],
+  "no_remote_requests": true,
+  "no_js_errors": true,
+  "cover": {
+    "source": "assets/qa_desktop.png",
+    "source_sha256": "1b1da19eb71c58ef8c102372434b51776fc77e777ffe4b43e69b6d592ee199ab",
+    "width": 1600,
+    "height": 900,
+    "sha256": "4001ee77d0bea2c6b49842267f315c3b67f0f957ec20962703a3ca1f716b8eaf"
+  },
+  "capture_retest": "CDP screencast inicial não produziu mais de 3 quadros com software WebGL sob carga concorrente; recaptura real com 9 screenshots sequenciais distintos em 9 datas, retimada em GIF. Não é captura contínua em 12 fps."
+}

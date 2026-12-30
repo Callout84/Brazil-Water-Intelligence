@@ -1,0 +1,178 @@
+{
+  "target": "file:///workspace/scratch/9134a3cd9192/release_qa/index.html",
+  "sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "chromium": "131.0.6778.0",
+  "checks": [
+    {
+      "name": "WebGL 3D real 1600",
+      "pass": true,
+      "details": {
+        "triangles": 330528,
+        "draw_calls": 27,
+        "cascade": 8
+      }
+    },
+    {
+      "name": "KPIs inicial e data 1600",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Responsividade 1600",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Animação real sem alterar leitura",
+      "pass": true,
+      "details": 99062
+    },
+    {
+      "name": "Qualidade baixa",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Cascatas alternadas",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Cascatas restauradas",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Câmera aérea",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Zoom",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Fallback manual 2D",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Volta 3D",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Filtro e água sincronizados Atibainha",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Filtro e água sincronizados Cachoeira",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Filtro e água sincronizados Jaguari-Jacareí",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Filtro e água sincronizados Paiva Castro",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Filtro e água sincronizados Sistema Cantareira",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Reprodução/pausa",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "CSV do recorte exportado",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Exportação PNG 3D",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Cinco séries/gráficos",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Legenda interativa",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "MLOps Ridge e previsão/checagem separadas",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Governança conceitual",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Sem exceções JS 1600",
+      "pass": true,
+      "details": {
+        "errors": [],
+        "console": []
+      }
+    },
+    {
+      "name": "Sem dependências externas automáticas 1600",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "WebGL 3D real 390",
+      "pass": true,
+      "details": {
+        "triangles": 330528,
+        "draw_calls": 27,
+        "cascade": 8
+      }
+    },
+    {
+      "name": "KPIs inicial e data 390",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Responsividade 390",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Filtro mobile e dado",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Sem exceções JS 390",
+      "pass": true,
+      "details": {
+        "errors": [],
+        "console": []
+      }
+    },
+    {
+      "name": "Sem dependências externas automáticas 390",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "passed": 31,
+  "total": 31
+}

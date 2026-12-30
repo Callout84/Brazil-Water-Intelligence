@@ -1,0 +1,4 @@
+1920 1080 OK [1920, 1920] webgl True chart [{'name': 'Projeção D+7', 'x': ['2026-12-07'], 'y': [62.7542617]}, {'name': 'Observação pontual externa', 'x': ['2026-12-07'], 'y': [64.63996087860141]}] no errors/network
+768 1024 OK [768, 768] webgl True chart [{'name': 'Projeção D+7', 'x': ['2026-12-07'], 'y': [62.7542617]}, {'name': 'Observação pontual externa', 'x': ['2026-12-07'], 'y': [64.63996087860141]}] no errors/network
+390 844 OK [390, 390] webgl True chart [{'name': 'Projeção D+7', 'x': ['2026-12-07'], 'y': [62.7542617]}, {'name': 'Observação pontual externa', 'x': ['2026-12-07'], 'y': [64.63996087860141]}] no errors/network
+No WebGL fallback OK
