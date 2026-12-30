@@ -214,6 +214,7 @@ canvas.addEventListener('wheel',e=>{if(state.mode2d)return;e.preventDefault();di
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();canvas.hidden=true;scene=null;enable2d()});
 let motionEnabled=!reduce.matches;
 let lastFrame=0;
+document.addEventListener('visibilitychange',()=>{lastFrame=0;dirty=true});
 function syncMotion(){const b=$('waterMotionToggle');b.setAttribute('aria-pressed',String(motionEnabled));b.textContent=motionEnabled?'Pausar água':'Animar água';lastFrame=0;dirty=true;}
 const ro=new ResizeObserver(resize);ro.observe(el);reduce.addEventListener?.('change',()=>{motionEnabled=!reduce.matches;syncMotion()});$('waterMotionToggle').addEventListener('click',()=>{motionEnabled=!motionEnabled;syncMotion()});syncMotion();resize();update();upstream.position.y=waterTarget;
 $('spillwayToggle').addEventListener('click',()=>{showFlow=!showFlow;cascades.forEach(o=>o.visible=showFlow);waterUniforms.flow.value=showFlow?1:0;$('spillwayToggle').setAttribute('aria-pressed',String(showFlow));$('spillwayToggle').textContent=showFlow?'Fluxo visual ligado':'Fluxo visual desligado';dirty=true});
