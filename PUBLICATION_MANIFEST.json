@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9642,
-      "sha256": "1bea0903efdc8272478f5937881c0bbcd433e63e987ae41334a27416aa417216"
+      "bytes": 10156,
+      "sha256": "364c12ec6c09c2e869297420135d60a6b706cc6e5acc99c81c0c9dcff0b8c452"
     },
     {
       "path": "assets/AQUA_NEXUS_Capa.png",
@@ -116,6 +116,16 @@
       "path": "assets/qa_pointer_select.png",
       "bytes": 1318957,
       "sha256": "b0458e613068ecd7ae85b92f808c3c977ec8b450410c34474b93f6619a55f017"
+    },
+    {
+      "path": "assets/qa_public_desktop.png",
+      "bytes": 1010515,
+      "sha256": "66875f3e6ed8240166373f60e06ea7b58c86cebdc64a8b52c67ceaab68ccf2ca"
+    },
+    {
+      "path": "assets/qa_public_mobile.png",
+      "bytes": 237841,
+      "sha256": "1791cc3cbc373449d3e9fd68f58142b03799d99bfc1d8a97e97daece7d2bfacc"
     },
     {
       "path": "assets/technology_badges.svg",
@@ -309,8 +319,13 @@
     },
     {
       "path": "docs/homologacao.md",
-      "bytes": 7486,
-      "sha256": "b3e16223d31a84f0ab1a63c5264f36a4a9727b611a6ec2f27ca85a546777f7a4"
+      "bytes": 7655,
+      "sha256": "6b6ff0c88db587323e6d5bc20e4a92c845cd2411e28b5be5f7adb809e98248a8"
+    },
+    {
+      "path": "docs/homologacao_publica.md",
+      "bytes": 3691,
+      "sha256": "b41f0f8e23359ffefd33128ba7c4a1692861f5d31c57e4043430b50285130a87"
     },
     {
       "path": "docs/identidade_autor.md",
@@ -319,8 +334,8 @@
     },
     {
       "path": "docs/publicacao_preflight.md",
-      "bytes": 3572,
-      "sha256": "5e82bd44d03ab1f63ed401d6b62b43de2b038448553927a13a55e49c90fe05d7"
+      "bytes": 3747,
+      "sha256": "638f256bc9037d35ad0e90b1b18cf049ea8296e335abfd25526aded5f192c107"
     },
     {
       "path": "docs/qa_dashboard_independent.json",
@@ -363,6 +378,11 @@
       "sha256": "a79730d9a6edf767c50d2918055e114dae0b917dd96223731d12b97b7c9aa659"
     },
     {
+      "path": "docs/qa_github_actions.json",
+      "bytes": 4551,
+      "sha256": "15aa389d6f24e17382ab3c969265966d9996cc8b3cb837af03562b39e5ef9ee4"
+    },
+    {
       "path": "docs/qa_integridade_v11.json",
       "bytes": 758,
       "sha256": "d3e1a973661e9157c2a4531df79c79fff06b3e5a019d568833e11794331fa6dd"
@@ -398,9 +418,19 @@
       "sha256": "687402436b0241411fb5ea9429dfe7855ddbd1189744f8cc6f90e01a818af3a8"
     },
     {
+      "path": "docs/qa_public_browser.json",
+      "bytes": 4330,
+      "sha256": "6b6040cf030dd038817f9eccbf47f2845b2b65afe7fbdc0bfb86a0bea7c3ee97"
+    },
+    {
       "path": "docs/qa_public_pytest.log",
       "bytes": 4274,
       "sha256": "770e9a662c947172a02ca9b3fb1bbf5efb82f542d15205914551be1d6ed32397"
+    },
+    {
+      "path": "docs/qa_public_readme.json",
+      "bytes": 7041,
+      "sha256": "4e20a5fb50917c44cced7d795ee75be771b037bb4f76f37998a09c0a100a38ca"
     },
     {
       "path": "docs/qa_pytest_final.log",

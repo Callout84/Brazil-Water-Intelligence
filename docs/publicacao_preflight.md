@@ -17,3 +17,5 @@ A autorização do autor abrange somente o GitHub; rascunho LinkedIn guardado se
 - Evidências: `qa_release_smoke.json`, `qa_public_pytest.log`. Docker e Podman indisponíveis neste ambiente; Docker e GitHub Actions têm YAML válido, execução do contêiner não confirmada. Notebook remoto Colab não executado.
  
 - Reexecução adicional do notebook em cópia descartável do pacote público: 8/8 células de código, MLflow com três versões e champion Ridge v2, métricas reconciliadas, CSV principal/mensal e SQLite com SHA idêntico, e Pytest incorporado 30+5 com 1 skip esperado. Execução local sequencial em IPython, não Colab remoto. Evidência: `qa_notebook_publication.json`.
+
+**Após a implantação:** Docker Compose e GitHub Actions foram efetivamente executados com sucesso em runner isolado. Ver [homologação pública](homologacao_publica.md).

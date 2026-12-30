@@ -1,0 +1,168 @@
+[
+  {
+    "id": 52747306759,
+    "commit": "e4e297dd08cc6eb9989e308f6610ae1d489dbba5",
+    "type": "CI completo",
+    "url": "https://github.com/Callout84/Brazil-Water-Intelligence/actions/runs/52747306759",
+    "job": {
+      "name": "qa",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run pip install -r requirements.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python -m playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run python scripts/build_project.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python -m pytest -q",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Run python scripts/qa_dashboard.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17
+        }
+      ]
+    },
+    "results": {
+      "pytest": "30 passed, 1 skipped (private source markup absent), 16 warnings, 5 subtests passed",
+      "chromium": "TOTAL 125 / 125"
+    }
+  },
+  {
+    "id": 52747681479,
+    "commit": "f290a8dbc12297ae283fcc85c968af965ee6d863",
+    "type": "Docker smoke",
+    "url": "https://github.com/Callout84/Brazil-Water-Intelligence/actions/runs/52747681479",
+    "job": {
+      "name": "container-smoke",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Validate Compose",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Build image and reproduce model in isolated runner volume",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Start local API and tracking",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Verify local HTTP interfaces",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Container diagnostics",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        {
+          "name": "Stop isolated services and remove test volume",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17
+        }
+      ]
+    },
+    "results": {
+      "compose": "success",
+      "build_trainer": "success",
+      "local_api_tracking": "success",
+      "observations": "1 returned; total 3256",
+      "champion": "2",
+      "forecast": "62.7542617 absolute tolerance 1e-5",
+      "invalid_individual_prediction": "422",
+      "cleanup": "success"
+    }
+  }
+]

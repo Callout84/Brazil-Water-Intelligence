@@ -49,3 +49,5 @@ A maquete é ilustrativa, não constitui operação de recursos hídricos. QA fo
 ## 5. Entrega
 
 A v1.0 fica arquivada separadamente, com ZIP original inalterado. A v1.1 contém o código completo, base, notebook, SQL, MLOps, Docker, testes, documentação, GIF, vídeo e capturas. Pacote privado e pacote preparado para GitHub (sem HTML bruto de terceiros nem prompt privado). O relatório registra a homologação local anterior à publicação. A verificação do GitHub Pages é documentada separadamente.
+
+**Complemento da publicação:** [homologação pública e GitHub Actions](homologacao_publica.md), incluindo execução Docker Compose bem-sucedida em runner isolado.

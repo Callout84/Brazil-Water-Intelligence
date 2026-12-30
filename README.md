@@ -79,7 +79,7 @@ python scripts/build_project.py
 python -m pytest -q
 ```
 
-Para verificar os arquivos científicos antes de regenerar a base: `python scripts/verify_checkpoint.py`. Para testes do dashboard: `python -m playwright install chromium` e `python scripts/qa_dashboard.py`. Para servir localmente a API: `uvicorn src.api:app --host 127.0.0.1 --port 8000` e acesse `http://127.0.0.1:8000/docs`. Execute `python -m src.mlops monitor` para uma avaliação de drift, `python -m src.mlops conditional-retrain` para checar o gatilho de retreinamento, e `python -m src.mlops rollback --version N` apenas com uma versão anteriormente aprovada. Para Docker: `docker compose run --rm trainer` e depois `docker compose up api tracking`. Os serviços usam um volume isolado do runtime do host. O ambiente desta homologação não possui o executável Docker; a execução dos contêineres permanece pendente.
+Para verificar os arquivos científicos antes de regenerar a base: `python scripts/verify_checkpoint.py`. Para testes do dashboard: `python -m playwright install chromium` e `python scripts/qa_dashboard.py`. Para servir localmente a API: `uvicorn src.api:app --host 127.0.0.1 --port 8000` e acesse `http://127.0.0.1:8000/docs`. Execute `python -m src.mlops monitor` para uma avaliação de drift, `python -m src.mlops conditional-retrain` para checar o gatilho de retreinamento, e `python -m src.mlops rollback --version N` apenas com uma versão anteriormente aprovada. Para Docker: `docker compose run --rm trainer` e depois `docker compose up api tracking`. Os serviços usam um volume isolado do runtime do host. A execução Docker Compose foi validada em runner isolado do GitHub Actions (trainer, API, MLflow Tracking e limpeza do volume de teste).
 
 ## Arquitetura e tecnologia
 
@@ -97,9 +97,11 @@ Python, Pandas, NumPy, SQLite, SQL, Apache Parquet, Scikit-learn, MLflow, FastAP
 - 48/48 arquivos científicos preservados, 90/90 arquivos do backup original verificados.
 - 31 testes Python e 5 subtestes aprovados na v1.1.
 - 125/125 verificações Chromium consolidadas (incluindo reteste específico do fallback), mais 4 controles de seleção 3D. Desktop, tablet, celular, filtros, gráficos, legendas, CSV/PNG, animações e alternativas 2D.
-- A maquete é procedural, sem batimetria ou telemetria; o teste WebGL foi realizado em software SwiftShader. Desempenho em GPU dedicada, Docker e Colab remoto não foram homologados nesta etapa.
+- **35/35 verificações no dashboard público sem autenticação e 20/20 links originais do README verificados.**
+- [GitHub Actions: pipeline, Pytest e Chromium 125/125 aprovados](https://github.com/Callout84/Brazil-Water-Intelligence/actions/runs/52747306759). [Docker Compose: treino, FastAPI e MLflow Tracking aprovados](https://github.com/Callout84/Brazil-Water-Intelligence/actions/runs/52747681479).
+- A maquete é procedural, sem batimetria ou telemetria; o teste WebGL foi realizado em software SwiftShader. Desempenho em GPU dedicada e Colab remoto não foram homologados.
 
-[Relatório completo e evidências](docs/homologacao.md) · [Data Card](docs/DATA_CARD.md) · [Model Card](docs/MODEL_CARD.md) · [MLOps](docs/MLOPS.md).
+[Homologação local](docs/homologacao.md) · [Homologação pública](docs/homologacao_publica.md) · [Revisão de publicação](docs/publicacao_preflight.md) · [Data Card](docs/DATA_CARD.md) · [Model Card](docs/MODEL_CARD.md) · [MLOps](docs/MLOPS.md).
 
 ## Integridade e licenciamento
 

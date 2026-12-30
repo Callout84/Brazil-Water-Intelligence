@@ -1,0 +1,172 @@
+{
+  "commit": "e4e297dd08cc6eb9989e308f6610ae1d489dbba5",
+  "results": [
+    {
+      "link": "assets/AQUA_NEXUS_Capa.png",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/assets/AQUA_NEXUS_Capa.png",
+      "bytes": 674679,
+      "sha256": "4001ee77d0bea2c6b49842267f315c3b67f0f957ec20962703a3ca1f716b8eaf",
+      "width": 1600,
+      "height": 900,
+      "frames": 1,
+      "matches_archive": true
+    },
+    {
+      "link": "assets/AQUA_NEXUS_Demo.gif",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/assets/AQUA_NEXUS_Demo.gif",
+      "bytes": 2208268,
+      "sha256": "23c2b23f5ea6a555c9cf7a074e77f0807e2b579c4121a231ea9a91a8583d6b6e",
+      "width": 960,
+      "height": 540,
+      "frames": 176,
+      "matches_archive": true
+    },
+    {
+      "link": "assets/AQUA_NEXUS_Demo.mp4",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/assets/AQUA_NEXUS_Demo.mp4",
+      "bytes": 994744,
+      "sha256": "ae6203b79ebb5f66625c731b1a9db2a153bb4df67cd7a84ce1974a428926c68b",
+      "matches_archive": true
+    },
+    {
+      "link": "assets/dashboard_button.svg",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/assets/dashboard_button.svg",
+      "bytes": 496,
+      "sha256": "a34dfb562c2573a04e845c5c14f76cc1bdc437e7a6d5d91cc8cd3d539913c169",
+      "svg_valid": true,
+      "matches_archive": null
+    },
+    {
+      "link": "assets/technology_badges.svg",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/assets/technology_badges.svg",
+      "bytes": 1466,
+      "sha256": "ce31df5f9f6e6b7b4997a304499c9487988d9c55ca3042565b51c358d74b5bc6",
+      "svg_valid": true,
+      "matches_archive": null
+    },
+    {
+      "link": "docs/DATA_CARD.md",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/docs/DATA_CARD.md",
+      "bytes": 11229,
+      "sha256": "10398808b37abf3a354bdf135ccc7f4be2b09433acf9c76a2eea68937ecc624c",
+      "matches_archive": true
+    },
+    {
+      "link": "docs/MLOPS.md",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/docs/MLOPS.md",
+      "bytes": 7892,
+      "sha256": "338b135019b5ba2251391fb785bc37bccee723253f4e031f643ed16f4d95ed58",
+      "matches_archive": true
+    },
+    {
+      "link": "docs/MODEL_CARD.md",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/docs/MODEL_CARD.md",
+      "bytes": 4904,
+      "sha256": "4834a5ad313589a51e181684fe91bfffe6821f5bdde9f61519dfecc4ba1a7c9a",
+      "matches_archive": true
+    },
+    {
+      "link": "docs/arquitetura.md",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/docs/arquitetura.md",
+      "bytes": 1972,
+      "sha256": "d0ca2670828397ce54014024341051690aed967b8a7f3966fc3b32e4c7b4e8be",
+      "matches_archive": true
+    },
+    {
+      "link": "docs/decisoes.md",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/docs/decisoes.md",
+      "bytes": 969,
+      "sha256": "bbd5a8a562d9588cb7bbc3e25326401e498a70219e2dd75f0f60002d137cc18a",
+      "matches_archive": true
+    },
+    {
+      "link": "docs/homologacao.md",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/docs/homologacao.md",
+      "bytes": 7486,
+      "sha256": "b3e16223d31a84f0ab1a63c5264f36a4a9727b611a6ec2f27ca85a546777f7a4",
+      "matches_archive": false
+    },
+    {
+      "link": "https://callout84.github.io/Brazil-Water-Intelligence/",
+      "status": 200,
+      "public": true,
+      "final_url": "https://callout84.github.io/Brazil-Water-Intelligence/"
+    },
+    {
+      "link": "https://github.com/Callout84",
+      "status": 200,
+      "public": true,
+      "final_url": "https://github.com/Callout84"
+    },
+    {
+      "link": "https://www.ana.gov.br/sar0/MedicaoCantareira",
+      "status": 200,
+      "public": true,
+      "final_url": "https://www.ana.gov.br/sar0/MedicaoCantareira"
+    },
+    {
+      "link": "https://www.gov.br/ana/pt-br/acesso-a-informacao/dados-abertos/dados-abertos/",
+      "status": 200,
+      "public": true,
+      "final_url": "https://www.gov.br/ana/pt-br/acesso-a-informacao/dados-abertos/dados-abertos/"
+    },
+    {
+      "link": "https://www.gov.br/ana/pt-br/legislacao/resolucoes/resolucoes-regulatorias/2017/925/",
+      "status": 200,
+      "public": true,
+      "final_url": "https://www.gov.br/ana/pt-br/legislacao/resolucoes/resolucoes-regulatorias/2017/925/"
+    },
+    {
+      "link": "https://www.gov.br/ana/pt-br/sala-de-situacao/sistema-cantareira/boletins/diario/boletim_02_cantareira_publica_2026-11-30.pdf",
+      "status": 200,
+      "public": true,
+      "final_url": "https://www.gov.br/ana/pt-br/sala-de-situacao/sistema-cantareira/boletins/diario/boletim_02_cantareira_publica_2026-11-30.pdf"
+    },
+    {
+      "link": "https://www.gov.br/ana/pt-br/todos-os-documentos-do-portal/documentos-cor/planos-de-dados-abertos/plano-de-dados-abertos-2025-2027/view",
+      "status": 200,
+      "public": true,
+      "final_url": "https://www.gov.br/ana/pt-br/todos-os-documentos-do-portal/documentos-cor/planos-de-dados-abertos/plano-de-dados-abertos-2025-2027/view"
+    },
+    {
+      "link": "index.html",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/index.html",
+      "bytes": 9017795,
+      "sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+      "matches_archive": true
+    },
+    {
+      "link": "notebooks/AQUA_NEXUS_Colab.ipynb",
+      "status": 200,
+      "public": true,
+      "final_url": "https://raw.githubusercontent.com/Callout84/Brazil-Water-Intelligence/e4e297dd08cc6eb9989e308f6610ae1d489dbba5/notebooks/AQUA_NEXUS_Colab.ipynb",
+      "bytes": 7421,
+      "sha256": "7ec53fb3312a3c5ac10e4c6bc9409b970452a61fd77d4852a6efb3489e24ba85",
+      "matches_archive": true
+    }
+  ]
+}
