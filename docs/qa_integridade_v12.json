@@ -1,0 +1,16 @@
+{
+  "v1_1_commit": "38f346d8733555433f06c032b677bb9a8362228f",
+  "pr_initial_commit": "56ee23f8b6e4f593e4acf4414fdab23e0b15d6bc",
+  "html_sha256": "f9b45e3f7bc84f4b16e7bd558f2456dcf5056a5136c5fb2dc373482d16852a13",
+  "identical_root_html": true,
+  "three_plotly_payload_blocks_identical": true,
+  "analytical_js_before_water_and_after_scene_identical": true,
+  "protected_files_checked": 43,
+  "excluded_private_source_markup": 5,
+  "models_retrained": false,
+  "data_regenerated": false,
+  "all_analytical_and_infrastructure_tracked_files_checked": 35,
+  "all_analytical_and_infrastructure_tracked_files_changed": [],
+  "sqlite_integrity_check": "ok",
+  "foreign_key_violations": 0
+}

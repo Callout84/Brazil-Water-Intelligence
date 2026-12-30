@@ -1,0 +1,131 @@
+PASS HTML título AQUA NEXUS AQUA NEXUS v1.2 • Brazil Water Intelligence
+PASS Página offline com bibliotecas 
+PASS Cenário 3D renderizado {'width': 1920, 'scrollWidth': 1920, 'height': 1080, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 1238, 'h': 604}], 'plots': 1}
+PASS Gráficos Plotly presentes 1
+PASS Medição indicativa de desempenho e memória Chromium software {'n': 20, 'elapsed_ms': 13936.900000000023, 'mean_frame_ms': 649.0947368421052, 'heap': 33100000}
+PASS Sem transbordamento horizontal desktop 1920
+PASS Geometria da instalação conceitual efetivamente renderizada {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Iluminação/sombras ativas qualidade média {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Animação hidráulica ilustrativa está habilitada {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Ondas/vertedouro animados: pixels reais variam com câmera fixa {'changed_pixels': 194460, 'pixels': 745308, 'ratio': 0.26091226714324817}
+PASS Tempo de animação e quadros 3D realmente avançam {'before': {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 
+PASS Renderização de água não altera dado do KPI 
+PASS Superfície muda mesmo sem cascatas, câmera e dados fixos {'changed_pixels': 166294, 'ratio': 0.22312117943185905}
+PASS Pausar água congela relógio visual 
+PASS Animar água retoma movimento sem mudar KPI 
+PASS Movimento reduzido pausa automaticamente 
+PASS Usuário pode ativar água voluntariamente em movimento reduzido 
+PASS Qualidade baixa reduz sombras {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Qualidade alta restaura sombras {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Desligar fluxo ilustrativo oculta cascatas sem alterar o dado {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Fluxo desativado identificado no controle 
+PASS Religar fluxo visual restaura cascatas {'camera': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'sceneKind': 'generic-conceptual-hydraulic-facility', 'selected': 'Sistema Cantareira', 'volumePct': 60.7818167,
+PASS Orbitar com mouse altera azimute/elevação {'before': {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}, 'after': {'azimuth': 0.20000000000000015, 'elevation': 0.7499999999999999, 'distance': 67, 'target': [0, 2.5, -7
+PASS Zoom pela roda aproxima a câmera {'before': {'azimuth': 0.20000000000000015, 'elevation': 0.7499999999999999, 'distance': 67, 'target': [0, 2.5, -7]}, 'after': {'azimuth': 0.20000000000000015, 'elevation': 0.7499999999999999, 'distan
+PASS Seleção de estrutura reservatorio Reservatório • 60,8% de volume útil na data. Altura visual normalizada, sem batimetria.
+PASS Seleção de estrutura barragem Barragem • estrutura genérica. Fluxo animado é ilustrativo, não abertura real de comportas.
+PASS Seleção de estrutura jusante Jusante • escoamento ilustrativo. Defluência observada: — m³/s.
+PASS Tela cheia real 
+PASS Saída da tela cheia real 
+PASS Filtro oferece todos os quatro reservatórios e sistema [{'value': 'Sistema Cantareira', 'label': 'Sistema Cantareira'}, {'value': 'Jaguari-Jacareí', 'label': 'Jaguari-Jacareí'}, {'value': 'Cachoeira', 'label': 'Cachoeira'}, {'value': 'Atibainha', 'label':
+PASS KPI volume real Sistema Cantareira {'date': '2026-10-12', 'ui': '43,5%', 'expected': 43.54395045}
+PASS Data/filtro sincronizado Sistema Cantareira {'date': '2026-10-12', 'reservoir': 'Sistema Cantareira'}
+PASS Volume da maquete Sistema Cantareira {'pct': 43.54395045, 'expected': 43.54395045}
+PASS Alvo geométrico normalizado Sistema Cantareira {'target': 2.592513448175, 'expected': 2.592513448175}
+PASS Altura geométrica real e visibilidade Sistema Cantareira 2.592513448175
+PASS Leitura visível da maquete Sistema Cantareira 
+PASS KPI volume_hm3 Sistema Cantareira {'value': '427,41', 'expected': '427.41000000'}
+PASS KPI cota_m Sistema Cantareira {'value': '—', 'expected': ''}
+PASS KPI afluencia_m3s Sistema Cantareira {'value': '—', 'expected': ''}
+PASS KPI defluencia_m3s Sistema Cantareira {'value': '—', 'expected': ''}
+PASS KPI volume real Jaguari-Jacareí {'date': '2026-10-12', 'ui': '43,8%', 'expected': 43.81}
+PASS Data/filtro sincronizado Jaguari-Jacareí {'date': '2026-10-12', 'reservoir': 'Jaguari-Jacareí'}
+PASS Volume da maquete Jaguari-Jacareí {'pct': 43.81, 'expected': 43.81}
+PASS Alvo geométrico normalizado Jaguari-Jacareí {'target': 2.6062150000000006, 'expected': 2.606215}
+PASS Altura geométrica real e visibilidade Jaguari-Jacareí 2.6062150000000006
+PASS Leitura visível da maquete Jaguari-Jacareí 
+PASS KPI volume_hm3 Jaguari-Jacareí {'value': '353,98', 'expected': '353.98000000'}
+PASS KPI cota_m Jaguari-Jacareí {'value': '833,40', 'expected': '833.40000000'}
+PASS KPI afluencia_m3s Jaguari-Jacareí {'value': '62,68', 'expected': '62.68000000'}
+PASS KPI defluencia_m3s Jaguari-Jacareí {'value': '0,25', 'expected': '0.25000000'}
+PASS KPI volume real Cachoeira {'date': '2026-10-12', 'ui': '68,7%', 'expected': 68.71}
+PASS Data/filtro sincronizado Cachoeira {'date': '2026-10-12', 'reservoir': 'Cachoeira'}
+PASS Volume da maquete Cachoeira {'pct': 68.71, 'expected': 68.71}
+PASS Alvo geométrico normalizado Cachoeira {'target': 3.888565, 'expected': 3.888565}
+PASS Altura geométrica real e visibilidade Cachoeira 3.888565
+PASS Leitura visível da maquete Cachoeira 
+PASS KPI volume_hm3 Cachoeira {'value': '47,86', 'expected': '47.86000000'}
+PASS KPI cota_m Cachoeira {'value': '819,24', 'expected': '819.24000000'}
+PASS KPI afluencia_m3s Cachoeira {'value': '20,62', 'expected': '20.62000000'}
+PASS KPI defluencia_m3s Cachoeira {'value': '1,50', 'expected': '1.50000000'}
+PASS KPI volume real Atibainha {'date': '2026-10-12', 'ui': '23,8%', 'expected': 23.79}
+PASS Data/filtro sincronizado Atibainha {'date': '2026-10-12', 'reservoir': 'Atibainha'}
+PASS Volume da maquete Atibainha {'pct': 23.79, 'expected': 23.79}
+PASS Alvo geométrico normalizado Atibainha {'target': 1.5751850000000003, 'expected': 1.5751849999999998}
+PASS Altura geométrica real e visibilidade Atibainha 1.5751850000000003
+PASS Leitura visível da maquete Atibainha 
+PASS KPI volume_hm3 Atibainha {'value': '22,90', 'expected': '22.90000000'}
+PASS KPI cota_m Atibainha {'value': '783,12', 'expected': '783.12000000'}
+PASS KPI afluencia_m3s Atibainha {'value': '23,14', 'expected': '23.14000000'}
+PASS KPI defluencia_m3s Atibainha {'value': '1,50', 'expected': '1.50000000'}
+PASS KPI volume real Paiva Castro {'date': '2026-10-12', 'ui': '35,0%', 'expected': 35.02}
+PASS Data/filtro sincronizado Paiva Castro {'date': '2026-10-12', 'reservoir': 'Paiva Castro'}
+PASS Volume da maquete Paiva Castro {'pct': 35.02, 'expected': 35.02}
+PASS Alvo geométrico normalizado Paiva Castro {'target': 2.15353, 'expected': 2.1535300000000004}
+PASS Altura geométrica real e visibilidade Paiva Castro 2.15353
+PASS Leitura visível da maquete Paiva Castro 
+PASS KPI volume_hm3 Paiva Castro {'value': '2,67', 'expected': '2.67000000'}
+PASS KPI cota_m Paiva Castro {'value': '744,47', 'expected': '744.47000000'}
+PASS KPI afluencia_m3s Paiva Castro {'value': '10,73', 'expected': '10.73000000'}
+PASS KPI defluencia_m3s Paiva Castro {'value': '0,10', 'expected': '0.10000000'}
+PASS Reconciliação dinâmica de pelo menos quatro séries 5
+PASS CSV exportado do navegador reconciliado com Gold {'name': 'aqua-nexus-2018-01-01-2026-11-30.csv', 'bytes': 443985, 'rows': 3256}
+PASS PNG Plotly válido {'name': 'aqua-nexus-volumePlot.png', 'bytes': 168322}
+PASS PNG 3D real exportado válido {'name': 'aqua-nexus-3d-2026-10-12.png', 'bytes': 1149494, 'size': (1238, 676)}
+PASS Recorte de datas inclusivo e sincronizado 
+PASS Posicionamento manual na linha temporal 
+PASS Reprodução avança data e pausa a linha do tempo {'before': '2025-11-01', 'during': '2025-11-03', 'after': '2025-11-03', 'paused': '2025-11-03'}
+PASS Controle de cena #aerial {'azimuth': 0.04, 'elevation': 1.49, 'distance': 92, 'target': [0, 0, -10]}
+PASS Controle de cena #iso {'azimuth': 0.56, 'elevation': 0.6, 'distance': 67, 'target': [0, 2.5, -7]}
+PASS Controle de cena #focus {'azimuth': 0.36, 'elevation': 0.42, 'distance': 49, 'target': [0, 3.6, 2.7]}
+PASS Controle de cena #zoomIn {'azimuth': 0.36, 'elevation': 0.42, 'distance': 45, 'target': [0, 3.6, 2.7]}
+PASS Controle de cena #zoomOut {'azimuth': 0.36, 'elevation': 0.42, 'distance': 49, 'target': [0, 3.6, 2.7]}
+PASS Controle de cena #mode2d {'azimuth': 0.36, 'elevation': 0.42, 'distance': 49, 'target': [0, 3.6, 2.7]}
+PASS Modo 2D ativo 
+PASS Modo 2D mantém comparação dos quatro reservatórios 
+PASS Retorno ao 3D 
+PASS Restaurar filtros 
+PASS Aba acessível historical 
+PASS Cinco traços de séries históricas com legenda 
+PASS Legenda oculta série real 
+PASS Legenda restaura série real 
+PASS Sistema não apresenta vazão agregada inventada 
+PASS Vazões individuais disponíveis 
+PASS PNG histórico exportado 
+PASS Aba acessível mlops 
+PASS Snapshot da governança MLOps preservado 
+PASS Previsão e checagem retrospectiva externa distintas 
+PASS Modelo não gera previsão individual inventada 
+PASS Aba acessível governance 
+PASS Governança explica que a geometria 3D não é real 
+PASS Nenhuma requisição externa desktop 
+PASS Nenhum erro JavaScript desktop 
+PASS Nenhum erro console desktop 
+PASS Responsividade 768×1024 {'width': 768, 'scrollWidth': 768, 'height': 1024, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 634, 'h': 520}], 'plots': 1}
+PASS Maquete visível 768 {'width': 768, 'scrollWidth': 768, 'height': 1024, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 634, 'h': 520}], 'plots': 1}
+PASS Movimento reduzido respeitado 768 {'before': 0, 'after': 0}
+PASS Sem erros e rede 768 {'errors': [], 'remote': [], 'console': []}
+PASS Responsividade 390×844 {'width': 390, 'scrollWidth': 390, 'height': 844, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 352, 'h': 410}], 'plots': 1}
+PASS Maquete visível 390 {'width': 390, 'scrollWidth': 390, 'height': 844, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 352, 'h': 410}], 'plots': 1}
+PASS Movimento reduzido respeitado 390 {'before': 0, 'after': 0}
+PASS Seleção com toque mobile 
+PASS Sem erros e rede 390 {'errors': [], 'remote': [], 'console': []}
+PASS Responsividade 1280×720 {'width': 1280, 'scrollWidth': 1280, 'height': 720, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 746, 'h': 410}], 'plots': 1}
+PASS Maquete visível 1280 {'width': 1280, 'scrollWidth': 1280, 'height': 720, 'title': 'AQUA NEXUS v1.2 • Brazil Water Intelligence', 'canvas': [{'w': 746, 'h': 410}], 'plots': 1}
+PASS Movimento reduzido respeitado 1280 {'before': 0, 'after': 0}
+PASS Sem erros e rede 1280 {'errors': [], 'remote': [], 'console': []}
+PASS Fallback 2D sem WebGL real 
+PASS Fallback mantém KPIs 
+PASS Seleção funcional mesmo sem WebGL 
+PASS Fallback sem exceções/rede; falha WebGL esperada tratada {'errors': [], 'remote': [], 'console': ['THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch', 'THREE.WebGLRenderer: A WebGL contex
+TOTAL 130 / 130

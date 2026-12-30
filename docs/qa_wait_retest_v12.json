@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "name": "Animar \u00e1gua retoma movimento sem mudar KPI",
+      "pass": true,
+      "detail": {
+        "before": 5.849756,
+        "after": 7.5996559999999995,
+        "volumePct": 60.7818167
+      }
+    },
+    {
+      "name": "Movimento reduzido pausa automaticamente",
+      "pass": true,
+      "detail": {
+        "console": [],
+        "errors": [],
+        "net": []
+      }
+    }
+  ],
+  "passed": 2,
+  "total": 2
+}

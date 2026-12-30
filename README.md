@@ -1,6 +1,6 @@
 # 💧 AQUA NEXUS — Brazil Water Intelligence
 
-**Future Intelligence · MLOps & Digital Twin Series — Projeto 01 / v1.1**  
+**Future Intelligence · MLOps & Digital Twin Series — Projeto 01 / v1.2 — Living Water**  
 Análise hídrica histórica, engenharia de dados, previsão de sete dias e gêmeo digital conceitual do Sistema Cantareira.
 
 <p align="center">
@@ -11,11 +11,19 @@ Análise hídrica histórica, engenharia de dados, previsão de sete dias e gêm
   <img src="assets/technology_badges.svg" alt="Python 3.12 · SQLite · Pandas · Scikit-learn · MLflow · FastAPI · Three.js · Plotly · Docker · Pytest" width="760">
 </p>
 
-[Dashboard público](https://callout84.github.io/Brazil-Water-Intelligence/) · [HTML offline](index.html) · [Relatório de homologação](docs/homologacao.md) · [Notebook Colab](notebooks/AQUA_NEXUS_Colab.ipynb)
+[Dashboard público](https://callout84.github.io/Brazil-Water-Intelligence/) · [HTML offline](index.html) · [Relatório de homologação v1.2](docs/homologacao_v12.md) · [Notebook Colab](notebooks/AQUA_NEXUS_Colab.ipynb)
 
 ![AQUA NEXUS — capa](assets/AQUA_NEXUS_Capa.png)
 
 > **Projeto educacional.** Dados históricos públicos, sujeitos a revisão; não é telemetria ao vivo, alerta oficial, réplica hidráulica ou recomendação operacional. A geometria 3D é própria e conceitual.
+
+## Living Water v1.2
+
+A correção proposta no [Pull Request #1](https://github.com/Callout84/Brazil-Water-Intelligence/pull/1) acrescenta ondas em múltiplas escalas, reflexos procedurais mais visíveis e espuma ilustrativa no escoamento. O botão **Animar/Pausar água** controla a animação independentemente da reprodução das datas; o fluxo visual do vertedouro pode ser ocultado separadamente. As três qualidades gráficas mantêm a animação. A preferência inicial de movimento reduzido é respeitada e pode ser substituída por uma escolha explícita do visitante.
+
+O nível representado continua vinculado exclusivamente ao percentual histórico da seleção. Reflexos, ondulações e espuma são aproximações visuais, não medições, velocidades físicas nem telemetria. A v1.1 permanece recuperável no commit [38f346d](https://github.com/Callout84/Brazil-Water-Intelligence/tree/38f346d8733555433f06c032b677bb9a8362228f), além dos backups privados. Os 43 arquivos protegidos e o payload completo foram verificados sem alteração. Não houve regeneração do histórico ou retreinamento do modelo publicado.
+
+**Homologação v1.2:** 130/130 verificações Chromium na execução integral final, 27/27 verificações independentes de água/vertedouro/movimento reduzido e 30 testes Python + 5 subtestes (1 skip esperado). [Evidências da homologação Living Water](docs/homologacao_v12.md).
 
 ## Evolução visual v1.1
 
@@ -67,7 +75,7 @@ O MLflow registra experimentos, parâmetros, modelos reais e versões; a aprova�
 
 ![Interações reais no dashboard](assets/AQUA_NEXUS_Demo.gif)
 
-Selecione datas e reservatórios, reproduza a linha do tempo, alterne vistas 3D/2D, exporte dados e explore o painel de MLOps. O HTML estático é a apresentação principal. **O GitHub Pages não executa FastAPI nem MLflow**; esses serviços funcionam localmente, inclusive para reproduzir o registro.
+Selecione datas e reservatórios, anime ou pause a água independentemente da linha do tempo, alterne vistas 3D/2D, exporte dados e explore o painel de MLOps. O HTML estático é a apresentação principal. **O GitHub Pages não executa FastAPI nem MLflow**; esses serviços funcionam localmente, inclusive para reproduzir o registro.
 
 ## Reproduza localmente
 
@@ -79,7 +87,7 @@ python scripts/build_project.py
 python -m pytest -q
 ```
 
-Para verificar os arquivos científicos antes de regenerar a base: `python scripts/verify_checkpoint.py`. Para testes do dashboard: `python -m playwright install chromium` e `python scripts/qa_dashboard.py`. Para servir localmente a API: `uvicorn src.api:app --host 127.0.0.1 --port 8000` e acesse `http://127.0.0.1:8000/docs`. Execute `python -m src.mlops monitor` para uma avaliação de drift, `python -m src.mlops conditional-retrain` para checar o gatilho de retreinamento, e `python -m src.mlops rollback --version N` apenas com uma versão anteriormente aprovada. Para Docker: `docker compose run --rm trainer` e depois `docker compose up api tracking`. Os serviços usam um volume isolado do runtime do host. A execução Docker Compose foi validada em runner isolado do GitHub Actions (trainer, API, MLflow Tracking e limpeza do volume de teste).
+Para uma atualização exclusivamente visual, sem regenerar dados ou modelos, execute `python scripts/verify_checkpoint.py`, `python dashboard/build.py` e copie `dashboard/index.html` para `index.html`. Para verificar os arquivos científicos antes de regenerar a base: `python scripts/verify_checkpoint.py`. Para testes do dashboard: `python -m playwright install chromium` e `python scripts/qa_dashboard.py`. Para servir localmente a API: `uvicorn src.api:app --host 127.0.0.1 --port 8000` e acesse `http://127.0.0.1:8000/docs`. Execute `python -m src.mlops monitor` para uma avaliação de drift, `python -m src.mlops conditional-retrain` para checar o gatilho de retreinamento, e `python -m src.mlops rollback --version N` apenas com uma versão anteriormente aprovada. Para Docker: `docker compose run --rm trainer` e depois `docker compose up api tracking`. Os serviços usam um volume isolado do runtime do host. A execução Docker Compose foi validada em runner isolado do GitHub Actions (trainer, API, MLflow Tracking e limpeza do volume de teste).
 
 ## Arquitetura e tecnologia
 

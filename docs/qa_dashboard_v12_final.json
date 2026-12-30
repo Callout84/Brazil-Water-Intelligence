@@ -1,0 +1,1317 @@
+{
+  "html_sha256": "f9b45e3f7bc84f4b16e7bd558f2456dcf5056a5136c5fb2dc373482d16852a13",
+  "chromium_version": "131.0.6778.0",
+  "total": 130,
+  "passed": 130,
+  "checks": [
+    {
+      "name": "HTML título AQUA NEXUS",
+      "pass": true,
+      "detail": "AQUA NEXUS v1.2 • Brazil Water Intelligence"
+    },
+    {
+      "name": "Página offline com bibliotecas",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Cenário 3D renderizado",
+      "pass": true,
+      "detail": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "height": 1080,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 1238,
+            "h": 604
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Gráficos Plotly presentes",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "name": "Medição indicativa de desempenho e memória Chromium software",
+      "pass": true,
+      "detail": {
+        "n": 20,
+        "elapsed_ms": 13936.900000000023,
+        "mean_frame_ms": 649.0947368421052,
+        "heap": 33100000
+      }
+    },
+    {
+      "name": "Sem transbordamento horizontal desktop",
+      "pass": true,
+      "detail": 1920
+    },
+    {
+      "name": "Geometria da instalação conceitual efetivamente renderizada",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": true,
+        "treeCount": 1950,
+        "treeInstances": 3120,
+        "motionEnabled": true,
+        "animationTime": 20.699185999999997,
+        "cascadeTime": 20.699185999999997,
+        "visibleCascadeCount": 8,
+        "shadowEnabled": true,
+        "quality": "medium",
+        "renderedFrames": 23,
+        "drawCalls": 27,
+        "triangles": 330528
+      }
+    },
+    {
+      "name": "Iluminação/sombras ativas qualidade média",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": true,
+        "treeCount": 1950,
+        "treeInstances": 3120,
+        "motionEnabled": true,
+        "animationTime": 20.699185999999997,
+        "cascadeTime": 20.699185999999997,
+        "visibleCascadeCount": 8,
+        "shadowEnabled": true,
+        "quality": "medium",
+        "renderedFrames": 23,
+        "drawCalls": 27,
+        "triangles": 330528
+      }
+    },
+    {
+      "name": "Animação hidráulica ilustrativa está habilitada",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": true,
+        "treeCount": 1950,
+        "treeInstances": 3120,
+        "motionEnabled": true,
+        "animationTime": 20.699185999999997,
+        "cascadeTime": 20.699185999999997,
+        "visibleCascadeCount": 8,
+        "shadowEnabled": true,
+        "quality": "medium",
+        "renderedFrames": 23,
+        "drawCalls": 27,
+        "triangles": 330528
+      }
+    },
+    {
+      "name": "Ondas/vertedouro animados: pixels reais variam com câmera fixa",
+      "pass": true,
+      "detail": {
+        "changed_pixels": 194460,
+        "pixels": 745308,
+        "ratio": 0.26091226714324817
+      }
+    },
+    {
+      "name": "Tempo de animação e quadros 3D realmente avançam",
+      "pass": true,
+      "detail": {
+        "before": {
+          "camera": {
+            "azimuth": 0.56,
+            "elevation": 0.6,
+            "distance": 67,
+            "target": [
+              0,
+              2.5,
+              -7
+            ]
+          },
+          "sceneKind": "generic-conceptual-hydraulic-facility",
+          "selected": "Sistema Cantareira",
+          "volumePct": 60.7818167,
+          "waterHeight": 3.4802635600500005,
+          "waterTarget": 3.4802635600500005,
+          "waterVisible": true,
+          "flowIllustrative": true,
+          "treeCount": 1950,
+          "treeInstances": 3120,
+          "motionEnabled": true,
+          "animationTime": 27.398986,
+          "cascadeTime": 27.398986,
+          "visibleCascadeCount": 8,
+          "shadowEnabled": true,
+          "quality": "medium",
+          "renderedFrames": 29,
+          "drawCalls": 27,
+          "triangles": 330528
+        },
+        "after": {
+          "camera": {
+            "azimuth": 0.56,
+            "elevation": 0.6,
+            "distance": 67,
+            "target": [
+              0,
+              2.5,
+              -7
+            ]
+          },
+          "sceneKind": "generic-conceptual-hydraulic-facility",
+          "selected": "Sistema Cantareira",
+          "volumePct": 60.7818167,
+          "waterHeight": 3.4802635600500005,
+          "waterTarget": 3.4802635600500005,
+          "waterVisible": true,
+          "flowIllustrative": true,
+          "treeCount": 1950,
+          "treeInstances": 3120,
+          "motionEnabled": true,
+          "animationTime": 35.781886,
+          "cascadeTime": 35.781886,
+          "visibleCascadeCount": 8,
+          "shadowEnabled": true,
+          "quality": "medium",
+          "renderedFrames": 36,
+          "drawCalls": 27,
+          "triangles": 330528
+        },
+        "wall_seconds": 8.097446388000037,
+        "indicative_rendered_fps": 0.8644700643370247
+      }
+    },
+    {
+      "name": "Renderização de água não altera dado do KPI",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Superfície muda mesmo sem cascatas, câmera e dados fixos",
+      "pass": true,
+      "detail": {
+        "changed_pixels": 166294,
+        "ratio": 0.22312117943185905
+      }
+    },
+    {
+      "name": "Pausar água congela relógio visual",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Animar água retoma movimento sem mudar KPI",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Movimento reduzido pausa automaticamente",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Usuário pode ativar água voluntariamente em movimento reduzido",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Qualidade baixa reduz sombras",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": true,
+        "treeCount": 1950,
+        "treeInstances": 1560,
+        "motionEnabled": false,
+        "animationTime": 62.91408600000001,
+        "cascadeTime": 62.91408600000001,
+        "visibleCascadeCount": 8,
+        "shadowEnabled": false,
+        "quality": "low",
+        "renderedFrames": 60,
+        "drawCalls": 27,
+        "triangles": 330528
+      }
+    },
+    {
+      "name": "Qualidade alta restaura sombras",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": true,
+        "treeCount": 1950,
+        "treeInstances": 3900,
+        "motionEnabled": false,
+        "animationTime": 62.91408600000001,
+        "cascadeTime": 62.91408600000001,
+        "visibleCascadeCount": 8,
+        "shadowEnabled": true,
+        "quality": "high",
+        "renderedFrames": 60,
+        "drawCalls": 27,
+        "triangles": 330528
+      }
+    },
+    {
+      "name": "Desligar fluxo ilustrativo oculta cascatas sem alterar o dado",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": false,
+        "treeCount": 1950,
+        "treeInstances": 1560,
+        "motionEnabled": false,
+        "animationTime": 62.91408600000001,
+        "cascadeTime": 62.91408600000001,
+        "visibleCascadeCount": 0,
+        "shadowEnabled": false,
+        "quality": "low",
+        "renderedFrames": 61,
+        "drawCalls": 27,
+        "triangles": 190128
+      }
+    },
+    {
+      "name": "Fluxo desativado identificado no controle",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Religar fluxo visual restaura cascatas",
+      "pass": true,
+      "detail": {
+        "camera": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "sceneKind": "generic-conceptual-hydraulic-facility",
+        "selected": "Sistema Cantareira",
+        "volumePct": 60.7818167,
+        "waterHeight": 3.4802635600500005,
+        "waterTarget": 3.4802635600500005,
+        "waterVisible": true,
+        "flowIllustrative": true,
+        "treeCount": 1950,
+        "treeInstances": 1560,
+        "motionEnabled": false,
+        "animationTime": 62.91408600000001,
+        "cascadeTime": 62.91408600000001,
+        "visibleCascadeCount": 8,
+        "shadowEnabled": false,
+        "quality": "low",
+        "renderedFrames": 63,
+        "drawCalls": 27,
+        "triangles": 190128
+      }
+    },
+    {
+      "name": "Orbitar com mouse altera azimute/elevação",
+      "pass": true,
+      "detail": {
+        "before": {
+          "azimuth": 0.56,
+          "elevation": 0.6,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "after": {
+          "azimuth": 0.20000000000000015,
+          "elevation": 0.7499999999999999,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        }
+      }
+    },
+    {
+      "name": "Zoom pela roda aproxima a câmera",
+      "pass": true,
+      "detail": {
+        "before": {
+          "azimuth": 0.20000000000000015,
+          "elevation": 0.7499999999999999,
+          "distance": 67,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        },
+        "after": {
+          "azimuth": 0.20000000000000015,
+          "elevation": 0.7499999999999999,
+          "distance": 58,
+          "target": [
+            0,
+            2.5,
+            -7
+          ]
+        }
+      }
+    },
+    {
+      "name": "Seleção de estrutura reservatorio",
+      "pass": true,
+      "detail": "Reservatório • 60,8% de volume útil na data. Altura visual normalizada, sem batimetria."
+    },
+    {
+      "name": "Seleção de estrutura barragem",
+      "pass": true,
+      "detail": "Barragem • estrutura genérica. Fluxo animado é ilustrativo, não abertura real de comportas."
+    },
+    {
+      "name": "Seleção de estrutura jusante",
+      "pass": true,
+      "detail": "Jusante • escoamento ilustrativo. Defluência observada: — m³/s."
+    },
+    {
+      "name": "Tela cheia real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Saída da tela cheia real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Filtro oferece todos os quatro reservatórios e sistema",
+      "pass": true,
+      "detail": [
+        {
+          "value": "Sistema Cantareira",
+          "label": "Sistema Cantareira"
+        },
+        {
+          "value": "Jaguari-Jacareí",
+          "label": "Jaguari-Jacareí"
+        },
+        {
+          "value": "Cachoeira",
+          "label": "Cachoeira"
+        },
+        {
+          "value": "Atibainha",
+          "label": "Atibainha"
+        },
+        {
+          "value": "Paiva Castro",
+          "label": "Paiva Castro"
+        }
+      ]
+    },
+    {
+      "name": "KPI volume real Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "ui": "43,5%",
+        "expected": 43.54395045
+      }
+    },
+    {
+      "name": "Data/filtro sincronizado Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "reservoir": "Sistema Cantareira"
+      }
+    },
+    {
+      "name": "Volume da maquete Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "pct": 43.54395045,
+        "expected": 43.54395045
+      }
+    },
+    {
+      "name": "Alvo geométrico normalizado Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "target": 2.592513448175,
+        "expected": 2.592513448175
+      }
+    },
+    {
+      "name": "Altura geométrica real e visibilidade Sistema Cantareira",
+      "pass": true,
+      "detail": 2.592513448175
+    },
+    {
+      "name": "Leitura visível da maquete Sistema Cantareira",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KPI volume_hm3 Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "value": "427,41",
+        "expected": "427.41000000"
+      }
+    },
+    {
+      "name": "KPI cota_m Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "value": "—",
+        "expected": ""
+      }
+    },
+    {
+      "name": "KPI afluencia_m3s Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "value": "—",
+        "expected": ""
+      }
+    },
+    {
+      "name": "KPI defluencia_m3s Sistema Cantareira",
+      "pass": true,
+      "detail": {
+        "value": "—",
+        "expected": ""
+      }
+    },
+    {
+      "name": "KPI volume real Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "ui": "43,8%",
+        "expected": 43.81
+      }
+    },
+    {
+      "name": "Data/filtro sincronizado Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "reservoir": "Jaguari-Jacareí"
+      }
+    },
+    {
+      "name": "Volume da maquete Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "pct": 43.81,
+        "expected": 43.81
+      }
+    },
+    {
+      "name": "Alvo geométrico normalizado Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "target": 2.6062150000000006,
+        "expected": 2.606215
+      }
+    },
+    {
+      "name": "Altura geométrica real e visibilidade Jaguari-Jacareí",
+      "pass": true,
+      "detail": 2.6062150000000006
+    },
+    {
+      "name": "Leitura visível da maquete Jaguari-Jacareí",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KPI volume_hm3 Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "value": "353,98",
+        "expected": "353.98000000"
+      }
+    },
+    {
+      "name": "KPI cota_m Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "value": "833,40",
+        "expected": "833.40000000"
+      }
+    },
+    {
+      "name": "KPI afluencia_m3s Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "value": "62,68",
+        "expected": "62.68000000"
+      }
+    },
+    {
+      "name": "KPI defluencia_m3s Jaguari-Jacareí",
+      "pass": true,
+      "detail": {
+        "value": "0,25",
+        "expected": "0.25000000"
+      }
+    },
+    {
+      "name": "KPI volume real Cachoeira",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "ui": "68,7%",
+        "expected": 68.71
+      }
+    },
+    {
+      "name": "Data/filtro sincronizado Cachoeira",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "reservoir": "Cachoeira"
+      }
+    },
+    {
+      "name": "Volume da maquete Cachoeira",
+      "pass": true,
+      "detail": {
+        "pct": 68.71,
+        "expected": 68.71
+      }
+    },
+    {
+      "name": "Alvo geométrico normalizado Cachoeira",
+      "pass": true,
+      "detail": {
+        "target": 3.888565,
+        "expected": 3.888565
+      }
+    },
+    {
+      "name": "Altura geométrica real e visibilidade Cachoeira",
+      "pass": true,
+      "detail": 3.888565
+    },
+    {
+      "name": "Leitura visível da maquete Cachoeira",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KPI volume_hm3 Cachoeira",
+      "pass": true,
+      "detail": {
+        "value": "47,86",
+        "expected": "47.86000000"
+      }
+    },
+    {
+      "name": "KPI cota_m Cachoeira",
+      "pass": true,
+      "detail": {
+        "value": "819,24",
+        "expected": "819.24000000"
+      }
+    },
+    {
+      "name": "KPI afluencia_m3s Cachoeira",
+      "pass": true,
+      "detail": {
+        "value": "20,62",
+        "expected": "20.62000000"
+      }
+    },
+    {
+      "name": "KPI defluencia_m3s Cachoeira",
+      "pass": true,
+      "detail": {
+        "value": "1,50",
+        "expected": "1.50000000"
+      }
+    },
+    {
+      "name": "KPI volume real Atibainha",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "ui": "23,8%",
+        "expected": 23.79
+      }
+    },
+    {
+      "name": "Data/filtro sincronizado Atibainha",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "reservoir": "Atibainha"
+      }
+    },
+    {
+      "name": "Volume da maquete Atibainha",
+      "pass": true,
+      "detail": {
+        "pct": 23.79,
+        "expected": 23.79
+      }
+    },
+    {
+      "name": "Alvo geométrico normalizado Atibainha",
+      "pass": true,
+      "detail": {
+        "target": 1.5751850000000003,
+        "expected": 1.5751849999999998
+      }
+    },
+    {
+      "name": "Altura geométrica real e visibilidade Atibainha",
+      "pass": true,
+      "detail": 1.5751850000000003
+    },
+    {
+      "name": "Leitura visível da maquete Atibainha",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KPI volume_hm3 Atibainha",
+      "pass": true,
+      "detail": {
+        "value": "22,90",
+        "expected": "22.90000000"
+      }
+    },
+    {
+      "name": "KPI cota_m Atibainha",
+      "pass": true,
+      "detail": {
+        "value": "783,12",
+        "expected": "783.12000000"
+      }
+    },
+    {
+      "name": "KPI afluencia_m3s Atibainha",
+      "pass": true,
+      "detail": {
+        "value": "23,14",
+        "expected": "23.14000000"
+      }
+    },
+    {
+      "name": "KPI defluencia_m3s Atibainha",
+      "pass": true,
+      "detail": {
+        "value": "1,50",
+        "expected": "1.50000000"
+      }
+    },
+    {
+      "name": "KPI volume real Paiva Castro",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "ui": "35,0%",
+        "expected": 35.02
+      }
+    },
+    {
+      "name": "Data/filtro sincronizado Paiva Castro",
+      "pass": true,
+      "detail": {
+        "date": "2026-10-12",
+        "reservoir": "Paiva Castro"
+      }
+    },
+    {
+      "name": "Volume da maquete Paiva Castro",
+      "pass": true,
+      "detail": {
+        "pct": 35.02,
+        "expected": 35.02
+      }
+    },
+    {
+      "name": "Alvo geométrico normalizado Paiva Castro",
+      "pass": true,
+      "detail": {
+        "target": 2.15353,
+        "expected": 2.1535300000000004
+      }
+    },
+    {
+      "name": "Altura geométrica real e visibilidade Paiva Castro",
+      "pass": true,
+      "detail": 2.15353
+    },
+    {
+      "name": "Leitura visível da maquete Paiva Castro",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KPI volume_hm3 Paiva Castro",
+      "pass": true,
+      "detail": {
+        "value": "2,67",
+        "expected": "2.67000000"
+      }
+    },
+    {
+      "name": "KPI cota_m Paiva Castro",
+      "pass": true,
+      "detail": {
+        "value": "744,47",
+        "expected": "744.47000000"
+      }
+    },
+    {
+      "name": "KPI afluencia_m3s Paiva Castro",
+      "pass": true,
+      "detail": {
+        "value": "10,73",
+        "expected": "10.73000000"
+      }
+    },
+    {
+      "name": "KPI defluencia_m3s Paiva Castro",
+      "pass": true,
+      "detail": {
+        "value": "0,10",
+        "expected": "0.10000000"
+      }
+    },
+    {
+      "name": "Reconciliação dinâmica de pelo menos quatro séries",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "CSV exportado do navegador reconciliado com Gold",
+      "pass": true,
+      "detail": {
+        "name": "aqua-nexus-2018-01-01-2026-11-30.csv",
+        "bytes": 443985,
+        "rows": 3256
+      }
+    },
+    {
+      "name": "PNG Plotly válido",
+      "pass": true,
+      "detail": {
+        "name": "aqua-nexus-volumePlot.png",
+        "bytes": 168322
+      }
+    },
+    {
+      "name": "PNG 3D real exportado válido",
+      "pass": true,
+      "detail": {
+        "name": "aqua-nexus-3d-2026-10-12.png",
+        "bytes": 1149494,
+        "size": [
+          1238,
+          676
+        ]
+      }
+    },
+    {
+      "name": "Recorte de datas inclusivo e sincronizado",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Posicionamento manual na linha temporal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Reprodução avança data e pausa a linha do tempo",
+      "pass": true,
+      "detail": {
+        "before": "2025-11-01",
+        "during": "2025-11-03",
+        "after": "2025-11-03",
+        "paused": "2025-11-03"
+      }
+    },
+    {
+      "name": "Controle de cena #aerial",
+      "pass": true,
+      "detail": {
+        "azimuth": 0.04,
+        "elevation": 1.49,
+        "distance": 92,
+        "target": [
+          0,
+          0,
+          -10
+        ]
+      }
+    },
+    {
+      "name": "Controle de cena #iso",
+      "pass": true,
+      "detail": {
+        "azimuth": 0.56,
+        "elevation": 0.6,
+        "distance": 67,
+        "target": [
+          0,
+          2.5,
+          -7
+        ]
+      }
+    },
+    {
+      "name": "Controle de cena #focus",
+      "pass": true,
+      "detail": {
+        "azimuth": 0.36,
+        "elevation": 0.42,
+        "distance": 49,
+        "target": [
+          0,
+          3.6,
+          2.7
+        ]
+      }
+    },
+    {
+      "name": "Controle de cena #zoomIn",
+      "pass": true,
+      "detail": {
+        "azimuth": 0.36,
+        "elevation": 0.42,
+        "distance": 45,
+        "target": [
+          0,
+          3.6,
+          2.7
+        ]
+      }
+    },
+    {
+      "name": "Controle de cena #zoomOut",
+      "pass": true,
+      "detail": {
+        "azimuth": 0.36,
+        "elevation": 0.42,
+        "distance": 49,
+        "target": [
+          0,
+          3.6,
+          2.7
+        ]
+      }
+    },
+    {
+      "name": "Controle de cena #mode2d",
+      "pass": true,
+      "detail": {
+        "azimuth": 0.36,
+        "elevation": 0.42,
+        "distance": 49,
+        "target": [
+          0,
+          3.6,
+          2.7
+        ]
+      }
+    },
+    {
+      "name": "Modo 2D ativo",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Modo 2D mantém comparação dos quatro reservatórios",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Retorno ao 3D",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Restaurar filtros",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Aba acessível historical",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Cinco traços de séries históricas com legenda",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Legenda oculta série real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Legenda restaura série real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sistema não apresenta vazão agregada inventada",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Vazões individuais disponíveis",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "PNG histórico exportado",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Aba acessível mlops",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Snapshot da governança MLOps preservado",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Previsão e checagem retrospectiva externa distintas",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Modelo não gera previsão individual inventada",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Aba acessível governance",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Governança explica que a geometria 3D não é real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Nenhuma requisição externa desktop",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Nenhum erro JavaScript desktop",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Nenhum erro console desktop",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Responsividade 768×1024",
+      "pass": true,
+      "detail": {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 1024,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 634,
+            "h": 520
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Maquete visível 768",
+      "pass": true,
+      "detail": {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 1024,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 634,
+            "h": 520
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Movimento reduzido respeitado 768",
+      "pass": true,
+      "detail": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    {
+      "name": "Sem erros e rede 768",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "remote": [],
+        "console": []
+      }
+    },
+    {
+      "name": "Responsividade 390×844",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 844,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 352,
+            "h": 410
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Maquete visível 390",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 844,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 352,
+            "h": 410
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Movimento reduzido respeitado 390",
+      "pass": true,
+      "detail": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    {
+      "name": "Seleção com toque mobile",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sem erros e rede 390",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "remote": [],
+        "console": []
+      }
+    },
+    {
+      "name": "Responsividade 1280×720",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "height": 720,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 746,
+            "h": 410
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Maquete visível 1280",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "height": 720,
+        "title": "AQUA NEXUS v1.2 • Brazil Water Intelligence",
+        "canvas": [
+          {
+            "w": 746,
+            "h": 410
+          }
+        ],
+        "plots": 1
+      }
+    },
+    {
+      "name": "Movimento reduzido respeitado 1280",
+      "pass": true,
+      "detail": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    {
+      "name": "Sem erros e rede 1280",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "remote": [],
+        "console": []
+      }
+    },
+    {
+      "name": "Fallback 2D sem WebGL real",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fallback mantém KPIs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Seleção funcional mesmo sem WebGL",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fallback sem exceções/rede; falha WebGL esperada tratada",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "remote": [],
+        "console": [
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Failed to create a WebGL2 context.",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Failed to create a WebGL2 context.",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: Error creating WebGL context."
+        ],
+        "unexpected": []
+      }
+    }
+  ]
+}

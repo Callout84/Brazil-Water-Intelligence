@@ -1,14 +1,14 @@
 {
-  "html_sha256": "4e067427e80b0da83d2ec1b4418a2ea636c95dd56680c29ee85752fbba11cd3f",
+  "html_sha256": "f9b45e3f7bc84f4b16e7bd558f2456dcf5056a5136c5fb2dc373482d16852a13",
   "frames": 176,
   "fps": 12,
   "silent_video": true,
   "mp4": {
-    "bytes": 994744,
+    "bytes": 1522690,
     "width": 1280,
     "height": 720,
     "duration_s": 14.666667,
-    "sha256": "ae6203b79ebb5f66625c731b1a9db2a153bb4df67cd7a84ce1974a428926c68b",
+    "sha256": "3605aeb3d22449242ae47237f54036ce5e2e8f656c9270fae08f6bcbc20d0cac",
     "decode_all_frames_exit_code": 0
   },
   "gif": {
@@ -16,124 +16,244 @@
     "width": 960,
     "height": 540,
     "duration_ms": 14660,
-    "bytes": 2208268,
-    "sha256": "23c2b23f5ea6a555c9cf7a074e77f0807e2b579c4121a231ea9a91a8583d6b6e"
+    "bytes": 4027418,
+    "sha256": "df20cf8d3d222961c117a2cddcb7206a68aefc0283bf0d6e815f755c9b65c28f"
   },
   "actual_interactions": [
     {
-      "segment": "Resumo oficial histórico 30/11",
+      "segment": "Resumo histórico observado em 30/11/2026",
       "frame": 0,
       "date": "2026-11-30",
       "reservoir": "Sistema Cantareira",
       "view": "executive",
-      "playing": false
+      "playing": false,
+      "motion_enabled": true
     },
     {
-      "segment": "Comparação período de menor volume",
-      "frame": 17,
-      "date": "2026-01-13",
+      "segment": "Água em movimento, câmera isométrica e data fixa",
+      "frame": 14,
+      "date": "2026-11-30",
       "reservoir": "Sistema Cantareira",
       "view": "executive",
-      "playing": false
+      "playing": false,
+      "motion_enabled": true
     },
     {
-      "segment": "Atibainha selecionada + câmera detalhada",
-      "frame": 34,
-      "date": "2026-01-13",
-      "reservoir": "Atibainha",
-      "view": "executive",
-      "playing": false
-    },
-    {
-      "segment": "Fluxo ilustrativo desligado",
-      "frame": 48,
-      "date": "2026-01-13",
-      "reservoir": "Atibainha",
-      "view": "executive",
-      "playing": false
-    },
-    {
-      "segment": "Fluxo ilustrativo ligado",
-      "frame": 55,
-      "date": "2026-01-13",
-      "reservoir": "Atibainha",
-      "view": "executive",
-      "playing": false
-    },
-    {
-      "segment": "Vista aérea",
+      "segment": "Água pausada; data e volume histórico inalterados",
       "frame": 62,
-      "date": "2026-01-13",
-      "reservoir": "Atibainha",
-      "view": "executive",
-      "playing": false
-    },
-    {
-      "segment": "Reprodução histórica em velocidade 1x",
-      "frame": 73,
-      "date": "2026-11-01"
-    },
-    {
-      "segment": "Pausa e data histórica atualizada",
-      "frame": 119,
       "date": "2026-11-30",
       "reservoir": "Sistema Cantareira",
       "view": "executive",
-      "playing": false
+      "playing": false,
+      "motion_enabled": false
     },
     {
-      "segment": "Alternativa 2D",
-      "frame": 127,
+      "segment": "Água retomada, detalhe do vertedouro e data fixa",
+      "frame": 84,
       "date": "2026-11-30",
       "reservoir": "Sistema Cantareira",
       "view": "executive",
-      "playing": false
+      "playing": false,
+      "motion_enabled": true
+    },
+    {
+      "segment": "Vista aérea da maquete conceitual",
+      "frame": 132,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "view": "executive",
+      "playing": false,
+      "motion_enabled": false
     },
     {
       "segment": "MLOps executado localmente — métricas e versão",
-      "frame": 138,
+      "frame": 146,
       "date": "2026-11-30",
       "reservoir": "Sistema Cantareira",
       "view": "mlops",
-      "playing": false
+      "playing": false,
+      "motion_enabled": false
     },
     {
-      "segment": "Dashboard e exportação CSV",
-      "frame": 162,
+      "segment": "Retorno ao resumo histórico do dashboard",
+      "frame": 164,
       "date": "2026-11-30",
       "reservoir": "Sistema Cantareira",
       "view": "executive",
-      "playing": false
+      "playing": false,
+      "motion_enabled": false
     }
   ],
   "compositor_capture": [
     {
-      "method": "real sequential Chromium compositor screenshots; retimed for GIF",
-      "captured_frames": 9,
-      "unique_frames": 9,
-      "end_date": "2026-11-30",
-      "observed_dates": [
-        "2026-11-04",
-        "2026-11-07",
-        "2026-11-10",
-        "2026-11-14",
-        "2026-11-18",
-        "2026-11-22",
-        "2026-11-25",
-        "2026-11-28",
-        "2026-11-30"
+      "segment": "Água em movimento, câmera isométrica e data fixa",
+      "method": "real successive Chromium compositor screenshots, retimed, no interpolation",
+      "captured_frames": 16,
+      "unique_frames": 16,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "camera": {
+        "azimuth": 0.56,
+        "elevation": 0.6,
+        "distance": 67,
+        "target": [
+          0,
+          2.5,
+          -7
+        ]
+      },
+      "observed_volume_pct": 60.7818167,
+      "fixed_water_height": 3.4802635600500005,
+      "visible_cascades": 8,
+      "visual_seconds_from": 47.831556000000006,
+      "visual_seconds_to": 157.643756,
+      "rendered_frames_from": 28,
+      "rendered_frames_to": 124,
+      "changed_canvas_pixels": 133636,
+      "canvas_pixels": 648096,
+      "changed_canvas_ratio": 0.20619784723250875,
+      "elapsed_capture_seconds": 120.742874787,
+      "source_frame_sha256": [
+        "3e05c376dbd88142f7f864c2fc74133a2cb325a21eb139e9d72a23a57d7628d4",
+        "ef2b993a6f2688b79c79991f3a892b4b3825d83148cd55c7f86d3dbde925b617",
+        "290ae3c2cadd37ad128c2268ab02d8a899da7f39cb0dc6e63883d9343cbe3753",
+        "d3fcf8a17ef8b154eb704e53181cf4f4a083b8dfcdb3bebf4ab90a878254e2f0",
+        "6d3c675a1fb66a6c1a1f8f4f38bd1dcbedd4826534728e18c6343b0f1a83d901",
+        "95299ec1fa629d6fb07e14542744577421997ea221e8905e68c17e2cfaf36a64",
+        "35ea1d90d4de6a758f62dd8e3ab6c61caf40c417573fd74ed8c93d7fbb1ae625",
+        "198481a152c1e565ba016a8bc25e40bbceb2f480e457a5962cbdf7b3562a9e3a",
+        "21a80fb0eb9f52f0483a5450909e30574f0b0dc5024e919f7a49d24d98fb41b8",
+        "0e5333df4fc87edd3e49d6c895b7a031bab40afb872b59fce73400e1f54d582c",
+        "6d2034c23731f9e1d28e4337511dc7b2a86cfad7dfdaebcccf0aa234d9b220e3",
+        "472a5b5a126e94fd9e419330ce9808f7b7a80735b2171271f9ddef11c0c077aa",
+        "dbb79a6ebb7bba70b0611a10b83de3f8eeb01f676d13e07027465172865ad479",
+        "5f60b4583c4dfa9055cf70a42706269aca0f24f108650625ceed2d1450b1e485",
+        "40d6b2804a8baa2582b62764087a6a37eb7f33e0822fcd8f5868dbc769393cab",
+        "b9eb35a687faeba47b8e0d0fff652025b3ce7dadbf57b2c02ab86c0be9d917d1"
       ],
-      "elapsed_capture_seconds": 25.13404177299992
+      "capture_elapsed_seconds": [
+        10.984325144999985,
+        21.702685081999988,
+        31.746607564999977,
+        40.48625860999999,
+        47.73606411999998,
+        57.653358491999995,
+        65.08702249800001,
+        74.721443368,
+        83.78846203699999,
+        89.12420962800002,
+        93.33638790999998,
+        101.21822854999999,
+        105.627031338,
+        111.30346249299998,
+        114.74954150000002,
+        120.742874787
+      ]
+    },
+    {
+      "segment": "Pausa da água, data fixa",
+      "method": "two actual Chromium compositor screenshots 900ms apart",
+      "captured_frames": 2,
+      "unique_frames": 1,
+      "date": "2026-11-30",
+      "visual_seconds_before": 162.810156,
+      "visual_seconds_after": 162.810156,
+      "canvas_pixels_identical": true,
+      "source_frame_sha256": [
+        "866aef41e57588037d09f270b4708a7ac55631d801b9197fb7b6c8816f2561c9",
+        "866aef41e57588037d09f270b4708a7ac55631d801b9197fb7b6c8816f2561c9"
+      ]
+    },
+    {
+      "segment": "Água retomada, detalhe do vertedouro e data fixa",
+      "method": "real successive Chromium compositor screenshots, retimed, no interpolation",
+      "captured_frames": 16,
+      "unique_frames": 16,
+      "date": "2026-11-30",
+      "reservoir": "Sistema Cantareira",
+      "camera": {
+        "azimuth": 0.36,
+        "elevation": 0.42,
+        "distance": 49,
+        "target": [
+          0,
+          3.6,
+          2.7
+        ]
+      },
+      "observed_volume_pct": 60.7818167,
+      "fixed_water_height": 3.4802635600500005,
+      "visible_cascades": 8,
+      "visual_seconds_from": 167.30995599999997,
+      "visual_seconds_to": 301.45465600000006,
+      "rendered_frames_from": 138,
+      "rendered_frames_to": 235,
+      "changed_canvas_pixels": 134822,
+      "canvas_pixels": 648096,
+      "changed_canvas_ratio": 0.20802782303856218,
+      "elapsed_capture_seconds": 138.82026478399996,
+      "source_frame_sha256": [
+        "b450ac5762014bcb1c85009203be71c593508a8c096e075ac43f4c99aba27076",
+        "c57f682f1e0f3eb63b76954ec69db03ca83a698ce5ed87f85dcad01f429c77ff",
+        "77fdb91bf8029e7eaa7c09b2e798a53bc944ab8efe2cc9fcc1adf1e2735c8b12",
+        "7b0fab204fc5550df0cd5ebf982bf8e615f61021c3f772063d0f3aa131d2852d",
+        "0804d6ff0cb5f40061241027a9f00b2546f20b910196e6c4aac9112ffa3c4e63",
+        "dafa578a00bb840ed0adf8955156a76f446eb4194bc5234734255efe50bf1569",
+        "90ae358ef408e4e4b96ab694ade98234784990ed9b950ebaee5b9de306929d67",
+        "5dd529b71db23e6da2948a860f2942c929b126876ae4bfdd050baf3a08ca20a3",
+        "afe6fcb97155a6849ba17bc45da08090e217a004e6aee11d7f602f46a039ee69",
+        "d08320be6234457062597cc58425454f292064c96c018c90b9751ca3c289841d",
+        "fbc54ac8c13ec6b684155d88cc646beb7a7d5adfb5738e8cb69feca4f91aaf67",
+        "276d9c9d4c4ea206f17a99fc35757bf6090c193742fd11c77b636da094c7439a",
+        "393e21bbf92b4d0cba286866a78e0f917377eb890de79949477325be5337874f",
+        "bd66bdef4832876359477f05e3f9a722685a38d43f82af9e14e844ee7a567a96",
+        "e54d66e215682caebecc554efbd14892e840ffed5886b4e4952c69a535fc79b9",
+        "421815ae8ad966ca0ca83767d9a74db437cf09e3c73bcf0695c12708a04867cb"
+      ],
+      "capture_elapsed_seconds": [
+        4.931386232999955,
+        13.257806116999973,
+        21.806114869999988,
+        31.004615134999995,
+        39.08190532699996,
+        53.634141470999964,
+        63.46461079699998,
+        72.56894262399999,
+        83.765185637,
+        92.24544193899999,
+        101.37878387399996,
+        110.84539313299996,
+        119.24671232199995,
+        126.18078727199998,
+        132.68072661599996,
+        138.82026478399996
+      ]
     }
   ],
-  "no_remote_requests": true,
-  "no_js_errors": true,
   "cover": {
-    "source": "assets/qa_desktop.png",
-    "source_sha256": "1b1da19eb71c58ef8c102372434b51776fc77e777ffe4b43e69b6d592ee199ab",
+    "source": "assets/cover_source.png",
+    "source_sha256": "214681ac9dc5cbea66a0de5915833ad28f48bf42f0c3dae6b2c09656e9518b42",
     "width": 1600,
     "height": 900,
-    "sha256": "4001ee77d0bea2c6b49842267f315c3b67f0f957ec20962703a3ca1f716b8eaf"
+    "sha256": "02d2df8481d577e93b412e85a510b0be491a379ead0a3668491be6b45be298af"
   },
-  "capture_retest": "CDP screencast inicial não produziu mais de 3 quadros com software WebGL sob carga concorrente; recaptura real com 9 screenshots sequenciais distintos em 9 datas, retimada em GIF. Não é captura contínua em 12 fps."
+  "capture_note": "Real consecutive Chromium compositor screenshots, retimed at 12 fps for presentation; no temporal interpolation or fabricated frames. Historical data remains fixed during moving-water segments. Chromium fullscreen produced a 640×360 rendered panel in the upper-left of a padded 1280×720 output; 132 delivery frames were cropped and spatially resized to remove only black padding. The two water-motion segments and the pause comparison use original captured PNG bytes.",
+  "no_remote_requests": true,
+  "no_js_errors": true,
+  "fullscreen_padded_frames_normalized": 132,
+  "all_delivery_source_frames_no_black_quadrant": true,
+  "contact_sheet": {
+    "sha256": "49104d6bcefc2576ef40a00233a239142fb81af1467daf68264183354473d521",
+    "sampled_frames": [
+      0,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150,
+      175
+    ]
+  },
+  "gif_decoded_frames_no_black_quadrant": true
 }

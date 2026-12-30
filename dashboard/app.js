@@ -154,11 +154,37 @@ crown.castShadow=true;crown.receiveShadow=true;trunk.castShadow=false;crown.coun
 const waterUniforms={time:{value:0},flow:{value:1}};
 const waterVertex=`varying vec3 vWorld;void main(){vec4 p=modelMatrix*vec4(position,1.);vWorld=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}`;
 const waterFrag=`varying vec3 vWorld;uniform float time;uniform float downstream;uniform float flow;
-float wave(vec2 p){return sin(dot(p,vec2(1.6,.56))+time*.55+1.6*sin(p.y*.16+p.x*.11))*.24+sin(dot(p,vec2(-.58,2.7))-time*.41+1.8*sin(p.x*.22-p.y*.09))*.14+sin(dot(p,vec2(4.2,-2.2))+time*1.15+1.9*sin(p.y*.31+p.x*.13))*.044+sin(dot(p,vec2(8.2,7.1))-time*1.7+1.5*sin(p.x*.45-p.y*.31))*.018;}
-void main(){vec2 p=vWorld.xz;float a=wave(p);vec3 n=normalize(vec3((a-wave(p+vec2(.10,0.)))*.68,.22,(a-wave(p+vec2(0.,.10)))*.68));vec3 V=normalize(cameraPosition-vWorld);float fres=pow(1.-clamp(dot(n,V),0.,1.),3.);vec3 sun=normalize(vec3(-.46,.80,-.20));float spec=pow(max(dot(reflect(-sun,n),V),0.),85.);float detail=.5+.5*sin(dot(p,vec2(.23,.14))+.9*sin(p.y*.21));vec3 base=mix(vec3(.012,.17,.235),vec3(.025,.35,.42),detail*.7);vec3 col=mix(base,vec3(.27,.51,.61),.13+fres*.51);col+=vec3(1.,.94,.74)*spec*.58;col+=vec3(.028,.08,.09)*a;
-if(downstream>.5){float centerFoam=exp(-pow(p.x/11.0,2.))*exp(-max(p.y-8.,0.)*.095)*smoothstep(3.,9.,p.y);float rip=.5+.5*sin(p.y*2.1-time*2.2+sin(p.x*1.13)*1.9);float foam=flow*centerFoam*pow(rip,5.)*.65;col=mix(col,vec3(.78,.94,.95),foam);}
-gl_FragColor=vec4(col,1.);
-#include <colorspace_fragment>
+// Visual only: layered travelling waves in world coordinates, not measured velocity.
+float wave(vec2 p){
+ float drift=downstream>.5?flow*.72:0.0;
+ p.y-=time*drift;
+ return sin(dot(p,vec2(.54,.87))-time*1.42+1.1*sin(p.x*.13))*.36
+ +sin(dot(p,vec2(-1.22,.44))-time*1.88+1.3*sin(p.y*.16))*.20
+ +sin(dot(p,vec2(2.15,1.80))+time*2.52+1.7*sin(p.x*.19+p.y*.11))*.075
+ +sin(dot(p,vec2(-4.2,3.0))-time*3.16)*.024;
+}
+void main(){
+ vec2 p=vWorld.xz;float a=wave(p);
+ vec3 n=normalize(vec3((a-wave(p+vec2(.24,0.)))*2.3,.35,(a-wave(p+vec2(0.,.24)))*2.3));
+ vec3 V=normalize(cameraPosition-vWorld);
+ float fres=pow(1.-clamp(dot(n,V),0.,1.),2.6);
+ vec3 sun=normalize(vec3(-.46,.80,-.20));
+ float spec=pow(max(dot(reflect(-sun,n),V),0.),27.);
+ // Broad changing reflection patterns remain visible at the default camera distance.
+ float swell=wave(p*.42+vec2(19.,-7.));
+ float crest=smoothstep(.05,.48,a);
+ vec3 base=mix(vec3(.012,.13,.20),vec3(.025,.30,.39),.5+.5*swell);
+ vec3 col=mix(base,vec3(.24,.48,.60),.15+fres*.48);
+ col+=vec3(.035,.10,.13)*crest+vec3(1.,.94,.76)*spec*.48;
+ if(downstream>.5){
+  float lateral=p.x/11.0;
+  float centerFoam=exp(-lateral*lateral)*exp(-max(p.y-8.,0.)*.095)*smoothstep(3.,9.,p.y);
+  float rip=.5+.5*sin(p.y*1.65-time*3.8+sin(p.x*.64)*1.9);
+  float foam=flow*centerFoam*pow(rip,4.)*.76;
+  col=mix(col,vec3(.78,.94,.95),foam);
+ }
+ gl_FragColor=vec4(col,1.);
+ #include <colorspace_fragment>
 }`;
 function waterplane(w,d,x,z,y,down){let mat=new THREE.ShaderMaterial({uniforms:{time:waterUniforms.time,flow:waterUniforms.flow,downstream:{value:down}},vertexShader:waterVertex,fragmentShader:waterFrag,side:THREE.DoubleSide});let m=mesh(new THREE.PlaneGeometry(w,d),mat,x,y,z,false);m.rotation.x=-Math.PI/2;return m}
 const upstream=pick(waterplane(151,135,0,-70.1,3.9,0),'reservatorio'),downstream=pick(waterplane(143,105,0,55,.48,1),'jusante');
@@ -187,14 +213,34 @@ function selectFeature(k){activeFeature=k;featureText(k);setCamera(k==='reservat
 let dragging=false,px=0,py=0,moves=0;canvas.addEventListener('pointerdown',e=>{dragging=true;px=e.clientX;py=e.clientY;moves=0;canvas.setPointerCapture?.(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!dragging)return;let dx=e.clientX-px,dy=e.clientY-py;moves+=Math.abs(dx)+Math.abs(dy);az-=dx*.006;elev=clamp(elev+dy*.006,.18,1.49);px=e.clientX;py=e.clientY;camera()});canvas.addEventListener('pointerup',e=>{dragging=false;if(moves>6)return;const r=canvas.getBoundingClientRect();mouse.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(mouse,cam);const hit=ray.intersectObjects(picks.filter(o=>o.visible),false)[0];if(hit)selectFeature(hit.object.userData.kind)});canvas.addEventListener('pointercancel',()=>dragging=false);
 canvas.addEventListener('wheel',e=>{if(state.mode2d)return;e.preventDefault();distance=clamp(distance+e.deltaY*.045,28,145);camera()},{passive:false});
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();canvas.hidden=true;scene=null;enable2d()});
-const ro=new ResizeObserver(resize);ro.observe(el);reduce.addEventListener?.('change',()=>{dirty=true});resize();update();upstream.position.y=waterTarget;
+let motionEnabled=!reduce.matches;
+let lastFrame=0;
+document.addEventListener('visibilitychange',()=>{lastFrame=0;dirty=true});
+function syncMotion(){const b=$('waterMotionToggle');b.setAttribute('aria-pressed',String(motionEnabled));b.textContent=motionEnabled?'Pausar água':'Animar água';lastFrame=0;dirty=true;}
+const ro=new ResizeObserver(resize);ro.observe(el);reduce.addEventListener?.('change',()=>{motionEnabled=!reduce.matches;syncMotion()});$('waterMotionToggle').addEventListener('click',()=>{motionEnabled=!motionEnabled;syncMotion()});syncMotion();resize();update();upstream.position.y=waterTarget;
 $('spillwayToggle').addEventListener('click',()=>{showFlow=!showFlow;cascades.forEach(o=>o.visible=showFlow);waterUniforms.flow.value=showFlow?1:0;$('spillwayToggle').setAttribute('aria-pressed',String(showFlow));$('spillwayToggle').textContent=showFlow?'Fluxo visual ligado':'Fluxo visual desligado';dirty=true});
 document.querySelectorAll('[data-feature]').forEach(b=>b.addEventListener('click',()=>selectFeature(b.dataset.feature)));
-let last=0,elapsed=0,renderedFrames=0;function frame(t){requestAnimationFrame(frame);if(state.view!=='executive'||state.mode2d||!el.clientWidth||document.hidden)return;const hz=qualityLevel==='low'?15:qualityLevel==='high'?36:25;if(t-last<1000/hz)return;const dt=Math.min(.09,(t-last)/1000||.035);last=t;if(!reduce.matches){elapsed+=dt;waterUniforms.time.value=elapsed;cascadeUniforms.time.value=elapsed;upstream.position.y+=(waterTarget-upstream.position.y)*Math.min(1,dt*6)}else upstream.position.y=waterTarget;if(!reduce.matches||dirty){renderer.render(s,cam);renderedFrames++;dirty=false}}requestAnimationFrame(frame);
-scene={update,resize,setCamera,diagnostics:()=>({camera:{azimuth:az,elevation:elev,distance,target:target.toArray()},sceneKind:'generic-conceptual-hydraulic-facility',selected:state.reservoir,volumePct:rec(state.date,state.reservoir)?.volume_pct??null,waterHeight:upstream.position.y,waterTarget,waterVisible:upstream.visible,flowIllustrative:showFlow,treeCount:locations.length,treeInstances:crown.count,animationTime:waterUniforms.time.value,cascadeTime:cascadeUniforms.time.value,visibleCascadeCount:cascades.filter(o=>o.visible).length,shadowEnabled:renderer.shadowMap.enabled,quality:qualityLevel,renderedFrames,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles}),zoom:n=>{distance=clamp(distance+n,28,145);camera()},quality:q=>{qualityLevel=q;renderer.setPixelRatio(q==='high'?Math.min(devicePixelRatio,1.8):q==='low'?1:Math.min(devicePixelRatio,1.4));renderer.shadowMap.enabled=q!=='low';renderer.shadowMap.needsUpdate=q!=='low';const fraction=q==='low'?.4:q==='high'?1:.8;crown.count=Math.floor(locations.length*fraction)*2;trunk.count=crown.count/2;resize();dirty=true},exportPNG:()=>{renderer.render(s,cam);const image=document.createElement('canvas');image.width=canvas.width;const band=Math.max(64,Math.round(canvas.height*.12));image.height=canvas.height+band;const ctx=image.getContext('2d');ctx.fillStyle='#071b2b';ctx.fillRect(0,0,image.width,image.height);ctx.drawImage(canvas,0,0);ctx.font='bold '+Math.max(14,Math.round(band*.25))+'px system-ui';ctx.fillStyle='#e6faff';ctx.fillText('AQUA NEXUS | '+state.reservoir+' | '+state.date+' | '+percent(rec(state.date,state.reservoir)?.volume_pct),14,canvas.height+band*.38);ctx.font=Math.max(10,Math.round(band*.17))+'px system-ui';ctx.fillStyle='#a5c8df';ctx.fillText('ANA / SAR • Dados históricos • Maquete e fluxo conceituais, sem telemetria',14,canvas.height+band*.76);image.toBlob(b=>{if(b)download(b,'aqua-nexus-3d-'+state.date+'.png')},'image/png')},canvas};
+let elapsed=0,renderedFrames=0;
+function frame(t){
+ if(!canvas.isConnected||!scene)return;
+ requestAnimationFrame(frame);
+ if(state.view!=='executive'||state.mode2d||!el.clientWidth||document.hidden){lastFrame=0;return;}
+ const hz=qualityLevel==='low'?15:qualityLevel==='high'?36:25;
+ if(lastFrame&&t-lastFrame<1000/hz)return;
+ // Shader time follows real seconds, even on low-FPS devices; reset after hidden/2D.
+ const dt=lastFrame?Math.max(0,(t-lastFrame)/1000):0;
+ lastFrame=t;
+ if(motionEnabled){
+  elapsed+=dt;waterUniforms.time.value=elapsed;cascadeUniforms.time.value=elapsed;
+  upstream.position.y+=(waterTarget-upstream.position.y)*Math.min(1,dt*6);
+ }else upstream.position.y=waterTarget;
+ if(motionEnabled||dirty){renderer.render(s,cam);renderedFrames++;dirty=false}
 }
-function enable2d(){state.mode2d=true;$('fallback').hidden=false;$('mode2d').textContent=scene?'3D':'WebGL indisponível';$('mode2d').disabled=!scene;$('mode2d').setAttribute('aria-pressed','true');$('sceneTips').textContent='Selecione um reservatório. Vista esquemática 2D.';if(scene)scene.canvas.hidden=true;for(const id of ['iso','aerial','focus','zoomIn','zoomOut','scenePng','spillwayToggle'])$(id).disabled=true}
-function toggle2d(){if(!scene){enable2d();return}if(!state.mode2d){enable2d();return}state.mode2d=false;$('fallback').hidden=true;$('mode2d').textContent='2D';$('mode2d').disabled=false;$('mode2d').setAttribute('aria-pressed','false');$('sceneTips').textContent='Arraste para orbitar • roda do mouse para zoom • clique para selecionar';scene.canvas.hidden=false;for(const id of ['iso','aerial','focus','zoomIn','zoomOut','scenePng','spillwayToggle'])$(id).disabled=false;scene.resize()}
+requestAnimationFrame(frame);
+scene={update,resize,setCamera,diagnostics:()=>({camera:{azimuth:az,elevation:elev,distance,target:target.toArray()},sceneKind:'generic-conceptual-hydraulic-facility',selected:state.reservoir,volumePct:rec(state.date,state.reservoir)?.volume_pct??null,waterHeight:upstream.position.y,waterTarget,waterVisible:upstream.visible,flowIllustrative:showFlow,treeCount:locations.length,treeInstances:crown.count,motionEnabled,animationTime:waterUniforms.time.value,cascadeTime:cascadeUniforms.time.value,visibleCascadeCount:cascades.filter(o=>o.visible).length,shadowEnabled:renderer.shadowMap.enabled,quality:qualityLevel,renderedFrames,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles}),zoom:n=>{distance=clamp(distance+n,28,145);camera()},quality:q=>{qualityLevel=q;renderer.setPixelRatio(q==='high'?Math.min(devicePixelRatio,1.8):q==='low'?1:Math.min(devicePixelRatio,1.4));renderer.shadowMap.enabled=q!=='low';renderer.shadowMap.needsUpdate=q!=='low';const fraction=q==='low'?.4:q==='high'?1:.8;crown.count=Math.floor(locations.length*fraction)*2;trunk.count=crown.count/2;resize();dirty=true},exportPNG:()=>{renderer.render(s,cam);const image=document.createElement('canvas');image.width=canvas.width;const band=Math.max(64,Math.round(canvas.height*.12));image.height=canvas.height+band;const ctx=image.getContext('2d');ctx.fillStyle='#071b2b';ctx.fillRect(0,0,image.width,image.height);ctx.drawImage(canvas,0,0);ctx.font='bold '+Math.max(14,Math.round(band*.25))+'px system-ui';ctx.fillStyle='#e6faff';ctx.fillText('AQUA NEXUS | '+state.reservoir+' | '+state.date+' | '+percent(rec(state.date,state.reservoir)?.volume_pct),14,canvas.height+band*.38);ctx.font=Math.max(10,Math.round(band*.17))+'px system-ui';ctx.fillStyle='#a5c8df';ctx.fillText('ANA / SAR • Dados históricos • Maquete e fluxo conceituais, sem telemetria',14,canvas.height+band*.76);image.toBlob(b=>{if(b)download(b,'aqua-nexus-3d-'+state.date+'.png')},'image/png')},canvas};
+}
+function enable2d(){state.mode2d=true;$('fallback').hidden=false;$('mode2d').textContent=scene?'3D':'WebGL indisponível';$('mode2d').disabled=!scene;$('mode2d').setAttribute('aria-pressed','true');$('sceneTips').textContent='Selecione um reservatório. Vista esquemática 2D.';if(scene)scene.canvas.hidden=true;for(const id of ['iso','aerial','focus','zoomIn','zoomOut','scenePng','spillwayToggle','waterMotionToggle'])$(id).disabled=true}
+function toggle2d(){if(!scene){enable2d();return}if(!state.mode2d){enable2d();return}state.mode2d=false;$('fallback').hidden=true;$('mode2d').textContent='2D';$('mode2d').disabled=false;$('mode2d').setAttribute('aria-pressed','false');$('sceneTips').textContent='Arraste para orbitar • roda do mouse para zoom • clique para selecionar';scene.canvas.hidden=false;for(const id of ['iso','aerial','focus','zoomIn','zoomOut','scenePng','spillwayToggle','waterMotionToggle'])$(id).disabled=false;scene.resize()}
 function switchView(view){state.view=view;document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===view));document.querySelectorAll('.navbutton').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.setAttribute('aria-current',b.dataset.view===view?'page':'false')});$('viewTitle').textContent={executive:'Central hídrica 3D',historical:'Inteligência histórica',mlops:'MLOps Control Center',governance:'Governança & fontes'}[view];if(view!=='executive')stop();if(view==='executive')scene?.resize();refreshGraphs();if(innerWidth<=850){document.body.classList.remove('expanded');$('menu').setAttribute('aria-expanded','false')}}
 function setup(){
  $('reservoir').innerHTML=ordered.length?ordered.map(n=>'<option>'+esc(n)+'</option>').join(''):'<option>Sem dados</option>';
